@@ -1,0 +1,10 @@
+# 本地环境与缓存
+.env
+.venv/
+__pycache__/
+*.py[cod]
+logs/
+.idea/
+
+# 运行时产物
+*.log

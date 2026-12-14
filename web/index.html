@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="SmartVoyage 基于 A2A 协议的旅行智能助手">
+  <title>SmartVoyage · 旅行智能助手</title>
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%23070d15'/%3E%3Cpath d='M14 34l36-14-12 32-7-13-17-5z' fill='%23ffb454'/%3E%3C/svg%3E">
+  <link rel="stylesheet" href="static/style.css">
+</head>
+<body>
+  <div class="ambient" aria-hidden="true">
+    <span class="glow glow-amber"></span>
+    <span class="glow glow-teal"></span>
+    <span class="grid"></span>
+    <span class="grain"></span>
+  </div>
+
+  <header class="topbar">
+    <div class="brand">
+      <span class="brand-mark" aria-hidden="true">SV</span>
+      <span class="brand-copy">
+        <strong>SmartVoyage</strong>
+        <small>A2A TRAVEL INTELLIGENCE</small>
+      </span>
+    </div>
+
+    <div class="topbar-right">
+      <div class="clock-box" aria-label="当前时间">
+        <span class="clock" id="clock">--:--</span>
+        <span class="clock-zone">CST · ASIA/SHANGHAI</span>
+      </div>
+      <div class="conn" id="conn" data-state="loading">
+        <span class="conn-dot" aria-hidden="true"></span>
+        <span id="conn-text">连接中</span>
+      </div>
+    </div>
+  </header>
+
+  <main class="layout">
+    <section class="panel chat-panel" aria-label="对话区域">
+      <div class="panel-head">
+        <div class="head-title">
+          <span class="kicker">CHAT CONSOLE · 01</span>
+          <h1>把旅程交给对话</h1>
+        </div>
+        <button class="ghost" id="reset" type="button">清空对话</button>
+      </div>
+
+      <div class="notice" id="notice" role="status" hidden></div>
+
+      <div class="messages" id="messages" role="log" aria-live="polite"></div>
+
+      <form class="composer" id="composer" autocomplete="off">
+        <label class="sr-only" for="input">输入你的旅行问题</label>
+        <textarea id="input" rows="1" maxlength="2000"
+          placeholder="问天气、查票、找景点……"></textarea>
+        <button class="send" id="send" type="submit" aria-label="发送消息">
+          <svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true">
+            <path d="M4 11.5 20 4l-4.5 16-4.1-6.2L4 11.5z" fill="none"
+              stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/>
+            <path d="M11.4 13.8 20 4" fill="none" stroke="currentColor"
+              stroke-width="1.8" stroke-linecap="round"/>
+          </svg>
+        </button>
+      </form>
+
+      <p class="composer-foot">
+        <span>ENTER 发送</span>
+        <span>SHIFT + ENTER 换行</span>
+        <span class="foot-dim">意图识别 → A2A 路由 → MCP 查询</span>
+      </p>
+    </section>
+
+    <aside class="panel side-panel" aria-label="智能体网络">
+      <div class="panel-head side-head">
+        <div class="head-title">
+          <span class="kicker">AGENT NETWORK · 02</span>
+          <h2>智能体网络</h2>
+        </div>
+        <span class="agent-count" id="agent-count">00</span>
+      </div>
+
+      <div class="agent-list" id="agent-list"></div>
+
+      <div class="network">
+        <span class="network-title">ROUTING PIPELINE</span>
+        <div class="route"><span>用户输入</span><i></i><span>LLM 意图识别</span></div>
+        <div class="route"><span>A2A Agent</span><i></i><span>MCP Tool</span></div>
+        <div class="route"><span>MySQL</span><i></i><span>结构化结果</span></div>
+        <div class="network-foot">
+          <span class="pulse" aria-hidden="true"></span>
+          A2A PROTOCOL · MCP TOOLS
+        </div>
+      </div>
+    </aside>
+  </main>
+
+  <footer class="footer">
+    <span>Powered by skmgt</span>
+    <span class="footer-dot" aria-hidden="true"></span>
+    <span>基于 Agent2Agent 的旅行助手系统 v0.1</span>
+  </footer>
+
+  <script src="static/app.js" defer></script>
+</body>
+</html>

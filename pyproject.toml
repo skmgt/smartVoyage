@@ -1,0 +1,22 @@
+[project]
+name = "smartvoyage"
+version = "0.1.0"
+description = "Add your description here"
+requires-python = ">=3.14"
+dependencies = [
+    "fastapi>=0.168.0",
+    "langchain-openai>=1.8.9",
+    "mcp>=2.3.0",
+    "mysql-connector-python>=26.10.0",
+    "pydantic>=2.14.4",
+    "python-a2a>=0.5.10",
+    "python-dotenv>=1.2.4",
+    "pytz>=2026.6",
+    "requests>=2.34.2",
+    "schedule>=1.2.2",
+    "uvicorn>=0.56.0",
+]
+
+[[tool.uv.index]]
+url = "https://mirrors.aliyun.com/pypi/simple"
+default = true
