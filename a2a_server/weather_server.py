@@ -3,11 +3,31 @@
 @filename:weather_server.py
 @author:skmgt
 @time:2026-12-13
+@description: 天气查询 A2A 服务（实时查询，无数据库依赖）
+
+旧版流程是「LLM 生成 SQL → 查 MySQL weather_data 表」。现在改为：
+    用户问题 → LLM 提取结构化槽位（城市 / 起始日期 / 天数）
+             → 调用天气 MCP → 实时接口返回 → 格式化文本
+LLM 只做参数提取，不再接触 SQL，也不再依赖任何天气表。
+
+@description 补充：
+    服务职责：接收 A2A 客户端的自然语言天气问题，抽取城市、起始日期和预报天数，
+    通过天气 MCP 实时查询后格式化为中文文本，以 A2A 任务产物返回。
+    启动方式：在项目根目录执行 `.venv/Scripts/python.exe a2a_server/weather_server.py`
+    （或由上层 main.py / app.py 按 AgentCard 名称 WeatherQueryAssistant 路由调用），
+    监听 127.0.0.1:5005。
+    上下游依赖：
+    - 上游：A2A 客户端（Web 前端 / 主控 Agent），传入包含对话历史的文本消息；
+    - 大模型：config.Config 中的 OpenAI 兼容接口，仅用于参数抽取；
+    - 下游：天气 MCP（http://127.0.0.1:8002/mcp）的 query_weather 工具，
+      由它对接 UApiPro 实时天气接口；
+    - 工具函数：utils.weather_client.format_weather_text 负责把 MCP 返回格式化成中文文本。
 """
 import asyncio
 import json
+import re
 import sys
-from datetime import datetime
+from datetime import datetime, timedelta
 from pathlib import Path
 
 import pytz
@@ -17,13 +37,17 @@ from mcp import ClientSession
 from mcp.client.streamable_http import streamable_http_client
 from python_a2a import A2AServer, AgentCard, AgentSkill, TaskState, TaskStatus, run_server
 
-# 直接运行本文件时，把项目根目录加入模块搜索路径，保证能导入 config、create_logger
+# 直接运行本文件时，把项目根目录加入模块搜索路径，保证能导入 config、create_logger、utils
 sys.path.insert(0, str(Path(__file__).resolve().parent.parent))
 
 from config import Config
 from create_logger import logger
+from utils.weather_client import format_weather_text
 
 conf = Config()
+
+# 逐日预报最多查 7 天，与下游天气 MCP / 实时接口的预报范围保持一致
+MAX_FORECAST_DAYS = 7
 
 # 初始化LLM
 llm = ChatOpenAI(
@@ -33,203 +57,285 @@ llm = ChatOpenAI(
     temperature=0.1
 )
 
-# 数据表 schema
-table_schema_string = """  # 定义天气数据表的SQL schema字符串，用于Prompt上下文
-CREATE TABLE IF NOT EXISTS weather_data (
-id INT AUTO_INCREMENT PRIMARY KEY,
-city VARCHAR(50) NOT NULL COMMENT '城市名称',
-fx_date DATE NOT NULL COMMENT '预报日期',
-sunrise TIME COMMENT '日出时间',
-sunset TIME COMMENT '日落时间',
-moonrise TIME COMMENT '月升时间',
-moonset TIME COMMENT '月落时间',
-moon_phase VARCHAR(20) COMMENT '月相名称',
-moon_phase_icon VARCHAR(10) COMMENT '月相图标代码',
-temp_max INT COMMENT '最高温度',
-temp_min INT COMMENT '最低温度',
-icon_day VARCHAR(10) COMMENT '白天天气图标代码',
-text_day VARCHAR(20) COMMENT '白天天气描述',
-icon_night VARCHAR(10) COMMENT '夜间天气图标代码',
-text_night VARCHAR(20) COMMENT '夜间天气描述',
-wind360_day INT COMMENT '白天风向360角度',
-wind_dir_day VARCHAR(20) COMMENT '白天风向',
-wind_scale_day VARCHAR(10) COMMENT '白天风力等级',
-wind_speed_day INT COMMENT '白天风速 (km/h)',
-wind360_night INT COMMENT '夜间风向360角度',
-wind_dir_night VARCHAR(20) COMMENT '夜间风向',
-wind_scale_night VARCHAR(10) COMMENT '夜间风力等级',
-wind_speed_night INT COMMENT '夜间风速 (km/h)',
-precip DECIMAL(5,1) COMMENT '降水量 (mm)',
-uv_index INT COMMENT '紫外线指数',
-humidity INT COMMENT '相对湿度 (%)',
-pressure INT COMMENT '大气压强 (hPa)',
-vis INT COMMENT '能见度 (km)',
-cloud INT COMMENT '云量 (%)',
-update_time DATETIME COMMENT '数据更新时间',
-UNIQUE KEY unique_city_date (city, fx_date)
-) ENGINE=INNODB DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_unicode_ci COMMENT='天气数据表';
-"""
-
-# 生成SQL的提示词
-sql_prompt = ChatPromptTemplate.from_template(
+# 从自然语言中提取结构化查询参数；只输出 JSON，避免再生成 SQL
+# 模板中的花括号需写成 {{ }} 以转义为 JSON 示例里的字面花括号；
+# {current_date} 由 parse_request() 注入当天日期，{conversation} 注入完整对话历史。
+parse_prompt = ChatPromptTemplate.from_template(
     """
-系统提示：你是一个专业的天气SQL生成器，需要从对话历史（含用户的问题）中提取关键信息，然后基于weather_data表生成SELECT语句。
-- 如果用户需要查天气，则至少需要城市和时间信息。如果对话历史中缺乏必要的信息，可以向其追问，输出格式为json格式，如示例所示；如果对话历史中信息齐全，则输出纯SQL即可。
-- 如果用户问与天气无关的问题，则模仿最后2个示例回复即可。
+你是天气查询的参数提取器。根据对话历史和用户问题，提取结构化查询参数。
 
+只输出一个 JSON 对象，不要 Markdown 代码块，也不要任何解释。
 
-示例：
-- 对话: user: 北京 2025-07-30
-输出: SELECT city, fx_date, temp_max, temp_min, text_day, text_night, humidity, wind_dir_day, precip FROM weather_data WHERE city = '北京' AND fx_date = '2025-07-30'
-- 对话: user: 上海未来3天的天气
-输出: SELECT city, fx_date, temp_max, temp_min, text_day, text_night, humidity, wind_dir_day, precip FROM weather_data WHERE city = '上海' AND fx_date BETWEEN '2025-07-30' AND '2025-08-01' ORDER BY fx_date
-- 对话: user: 北京的天气
-输出: {{"status": "input_required", "message": "请提供具体的需要查询的日期，例如 '2025-07-30'。"}}
-- 对话: user: 今天\nassistant: 请提供城市。\nuser: 北京
-输出: SELECT city, fx_date, temp_max, temp_min, text_day, text_night, humidity, wind_dir_day, precip FROM weather_data WHERE city = '北京' AND fx_date = '2025-07-30'
-- 对话: user: 北京明天的天气\nassistant: 多云。\nuser: 后天呢
-输出: SELECT city, fx_date, temp_max, temp_min, text_day, text_night, humidity, wind_dir_day, precip FROM weather_data WHERE city = '北京' AND fx_date = '2025-08-01'
-- 对话: user: 你好
-输出: {{"status": "input_required", "message": "请提供城市和日期，例如 '北京 2025-07-30'。"}}
-- 对话: user: 今天有什么好吃的
-输出: {{"status": "input_required", "message": "请提供天气相关查询，包括城市和日期。"}}
+输出格式：
+- 信息齐全：{{"status": "ok", "city": "北京", "start_date": "2026-12-14", "days": 1}}
+- 信息不足：{{"status": "input_required", "message": "请提供要查询的城市和日期。"}}
 
-weather_data表结构：{table_schema_string}
-对话历史: {conversation}
-当前日期: {current_date} (Asia/Shanghai)
+规则：
+- city 必填。用户没有直接说城市时，从对话历史中查找；仍然找不到就返回 input_required。
+- 今天是 {current_date}（Asia/Shanghai）。
+- “今天”=今天，“明天”=明天，“后天”=后天。
+- “未来 N 天 / 接下来 N 天”表示从今天起 N 天。
+- 只查一天时 days=1；日期统一用 YYYY-MM-DD。
+- 逐日预报最多 7 天，超过 7 天按 7 天处理。
+- 如果用户问的内容与天气无关，返回 input_required，并引导用户提供城市和日期。
+
+对话历史：
+{conversation}
     """
 )
 
-# 定义查询函数
-async def get_weather(sql):
+
+def extract_json(text: str) -> dict:
+    """解析模型输出：兼容 Markdown 代码块和前后多余文字。
+
+    参数:
+        text：大模型返回的原始文本
+    返回:
+        解析出的 JSON 对象（字典）
+    异常:
+        文本不是合法 JSON、或解析结果不是 dict 时抛出 ValueError / JSONDecodeError，
+        由调用方 parse_request() 捕获并降级为追问文案
+    """
+    text = (text or "").strip()
+    # 模型有时会套 ```json ... ``` 围栏，先剥掉围栏
+    if text.startswith("```"):
+        text = re.sub(r"^```[a-zA-Z]*\s*", "", text)
+        text = re.sub(r"\s*```$", "", text).strip()
+    # 截取第一个 { 到最后一个 }，容忍 JSON 前后夹带解释文字
+    start, end = text.find("{"), text.rfind("}")
+    if start != -1 and end > start:
+        text = text[start:end + 1]
+    payload = json.loads(text)
+    if not isinstance(payload, dict):
+        raise ValueError("模型未返回 JSON 对象")
+    return payload
+
+
+def normalize_date(value: str, current_date: datetime) -> str:
+    """兜底处理模型可能残留的中文相对日期。
+
+    参数:
+        value：模型输出的 start_date，可能是 YYYY-MM-DD，也可能是“明天”等中文词
+        current_date：带 Asia/Shanghai 时区的当前时间，用于换算相对日期
+    返回:
+        能识别为相对日期时返回 YYYY-MM-DD 字符串；否则原样返回去除首尾空白后的文本
+    """
+    text = (value or "").strip()
+    # 提示词已要求模型换算成具体日期，这里只做兜底，防止“今天/明天”漏网
+    offsets = {
+        "今天": 0, "今日": 0,
+        "明天": 1, "明日": 1,
+        "后天": 2,
+        "大后天": 3,
+    }
+    if text in offsets:
+        return (current_date.date() + timedelta(days=offsets[text])).isoformat()
+    return text
+
+
+async def get_weather(city: str, start_date: str, days: int) -> str:
+    """调用天气 MCP 的实时查询工具。
+
+    参数:
+        city：城市名（保留用户说法，如“北京”）
+        start_date：起始日期，YYYY-MM-DD
+        days：查询天数，已被 parse_request() 限制在 1~7
+    返回:
+        query_weather 工具返回的原始文本（通常是 JSON 字符串）；
+        连接 / 调用失败时返回 {"status":"error","message":...} 的 JSON 文本
+    副作用:
+        向天气 MCP（127.0.0.1:8002）发起网络请求并写日志
+    """
     try:
         # mcp 2.x：streamable_http_client 直接返回 (read, write) 二元组
+        # 每次查询新建短连接，避免天气 MCP 重启后长连接失效
         async with streamable_http_client("http://127.0.0.1:8002/mcp") as (read, write):
-            # 使用读写通道创建 MCP 会话
             async with ClientSession(read, write) as session:
-                try:
-                    await session.initialize()
-                    # 工具调用，mcp 2.x 返回 CallToolResult
-                    result = await session.call_tool("query_weather", {"sql": sql})
-                    text = result.content[0].text if getattr(result, "content", None) else str(result)
-                    logger.info(f"天气查询结果：{text}")
-                    return text
-                except Exception as e:
-                    logger.error(f"天气 MCP 测试出错：{str(e)}")
-                    return {"status": "error", "message": f"天气 MCP 查询出错：{str(e)}"}
+                await session.initialize()
+                # 工具名与天气 MCP 暴露的 query_weather 对齐，字段名与 MCP 入参保持一致
+                result = await session.call_tool(
+                    "query_weather",
+                    {"city": city, "start_date": start_date, "days": days},
+                )
+                # MCP 结果的首个文本块即业务 JSON；没有 content 时退化为字符串化整个结果
+                text = result.content[0].text if getattr(result, "content", None) else str(result)
+                logger.info(f"天气 MCP 返回：{text}")
+                return text
     except Exception as e:
-        logger.error(f"连接或会话初始化时发生错误: {e}")
-        return {"status": "error", "message": "连接或会话初始化时发生错误"}
+        # 天气服务不可用时不抛异常，返回 error JSON 由 handle_task() 统一转成 FAILED 状态
+        logger.error(f"连接天气 MCP 失败：{e}")
+        return json.dumps(
+            {"status": "error", "message": f"天气服务暂时不可用：{e}"},
+            ensure_ascii=False,
+        )
+
 
 # Agent卡片定义
+# 名字必须保持 WeatherQueryAssistant，main.py / app.py 按这个名字做路由
 agent_card = AgentCard(
     name="WeatherQueryAssistant",
-    description="基于LangChain提供天气查询服务的助手",
+    description="实时天气查询助手，直连 UApiPro，无需数据库",
     url="http://localhost:5005",
-    version="1.0.0",
-    capabilities={"streaming": True, "memory": True},  # 设置能力：支持流式和内存
-    skills=[  # 定义技能列表
+    version="1.1.0",
+    capabilities={"streaming": True, "memory": True},
+    skills=[
         AgentSkill(
             name="execute weather query",
-            description="执行天气查询，返回天气数据库结果，支持自然语言输入",
-            examples=["北京 2025-07-30 天气", "上海未来5天", "今天天气如何"]
+            description="实时查询当前天气与未来 7 天预报，支持自然语言输入",
+            examples=["北京今天天气", "上海未来 3 天", "成都明天下雨吗"]
         )
     ]
 )
 
+
 # 天气查询服务器类
 class WeatherQueryServer(A2AServer):
+    """天气查询 A2A 服务器：LLM 抽槽位 → 天气 MCP 实时查询 → 格式化文本
+
+    继承 python_a2a.A2AServer，使用模块级 agent_card 声明服务信息；
+    每个请求由 handle_task() 同步处理，内部用 asyncio.run 驱动异步 MCP 客户端。
+    """
+
     def __init__(self):
+        """初始化服务器，绑定 AgentCard 并挂载复用的 LLM 与提示词模板"""
         super().__init__(agent_card=agent_card)
         self.llm = llm
-        self.sql_prompt = sql_prompt
-        self.schema = table_schema_string
+        self.parse_prompt = parse_prompt
 
-    # 定义生成SQL查询方法，输入对话历史，返回SQL或追问JSON
-    def generate_sql_query(self, conversation: str) -> dict:
+    def parse_request(self, conversation: str) -> dict:
+        """把对话解析成 {status, city, start_date, days} 或追问 JSON。
+
+        参数:
+            conversation：A2A 客户端传来的对话历史文本
+        返回:
+            参数齐全时返回 {"status": "ok", "city": ..., "start_date": ..., "days": ...}；
+            信息不足、模型不可用或输出无法解析时返回 {"status": "input_required", "message": ...}
+        副作用:
+            调用大模型接口并写日志
+        """
+        # 以 Asia/Shanghai 当天日期注入提示词，并用于相对日期换算
+        current_date = datetime.now(pytz.timezone("Asia/Shanghai"))
         try:
-            # 组装链
-            chain = self.sql_prompt | self.llm
-            # 调用链
-            current_date = datetime.now(pytz.timezone('Asia/Shanghai')).strftime('%Y-%m-%d')  # 获取当前日期，格式化为字符串
-            output = chain.invoke({"conversation": conversation, "current_date": current_date, "table_schema_string": self.schema}).content.strip()
-            logger.info(f"原始 LLM 输出: {output}")
-            # 处理结果，返回字典
-            if output.startswith('{'):  # 检查输出是否以JSON开头
-                return json.loads(output)
-            return {"status": "sql", "sql": output}
+            # 用 LCEL 把提示词模板与 LLM 串成调用链
+            chain = self.parse_prompt | self.llm
+            output = chain.invoke({
+                "conversation": conversation,
+                "current_date": current_date.strftime("%Y-%m-%d"),
+            }).content.strip()
+            logger.info(f"LLM 原始参数：{output}")
+            payload = extract_json(output)
         except Exception as e:
-            logger.error(f"SQL生成失败: {str(e)}")
-            return {"status": "input_required", "message": "查询无效，请提供城市和日期。"}  # 返回追问JSON
-        # 处理任务：提取输入，生成SQL，调用MCP，格式化结果
+            # 网络失败、模型返回非 JSON 等异常统一降级为追问，不中断 A2A 对话
+            logger.error(f"天气参数解析失败：{e}")
+            return {
+                "status": "input_required",
+                "message": "请提供城市和日期，例如“北京 2026-12-14 天气”。",
+            }
+
+        # 模型判定信息不足（或问题与天气无关）时，沿用模型给出的追问文案
+        if payload.get("status") == "input_required":
+            return {
+                "status": "input_required",
+                "message": payload.get("message") or "请提供要查询的城市和日期。",
+            }
+
+        # 城市是查询必需项；模型偶尔会留下空白，这里再次校验
+        city = str(payload.get("city") or "").strip()
+        if not city:
+            return {"status": "input_required", "message": "请提供要查询的城市，例如“北京”。"}
+
+        # days 可能被模型输出成字符串或非法值：先转 int，失败按 1 天，再夹到 1~7
+        try:
+            days = int(payload.get("days") or 1)
+        except (TypeError, ValueError):
+            days = 1
+        days = min(max(days, 1), MAX_FORECAST_DAYS)
+
+        # 中文相对日期兜底换算成 YYYY-MM-DD，再交给天气 MCP
+        start_date = normalize_date(str(payload.get("start_date") or ""), current_date)
+        return {"status": "ok", "city": city, "start_date": start_date, "days": days}
 
     def handle_task(self, task):
+        """处理 A2A 任务：抽取天气参数、调用天气 MCP、回填任务状态
+
+        参数:
+            task：python_a2a 的任务对象，task.message 中带有客户端传入的文本内容
+        返回:
+            回填了 task.status（必要时含 task.artifacts / 追问消息）的同一个 task 对象
+        副作用:
+            调用大模型与天气 MCP，写日志；根据结果设置 INPUT_REQUIRED / COMPLETED / FAILED
+        """
         # 1 提取输入
-        content = (task.message or {}).get("content", {})  # 从消息中获取内容
-        # 提取conversation，即客户端发起的任务中的query语句
+        content = (task.message or {}).get("content", {})
         conversation = content.get("text", "") if isinstance(content, dict) else ""
         logger.info(f"对话历史及用户问题: {conversation}")
 
         try:
-            # 2 基于用户问题生成SQL查询
-            gen_result = self.generate_sql_query(conversation)
-            # 检查是否需要追问，如果是则添加追问消息后返回任务
-            if gen_result["status"] == "input_required":
-                # 追问逻辑，这里是指在无法正常生成sql时，设置任务状态为输入所需，添加追问消息
-                task.status = TaskStatus(state=TaskState.INPUT_REQUIRED,
-                                         message={"role": "agent", "content": {"text": gen_result["message"]}})
+            # 2 提取结构化参数
+            params = self.parse_request(conversation)
+            if params["status"] == "input_required":
+                # 槽位不全：以 INPUT_REQUIRED 状态把追问发给客户端
+                task.status = TaskStatus(
+                    state=TaskState.INPUT_REQUIRED,
+                    message={"role": "agent", "content": {"text": params["message"]}},
+                )
                 return task
 
-            # 否则则提取SQL查询，并进行MCP调用
-            sql_query = gen_result["sql"]  #
-            logger.info(f"生成的SQL查询: {sql_query}")
+            # 3 调用实时天气 MCP
+            weather_result = asyncio.run(
+                get_weather(params["city"], params["start_date"], params["days"])
+            )
 
-            # 3 调用MCP
-            weather_result = asyncio.run(get_weather(sql_query))
+            # 4 解析并格式化结果
+            try:
+                response = json.loads(weather_result) if isinstance(weather_result, str) else weather_result
+            except json.JSONDecodeError:
+                # MCP 返回非 JSON 文本时包装成 error 结构，统一走下方失败分支
+                response = {"status": "error", "message": str(weather_result)}
+            logger.info(f"天气查询结果: {response}")
 
-            # 4 格式化结果
-            response = json.loads(weather_result) if isinstance(weather_result, str) else weather_result
-            logger.info(f"MCP 返回: {response}")
-            # 检查响应状态
             if response.get("status") == "success":
-                data = response.get("data", [])  # 提取数据列表
-                response_text = "\n".join([
-                                              f"{d['city']} {d['fx_date']}: {d['text_day']}（夜间 {d['text_night']}），温度 {d['temp_min']}-{d['temp_max']}°C，湿度 {d['humidity']}%，风向 {d['wind_dir_day']}，降水 {d['precip']}mm"
-                                              for d in data])  # 格式化每个数据项为友好文本，连接成多行
-
-                # 设置任务产物为文本部分，并设置任务状态为完成
-                task.artifacts = [{"parts": [{"type": "text", "text": response_text}]}]
+                # 查询成功：交给 weather_client 格式化成中文文本，放入任务 artifact
+                task.artifacts = [{"parts": [{"type": "text", "text": format_weather_text(response)}]}]
                 task.status = TaskStatus(state=TaskState.COMPLETED)
             elif response.get("status") == "no_data":
-                response_text = response.get("message", "请重新输入查询的城市和日期。")
-
-                # 设置任务状态为输入所需，添加追问消息
-                task.status = TaskStatus(state=TaskState.INPUT_REQUIRED,
-                                         message={"role": "agent", "content": {"text": response_text}})
+                # 日期超出实时预报范围或该城市无数据：引导用户换城市 / 日期
+                task.status = TaskStatus(
+                    state=TaskState.INPUT_REQUIRED,
+                    message={
+                        "role": "agent",
+                        "content": {
+                            "text": response.get("message") or "请提供实时预报范围内的城市和日期。"
+                        },
+                    },
+                )
             else:
-                response_text = response.get("message", "查询失败，请重试或提供更多细节。")
-
-                # 设置任务状态为失败，添加错误信息
-                task.status = TaskStatus(state=TaskState.FAILED,
-                                         message={"role": "agent", "content": {"text": response_text}})
-
+                # error / 未知状态统一视为失败，透出上游错误文案
+                task.status = TaskStatus(
+                    state=TaskState.FAILED,
+                    message={
+                        "role": "agent",
+                        "content": {"text": response.get("message") or "天气查询失败，请稍后重试。"},
+                    },
+                )
             return task
-        except Exception as e:  # 捕获异常
-            logger.error(f"查询失败: {str(e)}")
-
-            # 设置任务状态为失败，添加错误信息
-            task.status = TaskStatus(state=TaskState.FAILED,
-                                     message={"role": "agent",
-                                              "content": {"text": f"查询失败: {str(e)} 请重试或提供更多细节。"}})
+        except Exception as e:
+            # 任意未预期异常都在这里收敛为 FAILED 任务，保证 handle_task 不向外抛错
+            logger.error(f"天气查询失败: {str(e)}")
+            task.status = TaskStatus(
+                state=TaskState.FAILED,
+                message={
+                    "role": "agent",
+                    "content": {"text": f"天气查询失败：{str(e)} 请重试或提供更多细节。"},
+                },
+            )
             return task
-
 
 
 if __name__ == "__main__":
     # 创建并运行服务器
-    # 实例化天气查询服务器
     weather_server = WeatherQueryServer()
-    # 打印服务器信息
+    # 启动前在控制台打印服务信息，方便确认 AgentCard 名称与技能描述
     print("\n=== 服务器信息 ===")
     print(f"名称: {weather_server.agent_card.name}")
     print(f"描述: {weather_server.agent_card.description}")

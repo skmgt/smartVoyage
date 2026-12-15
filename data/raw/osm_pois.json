@@ -1,0 +1,8183 @@
+{
+  "coord_system": "GCJ-02",
+  "generated_by": "utils.osm_poi",
+  "pois": [
+    {
+      "osm_id": "way/307094922",
+      "name": "A.F.A上海融侨中心",
+      "name_en": "Red Town",
+      "city": "上海",
+      "category": "景点",
+      "osm_kind": "tourism=attraction",
+      "lat_gcj": 31.199202,
+      "lng_gcj": 121.424205,
+      "lat_wgs": 31.201058,
+      "lng_wgs": 121.419564,
+      "website": "http://www.redtownsh.com/",
+      "wikidata": "Q123335477",
+      "tags": [
+        "attraction"
+      ]
+    },
+    {
+      "osm_id": "way/1209450920",
+      "name": "Fotografiska影像艺术中心",
+      "name_en": "Fotografiska Image Artistic Center",
+      "city": "上海",
+      "category": "美术馆",
+      "osm_kind": "tourism=gallery",
+      "lat_gcj": 31.239685,
+      "lng_gcj": 121.469798,
+      "lat_wgs": 31.2416,
+      "lng_wgs": 121.465248,
+      "website": "",
+      "wikidata": "",
+      "tags": [
+        "gallery"
+      ]
+    },
+    {
+      "osm_id": "way/489487487",
+      "name": "PUSH艺术中心",
+      "name_en": "",
+      "city": "上海",
+      "category": "美术馆",
+      "osm_kind": "tourism=gallery",
+      "lat_gcj": 31.223956,
+      "lng_gcj": 121.394336,
+      "lat_wgs": 31.225797,
+      "lng_wgs": 121.389688,
+      "website": "",
+      "wikidata": "",
+      "tags": [
+        "gallery"
+      ]
+    },
+    {
+      "osm_id": "way/615404527",
+      "name": "SNH48星梦剧院",
+      "name_en": "SNH48 Star Dream Theatre",
+      "city": "上海",
+      "category": "观景台",
+      "osm_kind": "tourism=viewpoint",
+      "lat_gcj": 31.256803,
+      "lng_gcj": 121.490357,
+      "lat_wgs": 31.258767,
+      "lng_wgs": 121.485872,
+      "website": "https://www.snh48.com/",
+      "wikidata": "",
+      "tags": [
+        "viewpoint"
+      ]
+    },
+    {
+      "osm_id": "way/745277155",
+      "name": "teamLab 无界上海",
+      "name_en": "",
+      "city": "上海",
+      "category": "博物馆",
+      "osm_kind": "tourism=museum",
+      "lat_gcj": 31.20157,
+      "lng_gcj": 121.497347,
+      "lat_wgs": 31.203581,
+      "lng_wgs": 121.492892,
+      "website": "",
+      "wikidata": "",
+      "tags": [
+        "museum"
+      ]
+    },
+    {
+      "osm_id": "way/693448183",
+      "name": "《新青年》编辑部旧址",
+      "name_en": "",
+      "city": "上海",
+      "category": "博物馆",
+      "osm_kind": "tourism=museum",
+      "lat_gcj": 31.219515,
+      "lng_gcj": 121.468868,
+      "lat_wgs": 31.221437,
+      "lng_wgs": 121.464316,
+      "website": "",
+      "wikidata": "",
+      "tags": [
+        "museum"
+      ]
+    },
+    {
+      "osm_id": "node/4062586398",
+      "name": "七个小矮人矿山车",
+      "name_en": "Seven Dwarfs Mine Train",
+      "city": "上海",
+      "category": "景点",
+      "osm_kind": "tourism=attraction",
+      "lat_gcj": 31.145455,
+      "lng_gcj": 121.659746,
+      "lat_wgs": 31.147637,
+      "lng_wgs": 121.655494,
+      "website": "https://www.shanghaidisneyresort.com/attractions/seven-dwarfs-mine-train/",
+      "wikidata": "Q2182970",
+      "tags": [
+        "attraction"
+      ]
+    },
+    {
+      "osm_id": "way/1212781236",
+      "name": "七宝古镇",
+      "name_en": "Qibao Old Town",
+      "city": "上海",
+      "category": "乐园",
+      "osm_kind": "tourism=theme_park",
+      "lat_gcj": 31.151442,
+      "lng_gcj": 121.354585,
+      "lat_wgs": 31.153366,
+      "lng_wgs": 121.35,
+      "website": "",
+      "wikidata": "",
+      "tags": [
+        "theme_park"
+      ]
+    },
+    {
+      "osm_id": "way/404677930",
+      "name": "上海世博公园",
+      "name_en": "Shanghai Expo Park",
+      "city": "上海",
+      "category": "公园",
+      "osm_kind": "leisure=park",
+      "lat_gcj": 31.187817,
+      "lng_gcj": 121.485688,
+      "lat_wgs": 31.1898,
+      "lng_wgs": 121.481194,
+      "website": "",
+      "wikidata": "Q7488439",
+      "tags": [
+        "park"
+      ]
+    },
+    {
+      "osm_id": "way/301743511",
+      "name": "上海世博展览馆",
+      "name_en": "Shanghai World Expo Exhibition & Convention Center",
+      "city": "上海",
+      "category": "博物馆",
+      "osm_kind": "tourism=museum",
+      "lat_gcj": 31.18265,
+      "lng_gcj": 121.489621,
+      "lat_wgs": 31.184647,
+      "lng_wgs": 121.485141,
+      "website": "",
+      "wikidata": "",
+      "tags": [
+        "museum"
+      ]
+    },
+    {
+      "osm_id": "way/283988108",
+      "name": "上海中医药博物馆",
+      "name_en": "",
+      "city": "上海",
+      "category": "博物馆",
+      "osm_kind": "tourism=museum",
+      "lat_gcj": 31.192728,
+      "lng_gcj": 121.599151,
+      "lat_wgs": 31.194947,
+      "lng_wgs": 121.594952,
+      "website": "",
+      "wikidata": "",
+      "tags": [
+        "museum"
+      ]
+    },
+    {
+      "osm_id": "node/12230036784",
+      "name": "上海中国现代国之宝艺术馆",
+      "name_en": "",
+      "city": "上海",
+      "category": "美术馆",
+      "osm_kind": "tourism=gallery",
+      "lat_gcj": 31.258662,
+      "lng_gcj": 121.514636,
+      "lat_wgs": 31.260698,
+      "lng_wgs": 121.510239,
+      "website": "",
+      "wikidata": "",
+      "tags": [
+        "gallery"
+      ]
+    },
+    {
+      "osm_id": "way/165792123",
+      "name": "上海中心大厦",
+      "name_en": "Shanghai Tower",
+      "city": "上海",
+      "category": "景点",
+      "osm_kind": "tourism=attraction",
+      "lat_gcj": 31.233518,
+      "lng_gcj": 121.505735,
+      "lat_wgs": 31.235539,
+      "lng_wgs": 121.501308,
+      "website": "https://www.shanghaitower.com/",
+      "wikidata": "Q18547",
+      "tags": [
+        "attraction"
+      ]
+    },
+    {
+      "osm_id": "node/7994171678",
+      "name": "上海久事美术馆",
+      "name_en": "Shanghai Jiushi Art Museum",
+      "city": "上海",
+      "category": "美术馆",
+      "osm_kind": "tourism=gallery",
+      "lat_gcj": 31.240223,
+      "lng_gcj": 121.489901,
+      "lat_wgs": 31.242193,
+      "lng_wgs": 121.485417,
+      "website": "http://www.bund18.com/",
+      "wikidata": "",
+      "tags": [
+        "gallery"
+      ]
+    },
+    {
+      "osm_id": "node/4339617605",
+      "name": "上海之巅观光厅",
+      "name_en": "Top of Shanghai Observatory",
+      "city": "上海",
+      "category": "观景台",
+      "osm_kind": "tourism=viewpoint",
+      "lat_gcj": 31.233564,
+      "lng_gcj": 121.505691,
+      "lat_wgs": 31.235584,
+      "lng_wgs": 121.501264,
+      "website": "https://www.shanghaitower.com/",
+      "wikidata": "",
+      "tags": [
+        "viewpoint"
+      ]
+    },
+    {
+      "osm_id": "node/14282990434",
+      "name": "上海交响音乐博物馆",
+      "name_en": "",
+      "city": "上海",
+      "category": "博物馆",
+      "osm_kind": "tourism=museum",
+      "lat_gcj": 31.211567,
+      "lng_gcj": 121.450326,
+      "lat_wgs": 31.213452,
+      "lng_wgs": 121.445726,
+      "website": "",
+      "wikidata": "",
+      "tags": [
+        "museum"
+      ]
+    },
+    {
+      "osm_id": "node/4880999164",
+      "name": "上海儿童博物馆",
+      "name_en": "Shanghai Children Museum",
+      "city": "上海",
+      "category": "博物馆",
+      "osm_kind": "tourism=museum",
+      "lat_gcj": 31.194101,
+      "lng_gcj": 121.41313,
+      "lat_wgs": 31.195953,
+      "lng_wgs": 121.408483,
+      "website": "",
+      "wikidata": "Q10867694",
+      "tags": [
+        "museum"
+      ]
+    },
+    {
+      "osm_id": "node/3796474701",
+      "name": "上海公安博物馆",
+      "name_en": "Shanghai Public Security Museum",
+      "city": "上海",
+      "category": "博物馆",
+      "osm_kind": "tourism=museum",
+      "lat_gcj": 31.198421,
+      "lng_gcj": 121.46835,
+      "lat_wgs": 31.200352,
+      "lng_wgs": 121.463799,
+      "website": "",
+      "wikidata": "Q10867747",
+      "tags": [
+        "museum"
+      ]
+    },
+    {
+      "osm_id": "way/441748661",
+      "name": "上海凝聚力工程博物馆",
+      "name_en": "",
+      "city": "上海",
+      "category": "博物馆",
+      "osm_kind": "tourism=museum",
+      "lat_gcj": 31.220453,
+      "lng_gcj": 121.41921,
+      "lat_wgs": 31.222295,
+      "lng_wgs": 121.414563,
+      "website": "",
+      "wikidata": "",
+      "tags": [
+        "museum"
+      ]
+    },
+    {
+      "osm_id": "way/462007561",
+      "name": "上海动物园",
+      "name_en": "Shanghai Zoo",
+      "city": "上海",
+      "category": "动物园",
+      "osm_kind": "tourism=zoo",
+      "lat_gcj": 31.192498,
+      "lng_gcj": 121.364219,
+      "lat_wgs": 31.194386,
+      "lng_wgs": 121.359612,
+      "website": "https://www.shanghaizoo.cn/",
+      "wikidata": "Q3182046",
+      "tags": [
+        "zoo"
+      ]
+    },
+    {
+      "osm_id": "node/7593843082",
+      "name": "上海动画博物馆",
+      "name_en": "Shanghai Animation & Comics Museum",
+      "city": "上海",
+      "category": "博物馆",
+      "osm_kind": "tourism=museum",
+      "lat_gcj": 31.212771,
+      "lng_gcj": 121.611569,
+      "lat_wgs": 31.214979,
+      "lng_wgs": 121.607369,
+      "website": "",
+      "wikidata": "",
+      "tags": [
+        "museum"
+      ]
+    },
+    {
+      "osm_id": "way/161090899",
+      "name": "上海博物馆",
+      "name_en": "Shanghai Museum",
+      "city": "上海",
+      "category": "博物馆",
+      "osm_kind": "tourism=museum",
+      "lat_gcj": 31.228206,
+      "lng_gcj": 121.475502,
+      "lat_wgs": 31.230141,
+      "lng_wgs": 121.47097,
+      "website": "https://www.shanghaimuseum.net/",
+      "wikidata": "Q1051293",
+      "tags": [
+        "museum"
+      ]
+    },
+    {
+      "osm_id": "way/1034667864",
+      "name": "上海博物馆东馆",
+      "name_en": "Shanghai Museum - East Campus",
+      "city": "上海",
+      "category": "博物馆",
+      "osm_kind": "tourism=museum",
+      "lat_gcj": 31.21981,
+      "lng_gcj": 121.538952,
+      "lat_wgs": 31.221931,
+      "lng_wgs": 121.534641,
+      "website": "",
+      "wikidata": "",
+      "tags": [
+        "museum"
+      ]
+    },
+    {
+      "osm_id": "node/11205532011",
+      "name": "上海四行仓库抗战纪念馆",
+      "name_en": "",
+      "city": "上海",
+      "category": "博物馆",
+      "osm_kind": "tourism=museum",
+      "lat_gcj": 31.240345,
+      "lng_gcj": 121.471471,
+      "lat_wgs": 31.242264,
+      "lng_wgs": 121.466925,
+      "website": "",
+      "wikidata": "",
+      "tags": [
+        "museum"
+      ]
+    },
+    {
+      "osm_id": "way/156311798",
+      "name": "上海国际赛车场",
+      "name_en": "Shanghai International Circuit",
+      "city": "上海",
+      "category": "景点",
+      "osm_kind": "tourism=attraction",
+      "lat_gcj": 31.337329,
+      "lng_gcj": 121.223878,
+      "lat_wgs": 31.33929,
+      "lng_wgs": 121.219428,
+      "website": "http://www.icsh.sh.cn/",
+      "wikidata": "Q171358",
+      "tags": [
+        "sports_centre",
+        "attraction"
+      ]
+    },
+    {
+      "osm_id": "node/4498281092",
+      "name": "上海城市历史发展陈列馆",
+      "name_en": "Shanghai Municipal History Museum",
+      "city": "上海",
+      "category": "博物馆",
+      "osm_kind": "tourism=museum",
+      "lat_gcj": 31.239586,
+      "lng_gcj": 121.499811,
+      "lat_wgs": 31.241586,
+      "lng_wgs": 121.495362,
+      "website": "",
+      "wikidata": "Q109346936",
+      "tags": [
+        "museum"
+      ]
+    },
+    {
+      "osm_id": "way/39763847",
+      "name": "上海城市规划展示馆",
+      "name_en": "Shanghai Urban Planning Exhibition Hall",
+      "city": "上海",
+      "category": "博物馆",
+      "osm_kind": "tourism=museum",
+      "lat_gcj": 31.231505,
+      "lng_gcj": 121.475355,
+      "lat_wgs": 31.233438,
+      "lng_wgs": 121.470823,
+      "website": "https://www.supec.org.cn/",
+      "wikidata": "Q713922",
+      "tags": [
+        "museum"
+      ]
+    },
+    {
+      "osm_id": "way/40036659",
+      "name": "上海城隍庙",
+      "name_en": "City God Temple of Shanghai",
+      "city": "上海",
+      "category": "景点",
+      "osm_kind": "tourism=attraction",
+      "lat_gcj": 31.225881,
+      "lng_gcj": 121.492604,
+      "lat_wgs": 31.227866,
+      "lng_wgs": 121.48813,
+      "website": "https://www.shchm.org",
+      "wikidata": "Q289901",
+      "tags": [
+        "taoist;chinese_folk",
+        "attraction"
+      ]
+    },
+    {
+      "osm_id": "node/3750123105",
+      "name": "上海外滩美术馆",
+      "name_en": "Rockbund Art Museum",
+      "city": "上海",
+      "category": "博物馆",
+      "osm_kind": "tourism=museum",
+      "lat_gcj": 31.241213,
+      "lng_gcj": 121.487513,
+      "lat_wgs": 31.243175,
+      "lng_wgs": 121.48302,
+      "website": "https://www.rockbundartmuseum.org/",
+      "wikidata": "Q16924994",
+      "tags": [
+        "museum"
+      ]
+    },
+    {
+      "osm_id": "node/4724337190",
+      "name": "上海多伦现代美术馆",
+      "name_en": "",
+      "city": "上海",
+      "category": "美术馆",
+      "osm_kind": "tourism=gallery",
+      "lat_gcj": 31.261838,
+      "lng_gcj": 121.483014,
+      "lat_wgs": 31.263779,
+      "lng_wgs": 121.478504,
+      "website": "",
+      "wikidata": "",
+      "tags": [
+        "gallery"
+      ]
+    },
+    {
+      "osm_id": "way/39763758",
+      "name": "上海大剧院",
+      "name_en": "Shanghai Grand Theatre",
+      "city": "上海",
+      "category": "景点",
+      "osm_kind": "tourism=attraction",
+      "lat_gcj": 31.229368,
+      "lng_gcj": 121.471869,
+      "lat_wgs": 31.231293,
+      "lng_wgs": 121.467326,
+      "website": "http://www.dajuyuansh.com.cn/",
+      "wikidata": "Q1325611",
+      "tags": [
+        "attraction"
+      ]
+    },
+    {
+      "osm_id": "way/965004721",
+      "name": "上海大自然野生昆虫馆",
+      "name_en": "Shanghai Natural Wild Insect Kingdom",
+      "city": "上海",
+      "category": "博物馆",
+      "osm_kind": "tourism=museum",
+      "lat_gcj": 31.240338,
+      "lng_gcj": 121.497907,
+      "lat_wgs": 31.242331,
+      "lng_wgs": 121.493451,
+      "website": "",
+      "wikidata": "Q109346935",
+      "tags": [
+        "museum"
+      ]
+    },
+    {
+      "osm_id": "node/4470004596",
+      "name": "上海宣传画艺术中心",
+      "name_en": "Propaganda Poster Art Centre",
+      "city": "上海",
+      "category": "博物馆",
+      "osm_kind": "tourism=museum",
+      "lat_gcj": 31.215488,
+      "lng_gcj": 121.433982,
+      "lat_wgs": 31.217345,
+      "lng_wgs": 121.429352,
+      "website": "http://www.shanghaipropagandaart.com",
+      "wikidata": "Q2324031",
+      "tags": [
+        "museum"
+      ]
+    },
+    {
+      "osm_id": "way/490345952",
+      "name": "上海工艺美术博物馆",
+      "name_en": "Shanghai Museum of Arts And Crafts",
+      "city": "上海",
+      "category": "博物馆",
+      "osm_kind": "tourism=museum",
+      "lat_gcj": 31.210284,
+      "lng_gcj": 121.454518,
+      "lat_wgs": 31.212178,
+      "lng_wgs": 121.449928,
+      "website": "https://www.gymspt.com/museum.html",
+      "wikidata": "Q15912151",
+      "tags": [
+        "museum"
+      ]
+    },
+    {
+      "osm_id": "node/5530017322",
+      "name": "上海市历史博物馆",
+      "name_en": "Shanghai History Museum",
+      "city": "上海",
+      "category": "博物馆",
+      "osm_kind": "tourism=museum",
+      "lat_gcj": 31.230695,
+      "lng_gcj": 121.471166,
+      "lat_wgs": 31.232617,
+      "lng_wgs": 121.46662,
+      "website": "",
+      "wikidata": "Q779273",
+      "tags": [
+        "museum"
+      ]
+    },
+    {
+      "osm_id": "node/5042033123",
+      "name": "上海市文史研究馆",
+      "name_en": "Shanghai Literature and History Research Institute",
+      "city": "上海",
+      "category": "博物馆",
+      "osm_kind": "tourism=museum",
+      "lat_gcj": 31.210379,
+      "lng_gcj": 121.470272,
+      "lat_wgs": 31.212309,
+      "lng_wgs": 121.465725,
+      "website": "",
+      "wikidata": "",
+      "tags": [
+        "museum"
+      ]
+    },
+    {
+      "osm_id": "node/5042033124",
+      "name": "上海市文史研究馆",
+      "name_en": "Shanghai Literature and History Research Institute",
+      "city": "上海",
+      "category": "博物馆",
+      "osm_kind": "tourism=museum",
+      "lat_gcj": 31.215562,
+      "lng_gcj": 121.467811,
+      "lat_wgs": 31.217483,
+      "lng_wgs": 121.463256,
+      "website": "",
+      "wikidata": "",
+      "tags": [
+        "museum"
+      ]
+    },
+    {
+      "osm_id": "way/1234589226",
+      "name": "上海市档案馆",
+      "name_en": "",
+      "city": "上海",
+      "category": "博物馆",
+      "osm_kind": "tourism=museum",
+      "lat_gcj": 31.198706,
+      "lng_gcj": 121.555964,
+      "lat_wgs": 31.200876,
+      "lng_wgs": 121.551702,
+      "website": "",
+      "wikidata": "",
+      "tags": [
+        "museum"
+      ]
+    },
+    {
+      "osm_id": "node/6886036509",
+      "name": "上海幻觉艺术博物馆",
+      "name_en": "Museum of Illusions Shanghai",
+      "city": "上海",
+      "category": "博物馆",
+      "osm_kind": "tourism=museum",
+      "lat_gcj": 31.237141,
+      "lng_gcj": 121.486766,
+      "lat_wgs": 31.239103,
+      "lng_wgs": 121.482271,
+      "website": "https://museumofillusions.com.cn",
+      "wikidata": "",
+      "tags": [
+        "museum"
+      ]
+    },
+    {
+      "osm_id": "way/298132744",
+      "name": "上海当代艺术博物馆",
+      "name_en": "Power Station of Art",
+      "city": "上海",
+      "category": "博物馆",
+      "osm_kind": "tourism=museum",
+      "lat_gcj": 31.201066,
+      "lng_gcj": 121.498408,
+      "lat_wgs": 31.20308,
+      "lng_wgs": 121.493957,
+      "website": "https://www.powerstationofart.com/",
+      "wikidata": "Q7236419",
+      "tags": [
+        "museum"
+      ]
+    },
+    {
+      "osm_id": "way/40324703",
+      "name": "上海当代艺术馆",
+      "name_en": "Museum of Contemporary Art (MOCA) of Shanghai",
+      "city": "上海",
+      "category": "博物馆",
+      "osm_kind": "tourism=museum",
+      "lat_gcj": 31.231356,
+      "lng_gcj": 121.472864,
+      "lat_wgs": 31.233283,
+      "lng_wgs": 121.468323,
+      "website": "https://www.mocashanghai.org/",
+      "wikidata": "Q3329586",
+      "tags": [
+        "museum"
+      ]
+    },
+    {
+      "osm_id": "node/9949050757",
+      "name": "上海报纸博物馆",
+      "name_en": "",
+      "city": "上海",
+      "category": "博物馆",
+      "osm_kind": "tourism=museum",
+      "lat_gcj": 31.263441,
+      "lng_gcj": 121.481685,
+      "lat_wgs": 31.265377,
+      "lng_wgs": 121.47717,
+      "website": "",
+      "wikidata": "",
+      "tags": [
+        "museum"
+      ]
+    },
+    {
+      "osm_id": "node/1700547897",
+      "name": "上海显高集团产业园",
+      "name_en": "",
+      "city": "上海",
+      "category": "博物馆",
+      "osm_kind": "tourism=museum",
+      "lat_gcj": 31.227411,
+      "lng_gcj": 121.396783,
+      "lat_wgs": 31.229249,
+      "lng_wgs": 121.392134,
+      "website": "",
+      "wikidata": "",
+      "tags": [
+        "museum"
+      ]
+    },
+    {
+      "osm_id": "node/4674819096",
+      "name": "上海杜莎夫人蜡像馆",
+      "name_en": "Madame Tussauds Shanghai",
+      "city": "上海",
+      "category": "博物馆",
+      "osm_kind": "tourism=museum",
+      "lat_gcj": 31.234612,
+      "lng_gcj": 121.473536,
+      "lat_wgs": 31.236539,
+      "lng_wgs": 121.468997,
+      "website": "",
+      "wikidata": "",
+      "tags": [
+        "museum"
+      ]
+    },
+    {
+      "osm_id": "way/47005216",
+      "name": "上海植物园",
+      "name_en": "Shanghai Botanical Garden",
+      "city": "上海",
+      "category": "园林",
+      "osm_kind": "leisure=garden",
+      "lat_gcj": 31.147328,
+      "lng_gcj": 121.44525,
+      "lat_wgs": 31.149236,
+      "lng_wgs": 121.440645,
+      "website": "https://www.shbg.org",
+      "wikidata": "Q2371438",
+      "tags": [
+        "garden"
+      ]
+    },
+    {
+      "osm_id": "way/300799969",
+      "name": "上海欢乐谷",
+      "name_en": "Happy Valley Shanghai",
+      "city": "上海",
+      "category": "乐园",
+      "osm_kind": "tourism=theme_park",
+      "lat_gcj": 31.096371,
+      "lng_gcj": 121.214514,
+      "lat_wgs": 31.098433,
+      "lng_wgs": 121.210072,
+      "website": "https://sh.happyvalley.cn/play/index.shtml",
+      "wikidata": "Q855246",
+      "tags": [
+        "theme_park"
+      ]
+    },
+    {
+      "osm_id": "way/49666570",
+      "name": "上海淞沪抗战纪念公园",
+      "name_en": "",
+      "city": "上海",
+      "category": "公园",
+      "osm_kind": "leisure=park",
+      "lat_gcj": 31.408706,
+      "lng_gcj": 121.493758,
+      "lat_wgs": 31.410627,
+      "lng_wgs": 121.489273,
+      "website": "",
+      "wikidata": "Q17023898",
+      "tags": [
+        "park"
+      ]
+    },
+    {
+      "osm_id": "way/1491796961",
+      "name": "上海淞沪抗战纪念馆",
+      "name_en": "",
+      "city": "上海",
+      "category": "博物馆",
+      "osm_kind": "tourism=museum",
+      "lat_gcj": 31.410119,
+      "lng_gcj": 121.495216,
+      "lat_wgs": 31.412044,
+      "lng_wgs": 121.490736,
+      "website": "",
+      "wikidata": "",
+      "tags": [
+        "museum"
+      ]
+    },
+    {
+      "osm_id": "way/1491796959",
+      "name": "上海淞沪抗战纪念馆-东楼",
+      "name_en": "",
+      "city": "上海",
+      "category": "博物馆",
+      "osm_kind": "tourism=museum",
+      "lat_gcj": 31.410069,
+      "lng_gcj": 121.495606,
+      "lat_wgs": 31.411994,
+      "lng_wgs": 121.491127,
+      "website": "",
+      "wikidata": "",
+      "tags": [
+        "museum"
+      ]
+    },
+    {
+      "osm_id": "way/206608461",
+      "name": "上海犹太难民纪念馆",
+      "name_en": "Shanghai Jewish Refugee Museum",
+      "city": "上海",
+      "category": "博物馆",
+      "osm_kind": "tourism=museum",
+      "lat_gcj": 31.254166,
+      "lng_gcj": 121.509151,
+      "lat_wgs": 31.256188,
+      "lng_wgs": 121.504734,
+      "website": "",
+      "wikidata": "Q11078482",
+      "tags": [
+        "museum"
+      ]
+    },
+    {
+      "osm_id": "way/10691100",
+      "name": "上海环球金融中心",
+      "name_en": "Shanghai World Financial Center",
+      "city": "上海",
+      "category": "景点",
+      "osm_kind": "tourism=attraction",
+      "lat_gcj": 31.234566,
+      "lng_gcj": 121.507414,
+      "lat_wgs": 31.236591,
+      "lng_wgs": 121.502993,
+      "website": "https://www.swfc-shanghai.com/?&l=cn",
+      "wikidata": "Q80852",
+      "tags": [
+        "attraction"
+      ]
+    },
+    {
+      "osm_id": "node/4406330897",
+      "name": "上海玻璃博物馆",
+      "name_en": "Shanghai Glass museum",
+      "city": "上海",
+      "category": "博物馆",
+      "osm_kind": "tourism=museum",
+      "lat_gcj": 31.343797,
+      "lng_gcj": 121.471877,
+      "lat_wgs": 31.345676,
+      "lng_wgs": 121.467324,
+      "website": "",
+      "wikidata": "Q10867978",
+      "tags": [
+        "museum"
+      ]
+    },
+    {
+      "osm_id": "node/5053277922",
+      "name": "上海琉璃艺术博物馆",
+      "name_en": "Shanghai Liuli Art Museum",
+      "city": "上海",
+      "category": "博物馆",
+      "osm_kind": "tourism=museum",
+      "lat_gcj": 31.207891,
+      "lng_gcj": 121.470345,
+      "lat_wgs": 31.209822,
+      "lng_wgs": 121.465799,
+      "website": "",
+      "wikidata": "",
+      "tags": [
+        "museum"
+      ]
+    },
+    {
+      "osm_id": "node/8356886422",
+      "name": "上海电影博物馆",
+      "name_en": "Shanghai Film Museum",
+      "city": "上海",
+      "category": "博物馆",
+      "osm_kind": "tourism=museum",
+      "lat_gcj": 31.186213,
+      "lng_gcj": 121.438277,
+      "lat_wgs": 31.188091,
+      "lng_wgs": 121.433655,
+      "website": "",
+      "wikidata": "",
+      "tags": [
+        "museum"
+      ]
+    },
+    {
+      "osm_id": "node/5876435885",
+      "name": "上海益民食品一厂历史展示馆",
+      "name_en": "",
+      "city": "上海",
+      "category": "博物馆",
+      "osm_kind": "tourism=museum",
+      "lat_gcj": 31.261639,
+      "lng_gcj": 121.493691,
+      "lat_wgs": 31.263611,
+      "lng_wgs": 121.489218,
+      "website": "",
+      "wikidata": "",
+      "tags": [
+        "museum"
+      ]
+    },
+    {
+      "osm_id": "way/43927496",
+      "name": "上海科技馆",
+      "name_en": "Shanghai Science and Technology Museum",
+      "city": "上海",
+      "category": "博物馆",
+      "osm_kind": "tourism=museum",
+      "lat_gcj": 31.21825,
+      "lng_gcj": 121.541658,
+      "lat_wgs": 31.220378,
+      "lng_wgs": 121.537355,
+      "website": "https://en.sstm.org.cn",
+      "wikidata": "Q855376",
+      "tags": [
+        "museum"
+      ]
+    },
+    {
+      "osm_id": "node/12127449455",
+      "name": "上海纺织博物馆",
+      "name_en": "Shanghai Textile Museum",
+      "city": "上海",
+      "category": "博物馆",
+      "osm_kind": "tourism=museum",
+      "lat_gcj": 31.246785,
+      "lng_gcj": 121.446139,
+      "lat_wgs": 31.248646,
+      "lng_wgs": 121.441527,
+      "website": "",
+      "wikidata": "Q10868014",
+      "tags": [
+        "museum"
+      ]
+    },
+    {
+      "osm_id": "way/425762388",
+      "name": "上海自然博物馆",
+      "name_en": "Shanghai Natural History Museum",
+      "city": "上海",
+      "category": "博物馆",
+      "osm_kind": "tourism=museum",
+      "lat_gcj": 31.234878,
+      "lng_gcj": 121.462617,
+      "lat_wgs": 31.236777,
+      "lng_wgs": 121.458046,
+      "website": "http://www.snhm.org.cn:7070/eg/index.htm",
+      "wikidata": "Q1312291",
+      "tags": [
+        "museum"
+      ]
+    },
+    {
+      "osm_id": "way/189577232",
+      "name": "上海艺仓美术馆",
+      "name_en": "Yicang Art Museum of Shanghai",
+      "city": "上海",
+      "category": "博物馆",
+      "osm_kind": "tourism=museum",
+      "lat_gcj": 31.216479,
+      "lng_gcj": 121.512444,
+      "lat_wgs": 31.218527,
+      "lng_wgs": 121.508043,
+      "website": "",
+      "wikidata": "",
+      "tags": [
+        "museum"
+      ]
+    },
+    {
+      "osm_id": "way/642489059",
+      "name": "上海艺术礼品博物馆",
+      "name_en": "",
+      "city": "上海",
+      "category": "美术馆",
+      "osm_kind": "tourism=gallery",
+      "lat_gcj": 31.210958,
+      "lng_gcj": 121.414554,
+      "lat_wgs": 31.212802,
+      "lng_wgs": 121.409906,
+      "website": "",
+      "wikidata": "",
+      "tags": [
+        "gallery"
+      ]
+    },
+    {
+      "osm_id": "node/10220959758",
+      "name": "上海观复博物馆",
+      "name_en": "",
+      "city": "上海",
+      "category": "博物馆",
+      "osm_kind": "tourism=museum",
+      "lat_gcj": 31.233742,
+      "lng_gcj": 121.505919,
+      "lat_wgs": 31.235763,
+      "lng_wgs": 121.501492,
+      "website": "",
+      "wikidata": "",
+      "tags": [
+        "museum"
+      ]
+    },
+    {
+      "osm_id": "way/494725605",
+      "name": "上海迪士尼乐园",
+      "name_en": "Shanghai Disneyland",
+      "city": "上海",
+      "category": "乐园",
+      "osm_kind": "tourism=theme_park",
+      "lat_gcj": 31.143371,
+      "lng_gcj": 121.660675,
+      "lat_wgs": 31.145553,
+      "lng_wgs": 121.656422,
+      "website": "https://www.shanghaidisneyresort.com/destinations/theme-park/",
+      "wikidata": "Q865312",
+      "tags": [
+        "theme_park"
+      ]
+    },
+    {
+      "osm_id": "node/12127067458",
+      "name": "上海造币博物馆",
+      "name_en": "Shanghai Mint Museum",
+      "city": "上海",
+      "category": "博物馆",
+      "osm_kind": "tourism=museum",
+      "lat_gcj": 31.249107,
+      "lng_gcj": 121.436872,
+      "lat_wgs": 31.250953,
+      "lng_wgs": 121.432243,
+      "website": "https://www.cbpm.cn/cn/aboutus/struct/tzqyqb/201910/t20191017_2661.html",
+      "wikidata": "Q129567044",
+      "tags": [
+        "museum"
+      ]
+    },
+    {
+      "osm_id": "way/182969057",
+      "name": "上海野生动物园",
+      "name_en": "Shanghai Wild Animal Park",
+      "city": "上海",
+      "category": "动物园",
+      "osm_kind": "tourism=zoo",
+      "lat_gcj": 31.055849,
+      "lng_gcj": 121.722621,
+      "lat_wgs": 31.057974,
+      "lng_wgs": 121.71827,
+      "website": "https://www.shwzoo.com/",
+      "wikidata": "Q6140007",
+      "tags": [
+        "zoo"
+      ]
+    },
+    {
+      "osm_id": "node/662708794",
+      "name": "上海铁路博物馆",
+      "name_en": "Shanghai Railways Museum",
+      "city": "上海",
+      "category": "博物馆",
+      "osm_kind": "tourism=museum",
+      "lat_gcj": 31.250059,
+      "lng_gcj": 121.476321,
+      "lat_wgs": 31.251986,
+      "lng_wgs": 121.47179,
+      "website": "",
+      "wikidata": "Q7488495",
+      "tags": [
+        "museum"
+      ]
+    },
+    {
+      "osm_id": "node/12262727530",
+      "name": "上海雷锋史料陈列馆",
+      "name_en": "",
+      "city": "上海",
+      "category": "博物馆",
+      "osm_kind": "tourism=museum",
+      "lat_gcj": 31.038763,
+      "lng_gcj": 121.750063,
+      "lat_wgs": 31.040879,
+      "lng_wgs": 121.745701,
+      "website": "",
+      "wikidata": "",
+      "tags": [
+        "museum"
+      ]
+    },
+    {
+      "osm_id": "way/490656166",
+      "name": "世博会博物馆",
+      "name_en": "World Expo Museum",
+      "city": "上海",
+      "category": "博物馆",
+      "osm_kind": "tourism=museum",
+      "lat_gcj": 31.194867,
+      "lng_gcj": 121.482113,
+      "lat_wgs": 31.196836,
+      "lng_wgs": 121.477606,
+      "website": "http://www.expo-museum.cn/sbbwg/n55/index.html",
+      "wikidata": "Q16858547",
+      "tags": [
+        "museum"
+      ]
+    },
+    {
+      "osm_id": "way/1208662450",
+      "name": "世界技能博物馆",
+      "name_en": "World Skills Museum",
+      "city": "上海",
+      "category": "博物馆",
+      "osm_kind": "tourism=museum",
+      "lat_gcj": 31.255836,
+      "lng_gcj": 121.541528,
+      "lat_wgs": 31.257947,
+      "lng_wgs": 121.537222,
+      "website": "",
+      "wikidata": "",
+      "tags": [
+        "museum"
+      ]
+    },
+    {
+      "osm_id": "node/5699277953",
+      "name": "东方乐器博物馆",
+      "name_en": "Museum of Oriental Musical Instruments",
+      "city": "上海",
+      "category": "博物馆",
+      "osm_kind": "tourism=museum",
+      "lat_gcj": 31.203483,
+      "lng_gcj": 121.44449,
+      "lat_wgs": 31.205361,
+      "lng_wgs": 121.439878,
+      "website": "",
+      "wikidata": "Q85873949",
+      "tags": [
+        "museum"
+      ]
+    },
+    {
+      "osm_id": "way/372180467",
+      "name": "中共一大会址",
+      "name_en": "Site of the First Congress of the CPC",
+      "city": "上海",
+      "category": "博物馆",
+      "osm_kind": "tourism=museum",
+      "lat_gcj": 31.220135,
+      "lng_gcj": 121.475164,
+      "lat_wgs": 31.222072,
+      "lng_wgs": 121.470632,
+      "website": "",
+      "wikidata": "",
+      "tags": [
+        "museum"
+      ]
+    },
+    {
+      "osm_id": "way/435452367",
+      "name": "中共一大纪念馆",
+      "name_en": "Site of the First National Congress of the Chinese Communist Party",
+      "city": "上海",
+      "category": "博物馆",
+      "osm_kind": "tourism=museum",
+      "lat_gcj": 31.219777,
+      "lng_gcj": 121.475834,
+      "lat_wgs": 31.221717,
+      "lng_wgs": 121.471304,
+      "website": "",
+      "wikidata": "Q41728",
+      "tags": [
+        "museum"
+      ]
+    },
+    {
+      "osm_id": "node/4211961753",
+      "name": "中共四大纪念馆",
+      "name_en": "The Memorial Site of the 4th National Congress of the Communist Party of China",
+      "city": "上海",
+      "category": "博物馆",
+      "osm_kind": "tourism=museum",
+      "lat_gcj": 31.255206,
+      "lng_gcj": 121.484916,
+      "lat_wgs": 31.257155,
+      "lng_wgs": 121.480413,
+      "website": "",
+      "wikidata": "",
+      "tags": [
+        "museum"
+      ]
+    },
+    {
+      "osm_id": "way/416291538",
+      "name": "中兴公园",
+      "name_en": "",
+      "city": "上海",
+      "category": "公园",
+      "osm_kind": "leisure=park",
+      "lat_gcj": 31.255036,
+      "lng_gcj": 121.469834,
+      "lat_wgs": 31.256945,
+      "lng_wgs": 121.465282,
+      "website": "",
+      "wikidata": "Q134537944",
+      "tags": [
+        "park"
+      ]
+    },
+    {
+      "osm_id": "way/206382288",
+      "name": "中华艺术宫",
+      "name_en": "China Art Museum",
+      "city": "上海",
+      "category": "博物馆",
+      "osm_kind": "tourism=museum",
+      "lat_gcj": 31.184374,
+      "lng_gcj": 121.494336,
+      "lat_wgs": 31.186383,
+      "lng_wgs": 121.489872,
+      "website": "https://www.artmuseumonline.org",
+      "wikidata": "Q5099572",
+      "tags": [
+        "museum"
+      ]
+    },
+    {
+      "osm_id": "node/13113949155",
+      "name": "中国3D打印文化博物馆",
+      "name_en": "China 3D Printing Cultural Museum",
+      "city": "上海",
+      "category": "博物馆",
+      "osm_kind": "tourism=museum",
+      "lat_gcj": 31.344757,
+      "lng_gcj": 121.434812,
+      "lat_wgs": 31.346563,
+      "lng_wgs": 121.430172,
+      "website": "https://i3dpworld.com",
+      "wikidata": "",
+      "tags": [
+        "museum"
+      ]
+    },
+    {
+      "osm_id": "way/985832361",
+      "name": "中国乒乓球博物馆",
+      "name_en": "",
+      "city": "上海",
+      "category": "博物馆",
+      "osm_kind": "tourism=museum",
+      "lat_gcj": 31.193276,
+      "lng_gcj": 121.481125,
+      "lat_wgs": 31.195243,
+      "lng_wgs": 121.476615,
+      "website": "",
+      "wikidata": "",
+      "tags": [
+        "museum"
+      ]
+    },
+    {
+      "osm_id": "way/1210209368",
+      "name": "中国乳业博物馆",
+      "name_en": "",
+      "city": "上海",
+      "category": "博物馆",
+      "osm_kind": "tourism=museum",
+      "lat_gcj": 31.295263,
+      "lng_gcj": 121.422505,
+      "lat_wgs": 31.297074,
+      "lng_wgs": 121.417854,
+      "website": "",
+      "wikidata": "",
+      "tags": [
+        "museum"
+      ]
+    },
+    {
+      "osm_id": "node/10763850644",
+      "name": "中国共产党第一次全国代表大会代表宿舍旧址",
+      "name_en": "Former dorm. for delegates to the 1 National Congress of the CPC",
+      "city": "上海",
+      "category": "景点",
+      "osm_kind": "tourism=attraction",
+      "lat_gcj": 31.221625,
+      "lng_gcj": 121.475747,
+      "lat_wgs": 31.223563,
+      "lng_wgs": 121.471217,
+      "website": "",
+      "wikidata": "Q19852026",
+      "tags": [
+        "attraction"
+      ]
+    },
+    {
+      "osm_id": "node/13339589514",
+      "name": "中国劳动组合书记部旧址陈列馆",
+      "name_en": "Former Site of the Secretariat of the Chinese Labor Union Exhibition Hall",
+      "city": "上海",
+      "category": "博物馆",
+      "osm_kind": "tourism=museum",
+      "lat_gcj": 31.237874,
+      "lng_gcj": 121.463805,
+      "lat_wgs": 31.239775,
+      "lng_wgs": 121.459237,
+      "website": "",
+      "wikidata": "",
+      "tags": [
+        "museum"
+      ]
+    },
+    {
+      "osm_id": "way/166776713",
+      "name": "中国武术博物馆",
+      "name_en": "Chinese Wushu Museum",
+      "city": "上海",
+      "category": "博物馆",
+      "osm_kind": "tourism=museum",
+      "lat_gcj": 31.314098,
+      "lng_gcj": 121.527791,
+      "lat_wgs": 31.31615,
+      "lng_wgs": 121.523435,
+      "website": "",
+      "wikidata": "Q10873847",
+      "tags": [
+        "museum"
+      ]
+    },
+    {
+      "osm_id": "way/1004582323",
+      "name": "中国烟草博物馆",
+      "name_en": "",
+      "city": "上海",
+      "category": "博物馆",
+      "osm_kind": "tourism=museum",
+      "lat_gcj": 31.261367,
+      "lng_gcj": 121.518401,
+      "lat_wgs": 31.263412,
+      "lng_wgs": 121.514017,
+      "website": "",
+      "wikidata": "",
+      "tags": [
+        "museum"
+      ]
+    },
+    {
+      "osm_id": "way/1205511397",
+      "name": "中国留学生博物馆",
+      "name_en": "",
+      "city": "上海",
+      "category": "博物馆",
+      "osm_kind": "tourism=museum",
+      "lat_gcj": 31.049459,
+      "lng_gcj": 121.244754,
+      "lat_wgs": 31.051574,
+      "lng_wgs": 121.240343,
+      "website": "",
+      "wikidata": "",
+      "tags": [
+        "museum"
+      ]
+    },
+    {
+      "osm_id": "node/4823869418",
+      "name": "中国社会主义青年团中央机关旧址",
+      "name_en": "Site of the Socialist Youth League of China",
+      "city": "上海",
+      "category": "博物馆",
+      "osm_kind": "tourism=museum",
+      "lat_gcj": 31.220061,
+      "lng_gcj": 121.468369,
+      "lat_wgs": 31.221981,
+      "lng_wgs": 121.463816,
+      "website": "",
+      "wikidata": "",
+      "tags": [
+        "museum"
+      ]
+    },
+    {
+      "osm_id": "way/1436305847",
+      "name": "中国股票博物馆",
+      "name_en": "",
+      "city": "上海",
+      "category": "博物馆",
+      "osm_kind": "tourism=museum",
+      "lat_gcj": 31.271766,
+      "lng_gcj": 121.275202,
+      "lat_wgs": 31.273761,
+      "lng_wgs": 121.270761,
+      "website": "",
+      "wikidata": "",
+      "tags": [
+        "museum"
+      ]
+    },
+    {
+      "osm_id": "node/4710090879",
+      "name": "中国证券博物馆",
+      "name_en": "",
+      "city": "上海",
+      "category": "博物馆",
+      "osm_kind": "tourism=museum",
+      "lat_gcj": 31.244165,
+      "lng_gcj": 121.490882,
+      "lat_wgs": 31.246136,
+      "lng_wgs": 121.486401,
+      "website": "",
+      "wikidata": "",
+      "tags": [
+        "heritage",
+        "museum"
+      ]
+    },
+    {
+      "osm_id": "way/45220427",
+      "name": "中山公园",
+      "name_en": "Zhongshan Park",
+      "city": "上海",
+      "category": "公园",
+      "osm_kind": "leisure=park",
+      "lat_gcj": 31.221665,
+      "lng_gcj": 121.418599,
+      "lat_wgs": 31.223507,
+      "lng_wgs": 121.413952,
+      "website": "",
+      "wikidata": "Q841670",
+      "tags": [
+        "park"
+      ]
+    },
+    {
+      "osm_id": "node/11257171688",
+      "name": "乐画美术馆",
+      "name_en": "",
+      "city": "上海",
+      "category": "美术馆",
+      "osm_kind": "tourism=gallery",
+      "lat_gcj": 31.093311,
+      "lng_gcj": 121.589646,
+      "lat_wgs": 31.09558,
+      "lng_wgs": 121.58545,
+      "website": "",
+      "wikidata": "",
+      "tags": [
+        "gallery"
+      ]
+    },
+    {
+      "osm_id": "way/62072384",
+      "name": "九曲桥",
+      "name_en": "Nine-Zigzag Bridge",
+      "city": "上海",
+      "category": "景点",
+      "osm_kind": "tourism=attraction",
+      "lat_gcj": 31.226725,
+      "lng_gcj": 121.491873,
+      "lat_wgs": 31.228707,
+      "lng_wgs": 121.487397,
+      "website": "",
+      "wikidata": "Q123335448",
+      "tags": [
+        "attraction"
+      ]
+    },
+    {
+      "osm_id": "way/39763744",
+      "name": "人民公园",
+      "name_en": "People's Park",
+      "city": "上海",
+      "category": "公园",
+      "osm_kind": "leisure=park",
+      "lat_gcj": 31.232086,
+      "lng_gcj": 121.473124,
+      "lat_wgs": 31.234013,
+      "lng_wgs": 121.468585,
+      "website": "",
+      "wikidata": "Q7165653",
+      "tags": [
+        "park"
+      ]
+    },
+    {
+      "osm_id": "way/47007059",
+      "name": "人民英雄纪念塔",
+      "name_en": "Monument to the People's Heroes",
+      "city": "上海",
+      "category": "景点",
+      "osm_kind": "tourism=attraction",
+      "lat_gcj": 31.242303,
+      "lng_gcj": 121.491407,
+      "lat_wgs": 31.244277,
+      "lng_wgs": 121.486927,
+      "website": "",
+      "wikidata": "Q6906900",
+      "tags": [
+        "monument",
+        "attraction"
+      ]
+    },
+    {
+      "osm_id": "way/531432744",
+      "name": "人然合一现代农业生态园",
+      "name_en": "Renran Heyi Modern Agriculture Ecological Garden",
+      "city": "上海",
+      "category": "乐园",
+      "osm_kind": "tourism=theme_park",
+      "lat_gcj": 31.153396,
+      "lng_gcj": 121.220057,
+      "lat_wgs": 31.155434,
+      "lng_wgs": 121.215617,
+      "website": "",
+      "wikidata": "",
+      "tags": [
+        "theme_park"
+      ]
+    },
+    {
+      "osm_id": "node/11552913515",
+      "name": "仰贤堂",
+      "name_en": "Yangxian Hall",
+      "city": "上海",
+      "category": "博物馆",
+      "osm_kind": "tourism=museum",
+      "lat_gcj": 31.345492,
+      "lng_gcj": 121.583818,
+      "lat_wgs": 31.34764,
+      "lng_wgs": 121.579595,
+      "website": "",
+      "wikidata": "",
+      "tags": [
+        "museum"
+      ]
+    },
+    {
+      "osm_id": "way/1447170303",
+      "name": "余德耀美术馆",
+      "name_en": "",
+      "city": "上海",
+      "category": "博物馆",
+      "osm_kind": "tourism=museum",
+      "lat_gcj": 31.189327,
+      "lng_gcj": 121.277328,
+      "lat_wgs": 31.191358,
+      "lng_wgs": 121.272892,
+      "website": "",
+      "wikidata": "",
+      "tags": [
+        "museum"
+      ]
+    },
+    {
+      "osm_id": "way/256259778",
+      "name": "光启公园",
+      "name_en": "Guangqi Park",
+      "city": "上海",
+      "category": "公园",
+      "osm_kind": "leisure=park",
+      "lat_gcj": 31.189675,
+      "lng_gcj": 121.434587,
+      "lat_wgs": 31.191546,
+      "lng_wgs": 121.42996,
+      "website": "",
+      "wikidata": "Q41940",
+      "tags": [
+        "park"
+      ]
+    },
+    {
+      "osm_id": "way/39176862",
+      "name": "共青森林公园",
+      "name_en": "Gongqing National Forest Park",
+      "city": "上海",
+      "category": "公园",
+      "osm_kind": "leisure=park",
+      "lat_gcj": 31.318689,
+      "lng_gcj": 121.551645,
+      "lat_wgs": 31.320798,
+      "lng_wgs": 121.547362,
+      "website": "",
+      "wikidata": "Q3274653",
+      "tags": [
+        "park"
+      ]
+    },
+    {
+      "osm_id": "node/5494519825",
+      "name": "刘海粟旧居",
+      "name_en": "Shanghai Liu Haisu Former Residence",
+      "city": "上海",
+      "category": "景点",
+      "osm_kind": "tourism=attraction",
+      "lat_gcj": 31.215648,
+      "lng_gcj": 121.471475,
+      "lat_wgs": 31.217578,
+      "lng_wgs": 121.466932,
+      "website": "",
+      "wikidata": "Q59601035",
+      "tags": [
+        "attraction"
+      ]
+    },
+    {
+      "osm_id": "node/4166717989",
+      "name": "刘海粟美术馆",
+      "name_en": "Liu Haisu Art Museum",
+      "city": "上海",
+      "category": "博物馆",
+      "osm_kind": "tourism=museum",
+      "lat_gcj": 31.209509,
+      "lng_gcj": 121.419264,
+      "lat_wgs": 31.211356,
+      "lng_wgs": 121.414619,
+      "website": "",
+      "wikidata": "Q56051945",
+      "tags": [
+        "museum"
+      ]
+    },
+    {
+      "osm_id": "way/495378407",
+      "name": "创极速光轮",
+      "name_en": "TRON Lightcycle Power Run",
+      "city": "上海",
+      "category": "景点",
+      "osm_kind": "tourism=attraction",
+      "lat_gcj": 31.142096,
+      "lng_gcj": 121.656132,
+      "lat_wgs": 31.144287,
+      "lng_wgs": 121.651887,
+      "website": "",
+      "wikidata": "Q22666883",
+      "tags": [
+        "attraction"
+      ]
+    },
+    {
+      "osm_id": "way/495387203",
+      "name": "加勒比海盗-沉落宝藏之战",
+      "name_en": "Pirates of the Caribbean-Battle for the Sunken Treasure",
+      "city": "上海",
+      "category": "景点",
+      "osm_kind": "tourism=attraction",
+      "lat_gcj": 31.145654,
+      "lng_gcj": 121.6624,
+      "lat_wgs": 31.147832,
+      "lng_wgs": 121.658143,
+      "website": "https://www.shanghaidisneyresort.com/attractions/pirates-of-caribbean/",
+      "wikidata": "Q22806783",
+      "tags": [
+        "attraction"
+      ]
+    },
+    {
+      "osm_id": "node/4062613411",
+      "name": "十二朋友园",
+      "name_en": "Garden of the Twelve Friends",
+      "city": "上海",
+      "category": "景点",
+      "osm_kind": "tourism=attraction",
+      "lat_gcj": 31.142977,
+      "lng_gcj": 121.660999,
+      "lat_wgs": 31.145158,
+      "lng_wgs": 121.656745,
+      "website": "https://www.shanghaidisneyresort.com/attractions/garden-twelve-friends/",
+      "wikidata": "",
+      "tags": [
+        "attraction"
+      ]
+    },
+    {
+      "osm_id": "way/1005928422",
+      "name": "南京路上好八连事迹展览馆",
+      "name_en": "",
+      "city": "上海",
+      "category": "博物馆",
+      "osm_kind": "tourism=museum",
+      "lat_gcj": 31.314436,
+      "lng_gcj": 121.40444,
+      "lat_wgs": 31.316235,
+      "lng_wgs": 121.399781,
+      "website": "",
+      "wikidata": "",
+      "tags": [
+        "museum"
+      ]
+    },
+    {
+      "osm_id": "way/985832362",
+      "name": "卢湾城市规划展览馆",
+      "name_en": "",
+      "city": "上海",
+      "category": "博物馆",
+      "osm_kind": "tourism=museum",
+      "lat_gcj": 31.191666,
+      "lng_gcj": 121.476429,
+      "lat_wgs": 31.193621,
+      "lng_wgs": 121.471904,
+      "website": "",
+      "wikidata": "",
+      "tags": [
+        "museum"
+      ]
+    },
+    {
+      "osm_id": "way/228110461",
+      "name": "古城公园",
+      "name_en": "Gucheng Park",
+      "city": "上海",
+      "category": "公园",
+      "osm_kind": "leisure=park",
+      "lat_gcj": 31.228668,
+      "lng_gcj": 121.493769,
+      "lat_wgs": 31.230655,
+      "lng_wgs": 121.489299,
+      "website": "",
+      "wikidata": "Q15925003",
+      "tags": [
+        "park"
+      ]
+    },
+    {
+      "osm_id": "way/183944730",
+      "name": "古猗园",
+      "name_en": "Guyi Garden",
+      "city": "上海",
+      "category": "公园",
+      "osm_kind": "leisure=park",
+      "lat_gcj": 31.292066,
+      "lng_gcj": 121.316683,
+      "lat_wgs": 31.293996,
+      "lng_wgs": 121.31217,
+      "website": "http://guyigarden.com",
+      "wikidata": "Q5622827",
+      "tags": [
+        "park"
+      ]
+    },
+    {
+      "osm_id": "node/4062612683",
+      "name": "古迹探索营",
+      "name_en": "Camp Discovery",
+      "city": "上海",
+      "category": "景点",
+      "osm_kind": "tourism=attraction",
+      "lat_gcj": 31.143746,
+      "lng_gcj": 121.663869,
+      "lat_wgs": 31.145922,
+      "lng_wgs": 121.65961,
+      "website": "https://www.shanghaidisneyresort.com/attractions/camp-discovery/",
+      "wikidata": "",
+      "tags": [
+        "attraction"
+      ]
+    },
+    {
+      "osm_id": "way/629862306",
+      "name": "召稼楼景区",
+      "name_en": "",
+      "city": "上海",
+      "category": "乐园",
+      "osm_kind": "tourism=theme_park",
+      "lat_gcj": 31.073649,
+      "lng_gcj": 121.54942,
+      "lat_wgs": 31.075872,
+      "lng_wgs": 121.545151,
+      "website": "",
+      "wikidata": "",
+      "tags": [
+        "park",
+        "theme_park"
+      ]
+    },
+    {
+      "osm_id": "way/405466630",
+      "name": "叶家花园",
+      "name_en": "Yejia Garden",
+      "city": "上海",
+      "category": "公园",
+      "osm_kind": "leisure=park",
+      "lat_gcj": 31.304374,
+      "lng_gcj": 121.502224,
+      "lat_wgs": 31.306354,
+      "lng_wgs": 121.497779,
+      "website": "",
+      "wikidata": "Q125546915",
+      "tags": [
+        "park"
+      ]
+    },
+    {
+      "osm_id": "way/132732347",
+      "name": "吴淞炮台湾湿地森林公园",
+      "name_en": "Wusong Paotaiwan Wetlands Forest Park",
+      "city": "上海",
+      "category": "公园",
+      "osm_kind": "leisure=park",
+      "lat_gcj": 31.398238,
+      "lng_gcj": 121.509067,
+      "lat_wgs": 31.400207,
+      "lng_wgs": 121.504638,
+      "website": "",
+      "wikidata": "Q17023426",
+      "tags": [
+        "park"
+      ]
+    },
+    {
+      "osm_id": "way/494979837",
+      "name": "喷气背包飞行器",
+      "name_en": "Jet Packs",
+      "city": "上海",
+      "category": "景点",
+      "osm_kind": "tourism=attraction",
+      "lat_gcj": 31.141569,
+      "lng_gcj": 121.658645,
+      "lat_wgs": 31.143755,
+      "lng_wgs": 121.654395,
+      "website": "https://www.shanghaidisneyresort.com/attractions/jet-packs/",
+      "wikidata": "",
+      "tags": [
+        "attraction"
+      ]
+    },
+    {
+      "osm_id": "node/1744725742",
+      "name": "嘉定博物馆",
+      "name_en": "Jiading Museum",
+      "city": "上海",
+      "category": "博物馆",
+      "osm_kind": "tourism=museum",
+      "lat_gcj": 31.38094,
+      "lng_gcj": 121.253233,
+      "lat_wgs": 31.382904,
+      "lng_wgs": 121.248794,
+      "website": "",
+      "wikidata": "",
+      "tags": [
+        "museum"
+      ]
+    },
+    {
+      "osm_id": "node/11562464585",
+      "name": "嘉定博物馆",
+      "name_en": "Jiading Museum",
+      "city": "上海",
+      "category": "博物馆",
+      "osm_kind": "tourism=museum",
+      "lat_gcj": 31.386706,
+      "lng_gcj": 121.251897,
+      "lat_wgs": 31.388668,
+      "lng_wgs": 121.247458,
+      "website": "",
+      "wikidata": "",
+      "tags": [
+        "museum"
+      ]
+    },
+    {
+      "osm_id": "node/11875486648",
+      "name": "嘉源海美术馆",
+      "name_en": "",
+      "city": "上海",
+      "category": "博物馆",
+      "osm_kind": "tourism=museum",
+      "lat_gcj": 31.380464,
+      "lng_gcj": 121.314536,
+      "lat_wgs": 31.382367,
+      "lng_wgs": 121.31002,
+      "website": "",
+      "wikidata": "",
+      "tags": [
+        "museum"
+      ]
+    },
+    {
+      "osm_id": "node/13865467501",
+      "name": "嘉艺术",
+      "name_en": "Jia Art",
+      "city": "上海",
+      "category": "博物馆",
+      "osm_kind": "tourism=museum",
+      "lat_gcj": 31.229145,
+      "lng_gcj": 121.390397,
+      "lat_wgs": 31.230986,
+      "lng_wgs": 121.385752,
+      "website": "",
+      "wikidata": "",
+      "tags": [
+        "museum"
+      ]
+    },
+    {
+      "osm_id": "node/9722142314",
+      "name": "圆明讲堂YMSY",
+      "name_en": "",
+      "city": "上海",
+      "category": "美术馆",
+      "osm_kind": "tourism=gallery",
+      "lat_gcj": 31.217872,
+      "lng_gcj": 121.437964,
+      "lat_wgs": 31.219733,
+      "lng_wgs": 121.433339,
+      "website": "",
+      "wikidata": "",
+      "tags": [
+        "gallery"
+      ]
+    },
+    {
+      "osm_id": "way/39961770",
+      "name": "复兴公园",
+      "name_en": "Fuxing Park",
+      "city": "上海",
+      "category": "景点",
+      "osm_kind": "tourism=attraction",
+      "lat_gcj": 31.217182,
+      "lng_gcj": 121.469074,
+      "lat_wgs": 31.219105,
+      "lng_wgs": 121.464524,
+      "website": "",
+      "wikidata": "Q5510954",
+      "tags": [
+        "park",
+        "attraction"
+      ]
+    },
+    {
+      "osm_id": "node/5156435622",
+      "name": "外滩历史纪念馆",
+      "name_en": "Bund History Museum",
+      "city": "上海",
+      "category": "博物馆",
+      "osm_kind": "tourism=museum",
+      "lat_gcj": 31.242238,
+      "lng_gcj": 121.491249,
+      "lat_wgs": 31.244211,
+      "lng_wgs": 121.486769,
+      "website": "",
+      "wikidata": "",
+      "tags": [
+        "museum"
+      ]
+    },
+    {
+      "osm_id": "way/871712752",
+      "name": "大华行知公园",
+      "name_en": "",
+      "city": "上海",
+      "category": "公园",
+      "osm_kind": "leisure=park",
+      "lat_gcj": 31.278281,
+      "lng_gcj": 121.410565,
+      "lat_wgs": 31.280095,
+      "lng_wgs": 121.405909,
+      "website": "",
+      "wikidata": "Q16868449",
+      "tags": [
+        "park"
+      ]
+    },
+    {
+      "osm_id": "way/428380180",
+      "name": "天山公园",
+      "name_en": "Tianshan Park",
+      "city": "上海",
+      "category": "公园",
+      "osm_kind": "leisure=park",
+      "lat_gcj": 31.210024,
+      "lng_gcj": 121.415539,
+      "lat_wgs": 31.21187,
+      "lng_wgs": 121.410891,
+      "website": "",
+      "wikidata": "Q10939428",
+      "tags": [
+        "park"
+      ]
+    },
+    {
+      "osm_id": "node/4062667177",
+      "name": "太空幸会史迪奇",
+      "name_en": "Stitch Encounter",
+      "city": "上海",
+      "category": "景点",
+      "osm_kind": "tourism=attraction",
+      "lat_gcj": 31.141237,
+      "lng_gcj": 121.658275,
+      "lat_wgs": 31.143424,
+      "lng_wgs": 121.654026,
+      "website": "https://www.shanghaidisneyresort.com/attractions/stitch-encounter/",
+      "wikidata": "Q3100524",
+      "tags": [
+        "attraction"
+      ]
+    },
+    {
+      "osm_id": "way/494348161",
+      "name": "奇幻童话城堡",
+      "name_en": "Enchanted Storybook Castle",
+      "city": "上海",
+      "category": "景点",
+      "osm_kind": "tourism=attraction",
+      "lat_gcj": 31.143583,
+      "lng_gcj": 121.659557,
+      "lat_wgs": 31.145767,
+      "lng_wgs": 121.655305,
+      "website": "https://www.shanghaidisneyresort.com/attractions/enchanted-storybook-castle/",
+      "wikidata": "Q21512567",
+      "tags": [
+        "castle",
+        "attraction"
+      ]
+    },
+    {
+      "osm_id": "way/1368416474",
+      "name": "如轼美术馆",
+      "name_en": "Ruchy Gallery",
+      "city": "上海",
+      "category": "美术馆",
+      "osm_kind": "tourism=gallery",
+      "lat_gcj": 31.280053,
+      "lng_gcj": 121.424107,
+      "lat_wgs": 31.281872,
+      "lng_wgs": 121.419459,
+      "website": "",
+      "wikidata": "",
+      "tags": [
+        "gallery"
+      ]
+    },
+    {
+      "osm_id": "node/13816983901",
+      "name": "季高兔窝窝PANCOAT乐园",
+      "name_en": "",
+      "city": "上海",
+      "category": "乐园",
+      "osm_kind": "tourism=theme_park",
+      "lat_gcj": 31.102691,
+      "lng_gcj": 121.211608,
+      "lat_wgs": 31.104746,
+      "lng_wgs": 121.207161,
+      "website": "",
+      "wikidata": "",
+      "tags": [
+        "theme_park"
+      ]
+    },
+    {
+      "osm_id": "way/225807023",
+      "name": "安徒生童话乐园",
+      "name_en": "Andersen Dream World",
+      "city": "上海",
+      "category": "乐园",
+      "osm_kind": "tourism=theme_park",
+      "lat_gcj": 31.324123,
+      "lng_gcj": 121.511462,
+      "lat_wgs": 31.326123,
+      "lng_wgs": 121.507048,
+      "website": "",
+      "wikidata": "",
+      "tags": [
+        "theme_park"
+      ]
+    },
+    {
+      "osm_id": "node/9949050798",
+      "name": "宝亨利艺术公馆",
+      "name_en": "",
+      "city": "上海",
+      "category": "美术馆",
+      "osm_kind": "tourism=gallery",
+      "lat_gcj": 31.264013,
+      "lng_gcj": 121.481275,
+      "lat_wgs": 31.265948,
+      "lng_wgs": 121.476759,
+      "website": "",
+      "wikidata": "",
+      "tags": [
+        "gallery"
+      ]
+    },
+    {
+      "osm_id": "way/745536122",
+      "name": "宝龙美术馆",
+      "name_en": "Powerlong Museum",
+      "city": "上海",
+      "category": "美术馆",
+      "osm_kind": "tourism=gallery",
+      "lat_gcj": 31.158597,
+      "lng_gcj": 121.357856,
+      "lat_wgs": 31.160513,
+      "lng_wgs": 121.353264,
+      "website": "",
+      "wikidata": "",
+      "tags": [
+        "gallery"
+      ]
+    },
+    {
+      "osm_id": "node/4827188839",
+      "name": "小南门警钟楼",
+      "name_en": "",
+      "city": "上海",
+      "category": "景点",
+      "osm_kind": "tourism=attraction",
+      "lat_gcj": 31.215888,
+      "lng_gcj": 121.497896,
+      "lat_wgs": 31.217893,
+      "lng_wgs": 121.493443,
+      "website": "",
+      "wikidata": "Q47500617",
+      "tags": [
+        "attraction"
+      ]
+    },
+    {
+      "osm_id": "way/494342315",
+      "name": "小熊维尼历险记",
+      "name_en": "The Many Adventures of Winnie the Pooh",
+      "city": "上海",
+      "category": "景点",
+      "osm_kind": "tourism=attraction",
+      "lat_gcj": 31.14599,
+      "lng_gcj": 121.658729,
+      "lat_wgs": 31.148174,
+      "lng_wgs": 121.654479,
+      "website": "https://www.shanghaidisneyresort.com/attractions/adventures-winnie-pooh/",
+      "wikidata": "Q2785728",
+      "tags": [
+        "attraction"
+      ]
+    },
+    {
+      "osm_id": "node/12075411493",
+      "name": "尹奉吉义士生平事迹陈列室",
+      "name_en": "Memorial Hall of Yoon Bong-gil",
+      "city": "上海",
+      "category": "博物馆",
+      "osm_kind": "tourism=museum",
+      "lat_gcj": 31.272996,
+      "lng_gcj": 121.483578,
+      "lat_wgs": 31.274933,
+      "lng_wgs": 121.479069,
+      "website": "",
+      "wikidata": "",
+      "tags": [
+        "museum"
+      ]
+    },
+    {
+      "osm_id": "node/6897158575",
+      "name": "屋裡廂石庫門博物館",
+      "name_en": "Shikumen Wulixiang Museum",
+      "city": "上海",
+      "category": "博物馆",
+      "osm_kind": "tourism=museum",
+      "lat_gcj": 31.219931,
+      "lng_gcj": 121.474774,
+      "lat_wgs": 31.221868,
+      "lng_wgs": 121.470241,
+      "website": "",
+      "wikidata": "Q13403051",
+      "tags": [
+        "museum"
+      ]
+    },
+    {
+      "osm_id": "way/1210213745",
+      "name": "山海艺术馆",
+      "name_en": "",
+      "city": "上海",
+      "category": "美术馆",
+      "osm_kind": "tourism=gallery",
+      "lat_gcj": 31.298187,
+      "lng_gcj": 121.412246,
+      "lat_wgs": 31.299993,
+      "lng_wgs": 121.407589,
+      "website": "",
+      "wikidata": "",
+      "tags": [
+        "gallery"
+      ]
+    },
+    {
+      "osm_id": "node/4062667712",
+      "name": "巴斯光年星际营救",
+      "name_en": "Buzz Lightyear Planet Rescue",
+      "city": "上海",
+      "category": "景点",
+      "osm_kind": "tourism=attraction",
+      "lat_gcj": 31.140933,
+      "lng_gcj": 121.6577,
+      "lat_wgs": 31.143122,
+      "lng_wgs": 121.653452,
+      "website": "https://www.shanghaidisneyresort.com/attractions/buzz-lightyear-planet-rescue/",
+      "wikidata": "Q2916664",
+      "tags": [
+        "attraction"
+      ]
+    },
+    {
+      "osm_id": "node/4062656450",
+      "name": "幻想曲旋转木马",
+      "name_en": "Fantasia Carousel",
+      "city": "上海",
+      "category": "景点",
+      "osm_kind": "tourism=attraction",
+      "lat_gcj": 31.142511,
+      "lng_gcj": 121.661275,
+      "lat_wgs": 31.144693,
+      "lng_wgs": 121.657021,
+      "website": "https://www.shanghaidisneyresort.com/attractions/fantasia-carousel/",
+      "wikidata": "",
+      "tags": [
+        "attraction"
+      ]
+    },
+    {
+      "osm_id": "way/256182986",
+      "name": "康健园",
+      "name_en": "Kangjian Garden",
+      "city": "上海",
+      "category": "公园",
+      "osm_kind": "leisure=park",
+      "lat_gcj": 31.164179,
+      "lng_gcj": 121.422536,
+      "lat_wgs": 31.166051,
+      "lng_wgs": 121.417897,
+      "website": "",
+      "wikidata": "Q11063576",
+      "tags": [
+        "park"
+      ]
+    },
+    {
+      "osm_id": "node/4470004600",
+      "name": "张乐平",
+      "name_en": "Zhang Leping Former Residence",
+      "city": "上海",
+      "category": "博物馆",
+      "osm_kind": "tourism=museum",
+      "lat_gcj": 31.212523,
+      "lng_gcj": 121.442051,
+      "lat_wgs": 31.214393,
+      "lng_wgs": 121.437434,
+      "website": "",
+      "wikidata": "",
+      "tags": [
+        "museum"
+      ]
+    },
+    {
+      "osm_id": "node/5599528013",
+      "name": "弹簧狗团团转",
+      "name_en": "Slinky Dog Spin",
+      "city": "上海",
+      "category": "景点",
+      "osm_kind": "tourism=attraction",
+      "lat_gcj": 31.143552,
+      "lng_gcj": 121.656994,
+      "lat_wgs": 31.14574,
+      "lng_wgs": 121.652747,
+      "website": "https://www.shanghaidisneyresort.com/en/attractions/slinky-dog-spin/",
+      "wikidata": "Q3486711",
+      "tags": [
+        "attraction"
+      ]
+    },
+    {
+      "osm_id": "way/1339214366",
+      "name": "彭浦四季公园",
+      "name_en": "",
+      "city": "上海",
+      "category": "公园",
+      "osm_kind": "leisure=park",
+      "lat_gcj": 31.314467,
+      "lng_gcj": 121.435814,
+      "lat_wgs": 31.316285,
+      "lng_wgs": 121.431177,
+      "website": "",
+      "wikidata": "Q129652330",
+      "tags": [
+        "park"
+      ]
+    },
+    {
+      "osm_id": "way/12271429",
+      "name": "徐家汇公园",
+      "name_en": "Xujiahui Park",
+      "city": "上海",
+      "category": "公园",
+      "osm_kind": "leisure=park",
+      "lat_gcj": 31.196814,
+      "lng_gcj": 121.442107,
+      "lat_wgs": 31.198692,
+      "lng_wgs": 121.437492,
+      "website": "",
+      "wikidata": "Q6802124",
+      "tags": [
+        "park"
+      ]
+    },
+    {
+      "osm_id": "way/1496819356",
+      "name": "志丹苑元代水闸遗址博物馆",
+      "name_en": "",
+      "city": "上海",
+      "category": "博物馆",
+      "osm_kind": "tourism=museum",
+      "lat_gcj": 31.259616,
+      "lng_gcj": 121.430385,
+      "lat_wgs": 31.26145,
+      "lng_wgs": 121.425746,
+      "website": "",
+      "wikidata": "",
+      "tags": [
+        "museum"
+      ]
+    },
+    {
+      "osm_id": "node/5599528012",
+      "name": "抱抱龙冲天赛车",
+      "name_en": "Rex’s Racer",
+      "city": "上海",
+      "category": "景点",
+      "osm_kind": "tourism=attraction",
+      "lat_gcj": 31.143548,
+      "lng_gcj": 121.656553,
+      "lat_wgs": 31.145737,
+      "lng_wgs": 121.652307,
+      "website": "https://www.shanghaidisneyresort.com/en/attractions/rexs-rc-racer/",
+      "wikidata": "Q1108603",
+      "tags": [
+        "attraction"
+      ]
+    },
+    {
+      "osm_id": "node/4062608061",
+      "name": "探秘海妖复仇号",
+      "name_en": "Siren's Revenge",
+      "city": "上海",
+      "category": "景点",
+      "osm_kind": "tourism=attraction",
+      "lat_gcj": 31.144935,
+      "lng_gcj": 121.66288,
+      "lat_wgs": 31.147112,
+      "lng_wgs": 121.658622,
+      "website": "https://www.shanghaidisneyresort.com/attractions/sirens-revenge/",
+      "wikidata": "",
+      "tags": [
+        "attraction"
+      ]
+    },
+    {
+      "osm_id": "way/494343263",
+      "name": "探险家独木舟",
+      "name_en": "Explorer Canoes",
+      "city": "上海",
+      "category": "景点",
+      "osm_kind": "tourism=attraction",
+      "lat_gcj": 31.144029,
+      "lng_gcj": 121.661884,
+      "lat_wgs": 31.146209,
+      "lng_wgs": 121.657628,
+      "website": "https://www.shanghaidisneyresort.com/attractions/explorer-canoes/",
+      "wikidata": "",
+      "tags": [
+        "attraction"
+      ]
+    },
+    {
+      "osm_id": "way/494565149",
+      "name": "文庙上海文庙",
+      "name_en": "Shanghai Confucian Temple",
+      "city": "上海",
+      "category": "景点",
+      "osm_kind": "tourism=attraction",
+      "lat_gcj": 31.218003,
+      "lng_gcj": 121.487881,
+      "lat_wgs": 31.219977,
+      "lng_wgs": 121.483392,
+      "website": "",
+      "wikidata": "Q1909323",
+      "tags": [
+        "confucian",
+        "attraction"
+      ]
+    },
+    {
+      "osm_id": "node/12507281311",
+      "name": "新场历史文化陈列馆",
+      "name_en": "",
+      "city": "上海",
+      "category": "博物馆",
+      "osm_kind": "tourism=museum",
+      "lat_gcj": 31.025247,
+      "lng_gcj": 121.645921,
+      "lat_wgs": 31.02752,
+      "lng_wgs": 121.641703,
+      "website": "",
+      "wikidata": "",
+      "tags": [
+        "museum"
+      ]
+    },
+    {
+      "osm_id": "node/4280503191",
+      "name": "新美术馆",
+      "name_en": "New Gallery of Art",
+      "city": "上海",
+      "category": "博物馆",
+      "osm_kind": "tourism=museum",
+      "lat_gcj": 31.164133,
+      "lng_gcj": 121.399184,
+      "lat_wgs": 31.166001,
+      "lng_wgs": 121.39454,
+      "website": "",
+      "wikidata": "",
+      "tags": [
+        "museum"
+      ]
+    },
+    {
+      "osm_id": "way/29307987",
+      "name": "新虹桥中心花园",
+      "name_en": "New Hongqiao Park",
+      "city": "上海",
+      "category": "公园",
+      "osm_kind": "leisure=park",
+      "lat_gcj": 31.200882,
+      "lng_gcj": 121.40499,
+      "lat_wgs": 31.20273,
+      "lng_wgs": 121.400341,
+      "website": "",
+      "wikidata": "Q25112759",
+      "tags": [
+        "park"
+      ]
+    },
+    {
+      "osm_id": "way/249409201",
+      "name": "方塔园",
+      "name_en": "Fangta Park",
+      "city": "上海",
+      "category": "公园",
+      "osm_kind": "leisure=park",
+      "lat_gcj": 31.004948,
+      "lng_gcj": 121.246061,
+      "lat_wgs": 31.007089,
+      "lng_wgs": 121.241653,
+      "website": "",
+      "wikidata": "Q11084700",
+      "tags": [
+        "park"
+      ]
+    },
+    {
+      "osm_id": "way/1080935708",
+      "name": "日本海军特别陆战队司令部旧址",
+      "name_en": "",
+      "city": "上海",
+      "category": "博物馆",
+      "osm_kind": "tourism=museum",
+      "lat_gcj": 31.265884,
+      "lng_gcj": 121.481647,
+      "lat_wgs": 31.267819,
+      "lng_wgs": 121.477132,
+      "website": "",
+      "wikidata": "",
+      "tags": [
+        "museum"
+      ]
+    },
+    {
+      "osm_id": "way/490617201",
+      "name": "星愿公园",
+      "name_en": "Wishing Star Park",
+      "city": "上海",
+      "category": "公园",
+      "osm_kind": "leisure=park",
+      "lat_gcj": 31.137954,
+      "lng_gcj": 121.667771,
+      "lat_wgs": 31.140126,
+      "lng_wgs": 121.663505,
+      "website": "https://www.shanghaidisneyresort.com/en/destinations/wishing-star-park/",
+      "wikidata": "",
+      "tags": [
+        "park"
+      ]
+    },
+    {
+      "osm_id": "way/483567862",
+      "name": "星球大战远征基地",
+      "name_en": "Star Wars Launch Bay",
+      "city": "上海",
+      "category": "景点",
+      "osm_kind": "tourism=attraction",
+      "lat_gcj": 31.140535,
+      "lng_gcj": 121.656769,
+      "lat_wgs": 31.142725,
+      "lng_wgs": 121.652523,
+      "website": "https://www.shanghaidisneyresort.com/attractions/star-wars-launch-bay/",
+      "wikidata": "Q22667763",
+      "tags": [
+        "attraction"
+      ]
+    },
+    {
+      "osm_id": "way/1271909276",
+      "name": "星美术馆",
+      "name_en": "Start Art Gallery",
+      "city": "上海",
+      "category": "美术馆",
+      "osm_kind": "tourism=gallery",
+      "lat_gcj": 31.187847,
+      "lng_gcj": 121.470328,
+      "lat_wgs": 31.189788,
+      "lng_wgs": 121.465783,
+      "website": "",
+      "wikidata": "",
+      "tags": [
+        "gallery"
+      ]
+    },
+    {
+      "osm_id": "node/12564905924",
+      "name": "春美术馆",
+      "name_en": "Spring Art Museum",
+      "city": "上海",
+      "category": "博物馆",
+      "osm_kind": "tourism=museum",
+      "lat_gcj": 31.232042,
+      "lng_gcj": 121.478763,
+      "lat_wgs": 31.233984,
+      "lng_wgs": 121.474242,
+      "website": "",
+      "wikidata": "",
+      "tags": [
+        "museum"
+      ]
+    },
+    {
+      "osm_id": "node/4062597432",
+      "name": "晶彩奇航",
+      "name_en": "Voyage to the Crystal Grotto",
+      "city": "上海",
+      "category": "景点",
+      "osm_kind": "tourism=attraction",
+      "lat_gcj": 31.143718,
+      "lng_gcj": 121.658484,
+      "lat_wgs": 31.145904,
+      "lng_wgs": 121.654235,
+      "website": "https://www.shanghaidisneyresort.com/attractions/voyage-to-crystal-grotto/",
+      "wikidata": "Q22812497",
+      "tags": [
+        "attraction"
+      ]
+    },
+    {
+      "osm_id": "way/1068916220",
+      "name": "朱屺瞻艺术馆",
+      "name_en": "",
+      "city": "上海",
+      "category": "美术馆",
+      "osm_kind": "tourism=gallery",
+      "lat_gcj": 31.274404,
+      "lng_gcj": 121.486098,
+      "lat_wgs": 31.276348,
+      "lng_wgs": 121.481598,
+      "website": "",
+      "wikidata": "",
+      "tags": [
+        "gallery"
+      ]
+    },
+    {
+      "osm_id": "node/12074687693",
+      "name": "李白烈士故居",
+      "name_en": "",
+      "city": "上海",
+      "category": "博物馆",
+      "osm_kind": "tourism=museum",
+      "lat_gcj": 31.26789,
+      "lng_gcj": 121.481448,
+      "lat_wgs": 31.269824,
+      "lng_wgs": 121.476932,
+      "website": "",
+      "wikidata": "",
+      "tags": [
+        "museum"
+      ]
+    },
+    {
+      "osm_id": "way/481557069",
+      "name": "杨浦滨江人民城市建设规划展示馆",
+      "name_en": "",
+      "city": "上海",
+      "category": "博物馆",
+      "osm_kind": "tourism=museum",
+      "lat_gcj": 31.253273,
+      "lng_gcj": 121.537402,
+      "lat_wgs": 31.255375,
+      "lng_wgs": 121.533083,
+      "website": "",
+      "wikidata": "",
+      "tags": [
+        "museum"
+      ]
+    },
+    {
+      "osm_id": "way/257739917",
+      "name": "松江博物馆",
+      "name_en": "",
+      "city": "上海",
+      "category": "博物馆",
+      "osm_kind": "tourism=museum",
+      "lat_gcj": 31.006326,
+      "lng_gcj": 121.246359,
+      "lat_wgs": 31.008467,
+      "lng_wgs": 121.241951,
+      "website": "",
+      "wikidata": "",
+      "tags": [
+        "museum"
+      ]
+    },
+    {
+      "osm_id": "way/257739916",
+      "name": "松江科技馆",
+      "name_en": "",
+      "city": "上海",
+      "category": "博物馆",
+      "osm_kind": "tourism=museum",
+      "lat_gcj": 31.006614,
+      "lng_gcj": 121.245018,
+      "lat_wgs": 31.008755,
+      "lng_wgs": 121.24061,
+      "website": "",
+      "wikidata": "",
+      "tags": [
+        "museum"
+      ]
+    },
+    {
+      "osm_id": "way/202758815",
+      "name": "桂林公园",
+      "name_en": "Guilin Park",
+      "city": "上海",
+      "category": "公园",
+      "osm_kind": "leisure=park",
+      "lat_gcj": 31.165598,
+      "lng_gcj": 121.418186,
+      "lat_wgs": 31.167467,
+      "lng_wgs": 121.413544,
+      "website": "",
+      "wikidata": "Q11111537",
+      "tags": [
+        "park"
+      ]
+    },
+    {
+      "osm_id": "node/6561323053",
+      "name": "梦清馆--苏州河展示中心",
+      "name_en": "Mengqing Museum",
+      "city": "上海",
+      "category": "博物馆",
+      "osm_kind": "tourism=museum",
+      "lat_gcj": 31.249666,
+      "lng_gcj": 121.439964,
+      "lat_wgs": 31.251516,
+      "lng_wgs": 121.43534,
+      "website": "",
+      "wikidata": "Q15915991",
+      "tags": [
+        "museum"
+      ]
+    },
+    {
+      "osm_id": "node/11462688061",
+      "name": "森林小鹿亲子游乐园",
+      "name_en": "",
+      "city": "上海",
+      "category": "乐园",
+      "osm_kind": "tourism=theme_park",
+      "lat_gcj": 31.110523,
+      "lng_gcj": 121.58811,
+      "lat_wgs": 31.112782,
+      "lng_wgs": 121.583911,
+      "website": "",
+      "wikidata": "",
+      "tags": [
+        "theme_park"
+      ]
+    },
+    {
+      "osm_id": "node/12074779376",
+      "name": "毛泽东旧居",
+      "name_en": "Mao Zedong Former Residence",
+      "city": "上海",
+      "category": "博物馆",
+      "osm_kind": "tourism=museum",
+      "lat_gcj": 31.226392,
+      "lng_gcj": 121.460518,
+      "lat_wgs": 31.22829,
+      "lng_wgs": 121.455942,
+      "website": "",
+      "wikidata": "",
+      "tags": [
+        "museum"
+      ]
+    },
+    {
+      "osm_id": "way/145733433",
+      "name": "江南造船厂博物馆",
+      "name_en": "",
+      "city": "上海",
+      "category": "博物馆",
+      "osm_kind": "tourism=museum",
+      "lat_gcj": 31.354082,
+      "lng_gcj": 121.75393,
+      "lat_wgs": 31.356047,
+      "lng_wgs": 121.749543,
+      "website": "",
+      "wikidata": "",
+      "tags": [
+        "museum"
+      ]
+    },
+    {
+      "osm_id": "node/12498228458",
+      "name": "汤姆熊",
+      "name_en": "",
+      "city": "上海",
+      "category": "乐园",
+      "osm_kind": "tourism=theme_park",
+      "lat_gcj": 31.168813,
+      "lng_gcj": 121.432115,
+      "lat_wgs": 31.170692,
+      "lng_wgs": 121.427486,
+      "website": "",
+      "wikidata": "",
+      "tags": [
+        "theme_park"
+      ]
+    },
+    {
+      "osm_id": "way/1365724642",
+      "name": "沪西工人半日学校史料陈列馆",
+      "name_en": "Huxi Workers' Half-Day School Historical Materials Exhibition Hall",
+      "city": "上海",
+      "category": "博物馆",
+      "osm_kind": "tourism=museum",
+      "lat_gcj": 31.2436,
+      "lng_gcj": 121.448257,
+      "lat_wgs": 31.245466,
+      "lng_wgs": 121.443649,
+      "website": "",
+      "wikidata": "",
+      "tags": [
+        "museum"
+      ]
+    },
+    {
+      "osm_id": "node/6796216885",
+      "name": "油罐艺术中心",
+      "name_en": "Tank Shanghai",
+      "city": "上海",
+      "category": "博物馆",
+      "osm_kind": "tourism=museum",
+      "lat_gcj": 31.16459,
+      "lng_gcj": 121.463966,
+      "lat_wgs": 31.166527,
+      "lng_wgs": 121.459405,
+      "website": "",
+      "wikidata": "",
+      "tags": [
+        "museum"
+      ]
+    },
+    {
+      "osm_id": "way/803292747",
+      "name": "浦东美术馆",
+      "name_en": "Museum of Art Pudong",
+      "city": "上海",
+      "category": "美术馆",
+      "osm_kind": "tourism=gallery",
+      "lat_gcj": 31.238136,
+      "lng_gcj": 121.496296,
+      "lat_wgs": 31.240126,
+      "lng_wgs": 121.491834,
+      "website": "https://museumofartpd.org.cn/",
+      "wikidata": "Q109260108",
+      "tags": [
+        "gallery"
+      ]
+    },
+    {
+      "osm_id": "node/5042026630",
+      "name": "浦东老宅",
+      "name_en": "",
+      "city": "上海",
+      "category": "博物馆",
+      "osm_kind": "tourism=museum",
+      "lat_gcj": 31.142479,
+      "lng_gcj": 121.588842,
+      "lat_wgs": 31.144721,
+      "lng_wgs": 121.584641,
+      "website": "",
+      "wikidata": "",
+      "tags": [
+        "museum"
+      ]
+    },
+    {
+      "osm_id": "way/297699443",
+      "name": "浦江玫瑰园",
+      "name_en": "",
+      "city": "上海",
+      "category": "公园",
+      "osm_kind": "leisure=park",
+      "lat_gcj": 31.046115,
+      "lng_gcj": 121.554255,
+      "lat_wgs": 31.048364,
+      "lng_wgs": 121.550002,
+      "website": "https://www.weibo.com/400536373",
+      "wikidata": "",
+      "tags": [
+        "park"
+      ]
+    },
+    {
+      "osm_id": "way/413382785",
+      "name": "游乐园",
+      "name_en": "",
+      "city": "上海",
+      "category": "乐园",
+      "osm_kind": "tourism=theme_park",
+      "lat_gcj": 31.232716,
+      "lng_gcj": 121.473631,
+      "lat_wgs": 31.234644,
+      "lng_wgs": 121.469093,
+      "website": "",
+      "wikidata": "",
+      "tags": [
+        "theme_park"
+      ]
+    },
+    {
+      "osm_id": "way/74590795",
+      "name": "滨江森林公园",
+      "name_en": "Binjiang Forest Park",
+      "city": "上海",
+      "category": "公园",
+      "osm_kind": "leisure=park",
+      "lat_gcj": 31.383045,
+      "lng_gcj": 121.527576,
+      "lat_wgs": 31.385073,
+      "lng_wgs": 121.523214,
+      "website": "",
+      "wikidata": "Q15893841",
+      "tags": [
+        "park"
+      ]
+    },
+    {
+      "osm_id": "way/483567881",
+      "name": "漫威英雄总部",
+      "name_en": "Marvel Universe",
+      "city": "上海",
+      "category": "景点",
+      "osm_kind": "tourism=attraction",
+      "lat_gcj": 31.142447,
+      "lng_gcj": 121.658676,
+      "lat_wgs": 31.144633,
+      "lng_wgs": 121.654427,
+      "website": "https://www.shanghaidisneyresort.com/attractions/marvel-universe/",
+      "wikidata": "",
+      "tags": [
+        "attraction"
+      ]
+    },
+    {
+      "osm_id": "node/4062601619",
+      "name": "漫游童话时光",
+      "name_en": "“Once Upon a Time” Adventure",
+      "city": "上海",
+      "category": "景点",
+      "osm_kind": "tourism=attraction",
+      "lat_gcj": 31.143672,
+      "lng_gcj": 121.65965,
+      "lat_wgs": 31.145856,
+      "lng_wgs": 121.655399,
+      "website": "https://www.shanghaidisneyresort.com/attractions/once-upon-time-adventure/",
+      "wikidata": "",
+      "tags": [
+        "attraction"
+      ]
+    },
+    {
+      "osm_id": "way/163798693",
+      "name": "热带博物馆",
+      "name_en": "Tropical Museum",
+      "city": "上海",
+      "category": "博物馆",
+      "osm_kind": "tourism=museum",
+      "lat_gcj": 31.147277,
+      "lng_gcj": 121.447374,
+      "lat_wgs": 31.149189,
+      "lng_wgs": 121.442773,
+      "website": "",
+      "wikidata": "",
+      "tags": [
+        "museum"
+      ]
+    },
+    {
+      "osm_id": "way/888883225",
+      "name": "热带风暴水上乐园",
+      "name_en": "Dino Water Park",
+      "city": "上海",
+      "category": "乐园",
+      "osm_kind": "tourism=theme_park",
+      "lat_gcj": 31.139305,
+      "lng_gcj": 121.372296,
+      "lat_wgs": 31.141209,
+      "lng_wgs": 121.36768,
+      "website": "http://www.64783333.com/",
+      "wikidata": "Q109365346",
+      "tags": [
+        "water_park",
+        "theme_park"
+      ]
+    },
+    {
+      "osm_id": "node/4062601091",
+      "name": "爱丽丝梦游仙境迷宫",
+      "name_en": "Alice in Wonderland Maze",
+      "city": "上海",
+      "category": "景点",
+      "osm_kind": "tourism=attraction",
+      "lat_gcj": 31.144568,
+      "lng_gcj": 121.659531,
+      "lat_wgs": 31.146752,
+      "lng_wgs": 121.65528,
+      "website": "https://www.shanghaidisneyresort.com/attractions/alice-wonderland-maze/",
+      "wikidata": "",
+      "tags": [
+        "attraction"
+      ]
+    },
+    {
+      "osm_id": "node/13083867177",
+      "name": "特藏档案馆",
+      "name_en": "",
+      "city": "上海",
+      "category": "博物馆",
+      "osm_kind": "tourism=museum",
+      "lat_gcj": 31.296102,
+      "lng_gcj": 121.500012,
+      "lat_wgs": 31.298079,
+      "lng_wgs": 121.495559,
+      "website": "",
+      "wikidata": "",
+      "tags": [
+        "museum"
+      ]
+    },
+    {
+      "osm_id": "way/404699628",
+      "name": "玉佛禅寺",
+      "name_en": "Jade Buddha Temple",
+      "city": "上海",
+      "category": "景点",
+      "osm_kind": "tourism=attraction",
+      "lat_gcj": 31.241549,
+      "lng_gcj": 121.44471,
+      "lat_wgs": 31.24341,
+      "lng_wgs": 121.440095,
+      "website": "",
+      "wikidata": "Q967601",
+      "tags": [
+        "buddhist",
+        "attraction"
+      ]
+    },
+    {
+      "osm_id": "way/293829293",
+      "name": "田子坊",
+      "name_en": "Tianzifang",
+      "city": "上海",
+      "category": "景点",
+      "osm_kind": "tourism=attraction",
+      "lat_gcj": 31.208573,
+      "lng_gcj": 121.468561,
+      "lat_wgs": 31.2105,
+      "lng_wgs": 121.464009,
+      "website": "",
+      "wikidata": "Q7800264",
+      "tags": [
+        "attraction"
+      ]
+    },
+    {
+      "osm_id": "way/1295947943",
+      "name": "盆景博物馆",
+      "name_en": "",
+      "city": "上海",
+      "category": "博物馆",
+      "osm_kind": "tourism=museum",
+      "lat_gcj": 31.148132,
+      "lng_gcj": 121.445029,
+      "lat_wgs": 31.150039,
+      "lng_wgs": 121.440424,
+      "website": "",
+      "wikidata": "",
+      "tags": [
+        "museum"
+      ]
+    },
+    {
+      "osm_id": "way/1342657811",
+      "name": "碧云美术馆",
+      "name_en": "",
+      "city": "上海",
+      "category": "美术馆",
+      "osm_kind": "tourism=gallery",
+      "lat_gcj": 31.244772,
+      "lng_gcj": 121.589033,
+      "lat_wgs": 31.246963,
+      "lng_wgs": 121.584823,
+      "website": "",
+      "wikidata": "",
+      "tags": [
+        "gallery"
+      ]
+    },
+    {
+      "osm_id": "way/256155869",
+      "name": "秋霞圃",
+      "name_en": "Qiuxia Garden",
+      "city": "上海",
+      "category": "公园",
+      "osm_kind": "leisure=park",
+      "lat_gcj": 31.386857,
+      "lng_gcj": 121.252774,
+      "lat_wgs": 31.38882,
+      "lng_wgs": 121.248335,
+      "website": "",
+      "wikidata": "Q7267962",
+      "tags": [
+        "park"
+      ]
+    },
+    {
+      "osm_id": "node/13083867175",
+      "name": "科技成果馆",
+      "name_en": "",
+      "city": "上海",
+      "category": "博物馆",
+      "osm_kind": "tourism=museum",
+      "lat_gcj": 31.296843,
+      "lng_gcj": 121.499005,
+      "lat_wgs": 31.298816,
+      "lng_wgs": 121.494548,
+      "website": "",
+      "wikidata": "",
+      "tags": [
+        "museum"
+      ]
+    },
+    {
+      "osm_id": "node/14021757395",
+      "name": "秦古美术馆",
+      "name_en": "",
+      "city": "上海",
+      "category": "美术馆",
+      "osm_kind": "tourism=gallery",
+      "lat_gcj": 31.265165,
+      "lng_gcj": 121.32017,
+      "lat_wgs": 31.267099,
+      "lng_wgs": 121.315652,
+      "website": "",
+      "wikidata": "",
+      "tags": [
+        "gallery"
+      ]
+    },
+    {
+      "osm_id": "node/11404906800",
+      "name": "程十发文化馆",
+      "name_en": "",
+      "city": "上海",
+      "category": "博物馆",
+      "osm_kind": "tourism=museum",
+      "lat_gcj": 31.007188,
+      "lng_gcj": 121.226576,
+      "lat_wgs": 31.009316,
+      "lng_wgs": 121.222156,
+      "website": "",
+      "wikidata": "",
+      "tags": [
+        "museum"
+      ]
+    },
+    {
+      "osm_id": "node/7003613619",
+      "name": "程十发美术馆",
+      "name_en": "Shanghai Chengshifa Art Museum",
+      "city": "上海",
+      "category": "博物馆",
+      "osm_kind": "tourism=museum",
+      "lat_gcj": 31.197434,
+      "lng_gcj": 121.404992,
+      "lat_wgs": 31.199284,
+      "lng_wgs": 121.400344,
+      "website": "",
+      "wikidata": "",
+      "tags": [
+        "museum"
+      ]
+    },
+    {
+      "osm_id": "way/279309910",
+      "name": "程及美术馆",
+      "name_en": "Chen Chi Gallery",
+      "city": "上海",
+      "category": "美术馆",
+      "osm_kind": "tourism=gallery",
+      "lat_gcj": 31.021062,
+      "lng_gcj": 121.428945,
+      "lat_wgs": 31.023019,
+      "lng_wgs": 121.424325,
+      "website": "",
+      "wikidata": "",
+      "tags": [
+        "gallery"
+      ]
+    },
+    {
+      "osm_id": "node/6917485861",
+      "name": "童涵春堂中药博物馆",
+      "name_en": "Museum of Traditional Chinese Medicine",
+      "city": "上海",
+      "category": "博物馆",
+      "osm_kind": "tourism=museum",
+      "lat_gcj": 31.227096,
+      "lng_gcj": 121.490998,
+      "lat_wgs": 31.229076,
+      "lng_wgs": 121.486519,
+      "website": "",
+      "wikidata": "",
+      "tags": [
+        "museum"
+      ]
+    },
+    {
+      "osm_id": "node/11562464581",
+      "name": "竹刻博物馆",
+      "name_en": "Bamboo Carving Museum",
+      "city": "上海",
+      "category": "博物馆",
+      "osm_kind": "tourism=museum",
+      "lat_gcj": 31.38371,
+      "lng_gcj": 121.251122,
+      "lat_wgs": 31.385673,
+      "lng_wgs": 121.246683,
+      "website": "",
+      "wikidata": "",
+      "tags": [
+        "museum"
+      ]
+    },
+    {
+      "osm_id": "node/554246824",
+      "name": "第一美术馆",
+      "name_en": "",
+      "city": "上海",
+      "category": "博物馆",
+      "osm_kind": "tourism=museum",
+      "lat_gcj": 31.210298,
+      "lng_gcj": 121.471816,
+      "lat_wgs": 31.212231,
+      "lng_wgs": 121.467274,
+      "website": "",
+      "wikidata": "",
+      "tags": [
+        "museum"
+      ]
+    },
+    {
+      "osm_id": "node/5311512421",
+      "name": "第二军医大学校史馆",
+      "name_en": "",
+      "city": "上海",
+      "category": "博物馆",
+      "osm_kind": "tourism=museum",
+      "lat_gcj": 31.307832,
+      "lng_gcj": 121.527651,
+      "lat_wgs": 31.309885,
+      "lng_wgs": 121.523296,
+      "website": "",
+      "wikidata": "",
+      "tags": [
+        "museum"
+      ]
+    },
+    {
+      "osm_id": "way/405467372",
+      "name": "绍兴公园",
+      "name_en": "Shaoxing Park",
+      "city": "上海",
+      "category": "公园",
+      "osm_kind": "leisure=park",
+      "lat_gcj": 31.209519,
+      "lng_gcj": 121.463371,
+      "lat_wgs": 31.211433,
+      "lng_wgs": 121.458804,
+      "website": "",
+      "wikidata": "Q96096746",
+      "tags": [
+        "park"
+      ]
+    },
+    {
+      "osm_id": "node/1700547246",
+      "name": "维家文化传媒(上海)有限公司",
+      "name_en": "",
+      "city": "上海",
+      "category": "博物馆",
+      "osm_kind": "tourism=museum",
+      "lat_gcj": 31.227702,
+      "lng_gcj": 121.396675,
+      "lat_wgs": 31.22954,
+      "lng_wgs": 121.392027,
+      "website": "",
+      "wikidata": "",
+      "tags": [
+        "museum"
+      ]
+    },
+    {
+      "osm_id": "node/13100182892",
+      "name": "罗丹艺术文化发展中心",
+      "name_en": "Centre d'Art Rodin",
+      "city": "上海",
+      "category": "美术馆",
+      "osm_kind": "tourism=gallery",
+      "lat_gcj": 31.184649,
+      "lng_gcj": 121.479058,
+      "lat_wgs": 31.186615,
+      "lng_wgs": 121.474542,
+      "website": "",
+      "wikidata": "Q22100461",
+      "tags": [
+        "gallery"
+      ]
+    },
+    {
+      "osm_id": "node/14376992832",
+      "name": "美博美术馆",
+      "name_en": "",
+      "city": "上海",
+      "category": "美术馆",
+      "osm_kind": "tourism=gallery",
+      "lat_gcj": 31.129636,
+      "lng_gcj": 121.379642,
+      "lat_wgs": 31.131537,
+      "lng_wgs": 121.375017,
+      "website": "",
+      "wikidata": "",
+      "tags": [
+        "gallery"
+      ]
+    },
+    {
+      "osm_id": "way/1262228342",
+      "name": "联明美术馆",
+      "name_en": "",
+      "city": "上海",
+      "category": "美术馆",
+      "osm_kind": "tourism=gallery",
+      "lat_gcj": 31.257316,
+      "lng_gcj": 121.645546,
+      "lat_wgs": 31.259468,
+      "lng_wgs": 121.641309,
+      "website": "",
+      "wikidata": "",
+      "tags": [
+        "gallery"
+      ]
+    },
+    {
+      "osm_id": "node/11562464580",
+      "name": "胡厥文生平事迹展览",
+      "name_en": "Hu Juewen Life Story Exhibition",
+      "city": "上海",
+      "category": "博物馆",
+      "osm_kind": "tourism=museum",
+      "lat_gcj": 31.383952,
+      "lng_gcj": 121.251013,
+      "lat_wgs": 31.385915,
+      "lng_wgs": 121.246575,
+      "website": "",
+      "wikidata": "",
+      "tags": [
+        "museum"
+      ]
+    },
+    {
+      "osm_id": "node/5599528014",
+      "name": "胡迪牛仔嘉年华",
+      "name_en": "Woody’s Roundup",
+      "city": "上海",
+      "category": "景点",
+      "osm_kind": "tourism=attraction",
+      "lat_gcj": 31.143867,
+      "lng_gcj": 121.657066,
+      "lat_wgs": 31.146055,
+      "lng_wgs": 121.652819,
+      "website": "https://www.shanghaidisneyresort.com/en/attractions/woodys-round-up/",
+      "wikidata": "",
+      "tags": [
+        "attraction"
+      ]
+    },
+    {
+      "osm_id": "node/4062601538",
+      "name": "船奇戏水滩",
+      "name_en": "Shipwreck Shore",
+      "city": "上海",
+      "category": "景点",
+      "osm_kind": "tourism=attraction",
+      "lat_gcj": 31.144845,
+      "lng_gcj": 121.662121,
+      "lat_wgs": 31.147023,
+      "lng_wgs": 121.657865,
+      "website": "https://www.shanghaidisneyresort.com/attractions/shipwreck-shore/",
+      "wikidata": "",
+      "tags": [
+        "attraction"
+      ]
+    },
+    {
+      "osm_id": "node/13083867176",
+      "name": "艺术馆",
+      "name_en": "",
+      "city": "上海",
+      "category": "博物馆",
+      "osm_kind": "tourism=museum",
+      "lat_gcj": 31.296088,
+      "lng_gcj": 121.500701,
+      "lat_wgs": 31.298066,
+      "lng_wgs": 121.496251,
+      "website": "",
+      "wikidata": "",
+      "tags": [
+        "museum"
+      ]
+    },
+    {
+      "osm_id": "node/12288399989",
+      "name": "芝麻开艺术馆",
+      "name_en": "",
+      "city": "上海",
+      "category": "美术馆",
+      "osm_kind": "tourism=gallery",
+      "lat_gcj": 31.030723,
+      "lng_gcj": 121.634502,
+      "lat_wgs": 31.033009,
+      "lng_wgs": 121.630299,
+      "website": "",
+      "wikidata": "",
+      "tags": [
+        "gallery"
+      ]
+    },
+    {
+      "osm_id": "way/1198665076",
+      "name": "荟珍屋",
+      "name_en": "Huizhenwu",
+      "city": "上海",
+      "category": "博物馆",
+      "osm_kind": "tourism=museum",
+      "lat_gcj": 31.138734,
+      "lng_gcj": 121.304972,
+      "lat_wgs": 31.140757,
+      "lng_wgs": 121.300497,
+      "website": "",
+      "wikidata": "",
+      "tags": [
+        "museum"
+      ]
+    },
+    {
+      "osm_id": "way/1290653971",
+      "name": "董其昌书画艺术博物馆",
+      "name_en": "Dong Qichang Chinese Tradition Calligraphy and Painting Art Museum",
+      "city": "上海",
+      "category": "博物馆",
+      "osm_kind": "tourism=museum",
+      "lat_gcj": 31.002271,
+      "lng_gcj": 121.231357,
+      "lat_wgs": 31.004406,
+      "lng_wgs": 121.226942,
+      "website": "",
+      "wikidata": "",
+      "tags": [
+        "museum"
+      ]
+    },
+    {
+      "osm_id": "way/72083159",
+      "name": "蓬莱公园",
+      "name_en": "Penglai Park",
+      "city": "上海",
+      "category": "公园",
+      "osm_kind": "leisure=park",
+      "lat_gcj": 31.206069,
+      "lng_gcj": 121.491413,
+      "lat_wgs": 31.20806,
+      "lng_wgs": 121.486937,
+      "website": "",
+      "wikidata": "Q97191190",
+      "tags": [
+        "park"
+      ]
+    },
+    {
+      "osm_id": "way/712187766",
+      "name": "蔓趣公园",
+      "name_en": "",
+      "city": "上海",
+      "category": "公园",
+      "osm_kind": "leisure=park",
+      "lat_gcj": 31.174367,
+      "lng_gcj": 121.500553,
+      "lat_wgs": 31.176401,
+      "lng_wgs": 121.496112,
+      "website": "",
+      "wikidata": "Q97186865",
+      "tags": [
+        "park"
+      ]
+    },
+    {
+      "osm_id": "node/12074745111",
+      "name": "蔡元培故居",
+      "name_en": "Cai Yuanpei Former Residence",
+      "city": "上海",
+      "category": "博物馆",
+      "osm_kind": "tourism=museum",
+      "lat_gcj": 31.218797,
+      "lng_gcj": 121.447574,
+      "lat_wgs": 31.220673,
+      "lng_wgs": 121.442968,
+      "website": "",
+      "wikidata": "",
+      "tags": [
+        "museum"
+      ]
+    },
+    {
+      "osm_id": "node/13081592778",
+      "name": "蜂巢当代艺术中心",
+      "name_en": "",
+      "city": "上海",
+      "category": "美术馆",
+      "osm_kind": "tourism=gallery",
+      "lat_gcj": 31.240683,
+      "lng_gcj": 121.484889,
+      "lat_wgs": 31.242638,
+      "lng_wgs": 121.480387,
+      "website": "",
+      "wikidata": "",
+      "tags": [
+        "gallery"
+      ]
+    },
+    {
+      "osm_id": "way/1211604639",
+      "name": "蝴蝶湾花园",
+      "name_en": "",
+      "city": "上海",
+      "category": "公园",
+      "osm_kind": "leisure=park",
+      "lat_gcj": 31.23785,
+      "lng_gcj": 121.456667,
+      "lat_wgs": 31.239735,
+      "lng_wgs": 121.45208,
+      "website": "",
+      "wikidata": "Q132131804",
+      "tags": [
+        "park"
+      ]
+    },
+    {
+      "osm_id": "way/164050136",
+      "name": "衡山公园",
+      "name_en": "Hengshan Park",
+      "city": "上海",
+      "category": "公园",
+      "osm_kind": "leisure=park",
+      "lat_gcj": 31.200414,
+      "lng_gcj": 121.442227,
+      "lat_wgs": 31.20229,
+      "lng_wgs": 121.437612,
+      "website": "",
+      "wikidata": "Q4745937",
+      "tags": [
+        "park"
+      ]
+    },
+    {
+      "osm_id": "way/1376876640",
+      "name": "西岸漩心",
+      "name_en": "West Bund Orbit",
+      "city": "上海",
+      "category": "博物馆",
+      "osm_kind": "tourism=museum",
+      "lat_gcj": 31.182949,
+      "lng_gcj": 121.463662,
+      "lat_wgs": 31.184876,
+      "lng_wgs": 121.459099,
+      "website": "",
+      "wikidata": "",
+      "tags": [
+        "museum"
+      ]
+    },
+    {
+      "osm_id": "way/745277168",
+      "name": "西岸美术馆x蓬皮杜中心",
+      "name_en": "West Bund Museum",
+      "city": "上海",
+      "category": "博物馆",
+      "osm_kind": "tourism=museum",
+      "lat_gcj": 31.167643,
+      "lng_gcj": 121.463897,
+      "lat_wgs": 31.169578,
+      "lng_wgs": 121.459336,
+      "website": "http://www.westbund.com/en",
+      "wikidata": "",
+      "tags": [
+        "museum"
+      ]
+    },
+    {
+      "osm_id": "way/307455604",
+      "name": "西岸艺术中心",
+      "name_en": "West Bund Art Center",
+      "city": "上海",
+      "category": "博物馆",
+      "osm_kind": "tourism=museum",
+      "lat_gcj": 31.167422,
+      "lng_gcj": 121.461433,
+      "lat_wgs": 31.169352,
+      "lng_wgs": 121.456865,
+      "website": "",
+      "wikidata": "",
+      "tags": [
+        "museum"
+      ]
+    },
+    {
+      "osm_id": "way/40036584",
+      "name": "豫园",
+      "name_en": "Yu Yuan Garden",
+      "city": "上海",
+      "category": "景点",
+      "osm_kind": "tourism=attraction",
+      "lat_gcj": 31.226905,
+      "lng_gcj": 121.492286,
+      "lat_wgs": 31.228888,
+      "lng_wgs": 121.487811,
+      "website": "https://www.yugarden.com.cn/",
+      "wikidata": "Q1328025",
+      "tags": [
+        "garden",
+        "attraction"
+      ]
+    },
+    {
+      "osm_id": "way/62072391",
+      "name": "豫园商城",
+      "name_en": "Yuyuan Tourist Mall",
+      "city": "上海",
+      "category": "景点",
+      "osm_kind": "tourism=attraction",
+      "lat_gcj": 31.226516,
+      "lng_gcj": 121.491687,
+      "lat_wgs": 31.228497,
+      "lng_wgs": 121.48721,
+      "website": "",
+      "wikidata": "Q6127052",
+      "tags": [
+        "attraction"
+      ]
+    },
+    {
+      "osm_id": "node/11476145775",
+      "name": "贤禾美术馆",
+      "name_en": "Xianhe Art Museum",
+      "city": "上海",
+      "category": "美术馆",
+      "osm_kind": "tourism=gallery",
+      "lat_gcj": 31.117785,
+      "lng_gcj": 121.281214,
+      "lat_wgs": 31.11985,
+      "lng_wgs": 121.276779,
+      "website": "",
+      "wikidata": "",
+      "tags": [
+        "gallery"
+      ]
+    },
+    {
+      "osm_id": "way/257580414",
+      "name": "车墩影视基地",
+      "name_en": "Shanghai Film Park",
+      "city": "上海",
+      "category": "乐园",
+      "osm_kind": "tourism=theme_park",
+      "lat_gcj": 31.010385,
+      "lng_gcj": 121.311276,
+      "lat_wgs": 31.012468,
+      "lng_wgs": 121.306798,
+      "website": "",
+      "wikidata": "",
+      "tags": [
+        "theme_park"
+      ]
+    },
+    {
+      "osm_id": "way/1202550808",
+      "name": "遇见博物馆",
+      "name_en": "Meet You Museum",
+      "city": "上海",
+      "category": "博物馆",
+      "osm_kind": "tourism=museum",
+      "lat_gcj": 31.29107,
+      "lng_gcj": 121.444705,
+      "lat_wgs": 31.29291,
+      "lng_wgs": 121.440086,
+      "website": "",
+      "wikidata": "",
+      "tags": [
+        "museum"
+      ]
+    },
+    {
+      "osm_id": "way/494633921",
+      "name": "邬达克纪念馆",
+      "name_en": "Hudec Memorial Hall",
+      "city": "上海",
+      "category": "博物馆",
+      "osm_kind": "tourism=museum",
+      "lat_gcj": 31.207999,
+      "lng_gcj": 121.430007,
+      "lat_wgs": 31.209855,
+      "lng_wgs": 121.425372,
+      "website": "",
+      "wikidata": "",
+      "tags": [
+        "museum"
+      ]
+    },
+    {
+      "osm_id": "way/303267813",
+      "name": "醉白池",
+      "name_en": "Zuibaichi Park",
+      "city": "上海",
+      "category": "公园",
+      "osm_kind": "leisure=park",
+      "lat_gcj": 31.002092,
+      "lng_gcj": 121.23053,
+      "lat_wgs": 31.004226,
+      "lng_wgs": 121.226114,
+      "website": "",
+      "wikidata": "Q8075048",
+      "tags": [
+        "park"
+      ]
+    },
+    {
+      "osm_id": "way/1262228341",
+      "name": "金海湿地科普馆",
+      "name_en": "",
+      "city": "上海",
+      "category": "博物馆",
+      "osm_kind": "tourism=museum",
+      "lat_gcj": 31.255667,
+      "lng_gcj": 121.646901,
+      "lat_wgs": 31.257818,
+      "lng_wgs": 121.642662,
+      "website": "",
+      "wikidata": "",
+      "tags": [
+        "museum"
+      ]
+    },
+    {
+      "osm_id": "way/164037161",
+      "name": "锦江乐园",
+      "name_en": "Jinjiang Action Park",
+      "city": "上海",
+      "category": "乐园",
+      "osm_kind": "tourism=theme_park",
+      "lat_gcj": 31.139968,
+      "lng_gcj": 121.409107,
+      "lat_wgs": 31.141847,
+      "lng_wgs": 121.404464,
+      "website": "",
+      "wikidata": "Q3179183",
+      "tags": [
+        "theme_park"
+      ]
+    },
+    {
+      "osm_id": "way/44354955",
+      "name": "长风公园",
+      "name_en": "Changfeng Park",
+      "city": "上海",
+      "category": "公园",
+      "osm_kind": "leisure=park",
+      "lat_gcj": 31.225317,
+      "lng_gcj": 121.398866,
+      "lat_wgs": 31.227155,
+      "lng_wgs": 121.394216,
+      "website": "",
+      "wikidata": "Q15046355",
+      "tags": [
+        "park"
+      ]
+    },
+    {
+      "osm_id": "way/1007532020",
+      "name": "闵行博物馆",
+      "name_en": "",
+      "city": "上海",
+      "category": "博物馆",
+      "osm_kind": "tourism=museum",
+      "lat_gcj": 31.160751,
+      "lng_gcj": 121.359282,
+      "lat_wgs": 31.162663,
+      "lng_wgs": 121.354687,
+      "website": "",
+      "wikidata": "Q15952046",
+      "tags": [
+        "museum"
+      ]
+    },
+    {
+      "osm_id": "node/4628253490",
+      "name": "陆汉斌打字机博物馆",
+      "name_en": "Luhanbin Typewriter Museum",
+      "city": "上海",
+      "category": "博物馆",
+      "osm_kind": "tourism=museum",
+      "lat_gcj": 31.214451,
+      "lng_gcj": 121.434041,
+      "lat_wgs": 31.216309,
+      "lng_wgs": 121.42941,
+      "website": "",
+      "wikidata": "Q30943947",
+      "tags": [
+        "museum"
+      ]
+    },
+    {
+      "osm_id": "node/4062613409",
+      "name": "雷鸣山漂流",
+      "name_en": "Roaring Rapids",
+      "city": "上海",
+      "category": "景点",
+      "osm_kind": "tourism=attraction",
+      "lat_gcj": 31.142765,
+      "lng_gcj": 121.663519,
+      "lat_wgs": 31.144942,
+      "lng_wgs": 121.659261,
+      "website": "https://www.shanghaidisneyresort.com/attractions/roaring-rapids/",
+      "wikidata": "Q22752163",
+      "tags": [
+        "attraction"
+      ]
+    },
+    {
+      "osm_id": "node/1489398730",
+      "name": "震旦博物馆",
+      "name_en": "Aurora Art Museum",
+      "city": "上海",
+      "category": "博物馆",
+      "osm_kind": "tourism=museum",
+      "lat_gcj": 31.234501,
+      "lng_gcj": 121.499844,
+      "lat_wgs": 31.236503,
+      "lng_wgs": 121.495396,
+      "website": "",
+      "wikidata": "",
+      "tags": [
+        "museum"
+      ]
+    },
+    {
+      "osm_id": "way/255628835",
+      "name": "静安公园",
+      "name_en": "Jing'an Park",
+      "city": "上海",
+      "category": "公园",
+      "osm_kind": "leisure=park",
+      "lat_gcj": 31.222044,
+      "lng_gcj": 121.4466,
+      "lat_wgs": 31.223917,
+      "lng_wgs": 121.441991,
+      "website": "",
+      "wikidata": "Q6202198",
+      "tags": [
+        "park"
+      ]
+    },
+    {
+      "osm_id": "way/13981430",
+      "name": "静安寺",
+      "name_en": "Jing'an Temple",
+      "city": "上海",
+      "category": "景点",
+      "osm_kind": "tourism=attraction",
+      "lat_gcj": 31.223591,
+      "lng_gcj": 121.445195,
+      "lat_wgs": 31.225461,
+      "lng_wgs": 121.440583,
+      "website": "",
+      "wikidata": "Q403189",
+      "tags": [
+        "buddhist",
+        "attraction"
+      ]
+    },
+    {
+      "osm_id": "way/266615881",
+      "name": "顾村公园",
+      "name_en": "GuCun Park",
+      "city": "上海",
+      "category": "公园",
+      "osm_kind": "leisure=park",
+      "lat_gcj": 31.344457,
+      "lng_gcj": 121.381433,
+      "lat_wgs": 31.346259,
+      "lng_wgs": 121.376787,
+      "website": "",
+      "wikidata": "Q16868453",
+      "tags": [
+        "park"
+      ]
+    },
+    {
+      "osm_id": "way/1464284524",
+      "name": "顾正红纪念馆",
+      "name_en": "",
+      "city": "上海",
+      "category": "博物馆",
+      "osm_kind": "tourism=museum",
+      "lat_gcj": 31.247093,
+      "lng_gcj": 121.442643,
+      "lat_wgs": 31.248948,
+      "lng_wgs": 121.438025,
+      "website": "",
+      "wikidata": "",
+      "tags": [
+        "museum"
+      ]
+    },
+    {
+      "osm_id": "node/5746188821",
+      "name": "顾维钧陈列室",
+      "name_en": "Wellington Koo Museum",
+      "city": "上海",
+      "category": "博物馆",
+      "osm_kind": "tourism=museum",
+      "lat_gcj": 31.384063,
+      "lng_gcj": 121.250729,
+      "lat_wgs": 31.386026,
+      "lng_wgs": 121.24629,
+      "website": "",
+      "wikidata": "",
+      "tags": [
+        "museum"
+      ]
+    },
+    {
+      "osm_id": "node/4380214489",
+      "name": "飞讯艺术中心",
+      "name_en": "",
+      "city": "上海",
+      "category": "博物馆",
+      "osm_kind": "tourism=museum",
+      "lat_gcj": 31.238262,
+      "lng_gcj": 121.432435,
+      "lat_wgs": 31.240107,
+      "lng_wgs": 121.4278,
+      "website": "",
+      "wikidata": "",
+      "tags": [
+        "museum"
+      ]
+    },
+    {
+      "osm_id": "node/12498228423",
+      "name": "食玩猫",
+      "name_en": "",
+      "city": "上海",
+      "category": "乐园",
+      "osm_kind": "tourism=theme_park",
+      "lat_gcj": 31.168896,
+      "lng_gcj": 121.432086,
+      "lat_wgs": 31.170774,
+      "lng_wgs": 121.427457,
+      "website": "",
+      "wikidata": "",
+      "tags": [
+        "theme_park"
+      ]
+    },
+    {
+      "osm_id": "node/9907365281",
+      "name": "鲁迅故居",
+      "name_en": "",
+      "city": "上海",
+      "category": "景点",
+      "osm_kind": "tourism=attraction",
+      "lat_gcj": 31.266288,
+      "lng_gcj": 121.484435,
+      "lat_wgs": 31.268231,
+      "lng_wgs": 121.479929,
+      "website": "",
+      "wikidata": "Q10868112",
+      "tags": [
+        "attraction"
+      ]
+    },
+    {
+      "osm_id": "way/404710124",
+      "name": "鲁迅纪念馆",
+      "name_en": "",
+      "city": "上海",
+      "category": "博物馆",
+      "osm_kind": "tourism=museum",
+      "lat_gcj": 31.26974,
+      "lng_gcj": 121.483832,
+      "lat_wgs": 31.271679,
+      "lng_wgs": 121.479325,
+      "website": "",
+      "wikidata": "",
+      "tags": [
+        "museum"
+      ]
+    },
+    {
+      "osm_id": "way/1295947934",
+      "name": "黄母祠",
+      "name_en": "",
+      "city": "上海",
+      "category": "博物馆",
+      "osm_kind": "tourism=museum",
+      "lat_gcj": 31.151503,
+      "lng_gcj": 121.448114,
+      "lat_wgs": 31.153413,
+      "lng_wgs": 121.443515,
+      "website": "",
+      "wikidata": "",
+      "tags": [
+        "museum"
+      ]
+    },
+    {
+      "osm_id": "way/178411796",
+      "name": "黄浦公园",
+      "name_en": "Huangpu Park",
+      "city": "上海",
+      "category": "公园",
+      "osm_kind": "leisure=park",
+      "lat_gcj": 31.242001,
+      "lng_gcj": 121.490943,
+      "lat_wgs": 31.243973,
+      "lng_wgs": 121.486462,
+      "website": "",
+      "wikidata": "Q1088040",
+      "tags": [
+        "park"
+      ]
+    },
+    {
+      "osm_id": "way/645823926",
+      "name": "黄道婆纪念堂",
+      "name_en": "",
+      "city": "上海",
+      "category": "博物馆",
+      "osm_kind": "tourism=museum",
+      "lat_gcj": 31.150904,
+      "lng_gcj": 121.448425,
+      "lat_wgs": 31.152816,
+      "lng_wgs": 121.443826,
+      "website": "",
+      "wikidata": "",
+      "tags": [
+        "museum"
+      ]
+    },
+    {
+      "osm_id": "way/47011877",
+      "name": "龙华塔",
+      "name_en": "Longhua Pagoda (40 m)",
+      "city": "上海",
+      "category": "景点",
+      "osm_kind": "tourism=attraction",
+      "lat_gcj": 31.173712,
+      "lng_gcj": 121.451927,
+      "lat_wgs": 31.175619,
+      "lng_wgs": 121.447334,
+      "website": "",
+      "wikidata": "Q19854145",
+      "tags": [
+        "attraction"
+      ]
+    },
+    {
+      "osm_id": "way/404694432",
+      "name": "龙华寺",
+      "name_en": "Longhua Temple",
+      "city": "上海",
+      "category": "景点",
+      "osm_kind": "tourism=attraction",
+      "lat_gcj": 31.175577,
+      "lng_gcj": 121.451982,
+      "lat_wgs": 31.177482,
+      "lng_wgs": 121.447389,
+      "website": "",
+      "wikidata": "Q41912",
+      "tags": [
+        "buddhist",
+        "attraction"
+      ]
+    },
+    {
+      "osm_id": "way/506740637",
+      "name": "龙美术馆（浦东馆）",
+      "name_en": "Long Museum",
+      "city": "上海",
+      "category": "美术馆",
+      "osm_kind": "tourism=gallery",
+      "lat_gcj": 31.215878,
+      "lng_gcj": 121.573894,
+      "lat_wgs": 31.218069,
+      "lng_wgs": 121.569667,
+      "website": "http://thelongmuseum.org/",
+      "wikidata": "Q18712414",
+      "tags": [
+        "gallery"
+      ]
+    },
+    {
+      "osm_id": "node/3126004579",
+      "name": "龙美术馆（西岸馆）",
+      "name_en": "Long Museum West Bund",
+      "city": "上海",
+      "category": "博物馆",
+      "osm_kind": "tourism=museum",
+      "lat_gcj": 31.183987,
+      "lng_gcj": 121.464753,
+      "lat_wgs": 31.185916,
+      "lng_wgs": 121.460193,
+      "website": "http://thelongmuseum.org/",
+      "wikidata": "Q111896175",
+      "tags": [
+        "museum"
+      ]
+    },
+    {
+      "osm_id": "way/30663427",
+      "name": "798艺术区",
+      "name_en": "798 Art District",
+      "city": "北京",
+      "category": "景点",
+      "osm_kind": "tourism=attraction",
+      "lat_gcj": 39.983923,
+      "lng_gcj": 116.496346,
+      "lat_wgs": 39.98267,
+      "lng_wgs": 116.490293,
+      "website": "",
+      "wikidata": "Q1203470",
+      "tags": [
+        "attraction"
+      ]
+    },
+    {
+      "osm_id": "way/1071503958",
+      "name": "81美术馆",
+      "name_en": "",
+      "city": "北京",
+      "category": "博物馆",
+      "osm_kind": "tourism=museum",
+      "lat_gcj": 39.970713,
+      "lng_gcj": 116.278534,
+      "lat_wgs": 39.969485,
+      "lng_wgs": 116.272491,
+      "website": "",
+      "wikidata": "",
+      "tags": [
+        "museum"
+      ]
+    },
+    {
+      "osm_id": "node/13195213184",
+      "name": "RE睿·三高炉数字博物馆",
+      "name_en": "",
+      "city": "北京",
+      "category": "博物馆",
+      "osm_kind": "tourism=museum",
+      "lat_gcj": 39.920156,
+      "lng_gcj": 116.155764,
+      "lat_wgs": 39.918807,
+      "lng_wgs": 116.149524,
+      "website": "",
+      "wikidata": "",
+      "tags": [
+        "museum"
+      ]
+    },
+    {
+      "osm_id": "way/42676055",
+      "name": "万寿公园",
+      "name_en": "Wanshou Park",
+      "city": "北京",
+      "category": "公园",
+      "osm_kind": "leisure=park",
+      "lat_gcj": 39.879636,
+      "lng_gcj": 116.368705,
+      "lat_wgs": 39.878265,
+      "lng_wgs": 116.362502,
+      "website": "",
+      "wikidata": "Q19851581",
+      "tags": [
+        "park"
+      ]
+    },
+    {
+      "osm_id": "way/117703454",
+      "name": "世界公园",
+      "name_en": "World Park",
+      "city": "北京",
+      "category": "乐园",
+      "osm_kind": "tourism=theme_park",
+      "lat_gcj": 39.80991,
+      "lng_gcj": 116.288523,
+      "lat_wgs": 39.80868,
+      "lng_wgs": 116.282489,
+      "website": "",
+      "wikidata": "Q814727",
+      "tags": [
+        "theme_park"
+      ]
+    },
+    {
+      "osm_id": "way/963857892",
+      "name": "中共中央图书馆旧址",
+      "name_en": "",
+      "city": "北京",
+      "category": "博物馆",
+      "osm_kind": "tourism=museum",
+      "lat_gcj": 39.990256,
+      "lng_gcj": 116.193144,
+      "lat_wgs": 39.988973,
+      "lng_wgs": 116.186999,
+      "website": "",
+      "wikidata": "",
+      "tags": [
+        "museum"
+      ]
+    },
+    {
+      "osm_id": "way/280166019",
+      "name": "中国人民大学博物馆",
+      "name_en": "",
+      "city": "北京",
+      "category": "博物馆",
+      "osm_kind": "tourism=museum",
+      "lat_gcj": 39.969934,
+      "lng_gcj": 116.313144,
+      "lat_wgs": 39.968659,
+      "lng_wgs": 116.307049,
+      "website": "",
+      "wikidata": "",
+      "tags": [
+        "museum"
+      ]
+    },
+    {
+      "osm_id": "node/296346725",
+      "name": "中国人民抗日战争纪念馆",
+      "name_en": "Chinese People's War of Resistance Against Japan",
+      "city": "北京",
+      "category": "博物馆",
+      "osm_kind": "tourism=museum",
+      "lat_gcj": 39.851594,
+      "lng_gcj": 116.226828,
+      "lat_wgs": 39.850366,
+      "lng_wgs": 116.220777,
+      "website": "",
+      "wikidata": "",
+      "tags": [
+        "museum"
+      ]
+    },
+    {
+      "osm_id": "way/955695642",
+      "name": "中国共产党历史展览馆",
+      "name_en": "Museum of the Communist Party of China",
+      "city": "北京",
+      "category": "博物馆",
+      "osm_kind": "tourism=museum",
+      "lat_gcj": 40.003845,
+      "lng_gcj": 116.399302,
+      "lat_wgs": 40.002439,
+      "lng_wgs": 116.393047,
+      "website": "https://www.cpcmuseum.cn",
+      "wikidata": "Q107292018",
+      "tags": [
+        "museum"
+      ]
+    },
+    {
+      "osm_id": "way/1145919343",
+      "name": "中国农业大学饲料博物馆",
+      "name_en": "",
+      "city": "北京",
+      "category": "博物馆",
+      "osm_kind": "tourism=museum",
+      "lat_gcj": 40.030473,
+      "lng_gcj": 116.284904,
+      "lat_wgs": 40.029237,
+      "lng_wgs": 116.278847,
+      "website": "",
+      "wikidata": "",
+      "tags": [
+        "museum"
+      ]
+    },
+    {
+      "osm_id": "node/271818150",
+      "name": "中国冰川博物馆",
+      "name_en": "China Glacier Museum",
+      "city": "北京",
+      "category": "博物馆",
+      "osm_kind": "tourism=museum",
+      "lat_gcj": 39.937627,
+      "lng_gcj": 116.1619,
+      "lat_wgs": 39.936288,
+      "lng_wgs": 116.155674,
+      "website": "",
+      "wikidata": "",
+      "tags": [
+        "museum"
+      ]
+    },
+    {
+      "osm_id": "node/8744474533",
+      "name": "中国化工博物馆",
+      "name_en": "",
+      "city": "北京",
+      "category": "博物馆",
+      "osm_kind": "tourism=museum",
+      "lat_gcj": 39.984577,
+      "lng_gcj": 116.308848,
+      "lat_wgs": 39.983308,
+      "lng_wgs": 116.30276,
+      "website": "",
+      "wikidata": "",
+      "tags": [
+        "museum"
+      ]
+    },
+    {
+      "osm_id": "way/656349764",
+      "name": "中国华侨历史博物馆",
+      "name_en": "Overseas Chinese History Museum of China",
+      "city": "北京",
+      "category": "博物馆",
+      "osm_kind": "tourism=museum",
+      "lat_gcj": 39.943017,
+      "lng_gcj": 116.425095,
+      "lat_wgs": 39.941618,
+      "lng_wgs": 116.418856,
+      "website": "",
+      "wikidata": "Q28418208",
+      "tags": [
+        "museum"
+      ]
+    },
+    {
+      "osm_id": "way/256653719",
+      "name": "中国古动物馆",
+      "name_en": "Paleozoological Museum of China",
+      "city": "北京",
+      "category": "博物馆",
+      "osm_kind": "tourism=museum",
+      "lat_gcj": 39.93743,
+      "lng_gcj": 116.334009,
+      "lat_wgs": 39.936117,
+      "lng_wgs": 116.327872,
+      "website": "",
+      "wikidata": "Q846592",
+      "tags": [
+        "museum"
+      ]
+    },
+    {
+      "osm_id": "node/8730187011",
+      "name": "中国古植物馆",
+      "name_en": "China ancient Botanical Museum",
+      "city": "北京",
+      "category": "博物馆",
+      "osm_kind": "tourism=museum",
+      "lat_gcj": 39.990713,
+      "lng_gcj": 116.216846,
+      "lat_wgs": 39.989467,
+      "lng_wgs": 116.210759,
+      "website": "",
+      "wikidata": "",
+      "tags": [
+        "museum"
+      ]
+    },
+    {
+      "osm_id": "node/8808863819",
+      "name": "中国国家画院美术馆",
+      "name_en": "China National Academy of Painting Museum",
+      "city": "北京",
+      "category": "美术馆",
+      "osm_kind": "tourism=gallery",
+      "lat_gcj": 39.938325,
+      "lng_gcj": 116.310686,
+      "lat_wgs": 39.937055,
+      "lng_wgs": 116.3046,
+      "website": "http://www.cnap.org.cn/cnap/zlsc/hymsg.shtml",
+      "wikidata": "",
+      "tags": [
+        "gallery"
+      ]
+    },
+    {
+      "osm_id": "way/1016302761",
+      "name": "中国地质博物馆",
+      "name_en": "China Geological Museum",
+      "city": "北京",
+      "category": "博物馆",
+      "osm_kind": "tourism=museum",
+      "lat_gcj": 39.923304,
+      "lng_gcj": 116.37231,
+      "lat_wgs": 39.921926,
+      "lng_wgs": 116.366095,
+      "website": "http://www.gmc.org.cn/",
+      "wikidata": "Q585544",
+      "tags": [
+        "museum"
+      ]
+    },
+    {
+      "osm_id": "way/476106703",
+      "name": "中国妇女儿童博物馆",
+      "name_en": "",
+      "city": "北京",
+      "category": "博物馆",
+      "osm_kind": "tourism=museum",
+      "lat_gcj": 39.910482,
+      "lng_gcj": 116.423696,
+      "lat_wgs": 39.909083,
+      "lng_wgs": 116.41746,
+      "website": "",
+      "wikidata": "",
+      "tags": [
+        "museum"
+      ]
+    },
+    {
+      "osm_id": "way/734346954",
+      "name": "中国工艺美术馆",
+      "name_en": "China National Arts & Crafts Museum",
+      "city": "北京",
+      "category": "美术馆",
+      "osm_kind": "tourism=gallery",
+      "lat_gcj": 40.003936,
+      "lng_gcj": 116.397598,
+      "lat_wgs": 40.002531,
+      "lng_wgs": 116.391345,
+      "website": "",
+      "wikidata": "",
+      "tags": [
+        "gallery"
+      ]
+    },
+    {
+      "osm_id": "node/11521261689",
+      "name": "中国当代艺术档案",
+      "name_en": "Archives of Contemporary Art in China",
+      "city": "北京",
+      "category": "博物馆",
+      "osm_kind": "tourism=museum",
+      "lat_gcj": 39.984776,
+      "lng_gcj": 116.496305,
+      "lat_wgs": 39.983523,
+      "lng_wgs": 116.490252,
+      "website": "",
+      "wikidata": "",
+      "tags": [
+        "museum"
+      ]
+    },
+    {
+      "osm_id": "way/838504118",
+      "name": "中国新民主主义革命纪念馆",
+      "name_en": "",
+      "city": "北京",
+      "category": "博物馆",
+      "osm_kind": "tourism=museum",
+      "lat_gcj": 39.924759,
+      "lng_gcj": 116.405132,
+      "lat_wgs": 39.923355,
+      "lng_wgs": 116.398887,
+      "website": "",
+      "wikidata": "",
+      "tags": [
+        "museum"
+      ]
+    },
+    {
+      "osm_id": "way/1058100190",
+      "name": "中国民兵武器装备陈列馆",
+      "name_en": "Chinese Militia Weapons and Equipment Exhibition Hall",
+      "city": "北京",
+      "category": "博物馆",
+      "osm_kind": "tourism=museum",
+      "lat_gcj": 39.938005,
+      "lng_gcj": 116.670122,
+      "lat_wgs": 39.936888,
+      "lng_wgs": 116.664213,
+      "website": "",
+      "wikidata": "Q28413664",
+      "tags": [
+        "museum"
+      ]
+    },
+    {
+      "osm_id": "node/13296153143",
+      "name": "中国民族博物馆",
+      "name_en": "",
+      "city": "北京",
+      "category": "博物馆",
+      "osm_kind": "tourism=museum",
+      "lat_gcj": 39.973435,
+      "lng_gcj": 116.30928,
+      "lat_wgs": 39.972166,
+      "lng_wgs": 116.303192,
+      "website": "",
+      "wikidata": "",
+      "tags": [
+        "museum"
+      ]
+    },
+    {
+      "osm_id": "way/1209624777",
+      "name": "中国民航博物馆",
+      "name_en": "",
+      "city": "北京",
+      "category": "博物馆",
+      "osm_kind": "tourism=museum",
+      "lat_gcj": 40.018124,
+      "lng_gcj": 116.538745,
+      "lat_wgs": 40.016991,
+      "lng_wgs": 116.532842,
+      "website": "",
+      "wikidata": "",
+      "tags": [
+        "museum"
+      ]
+    },
+    {
+      "osm_id": "way/637237606",
+      "name": "中国海关博物馆",
+      "name_en": "Chinese Customs Museum",
+      "city": "北京",
+      "category": "博物馆",
+      "osm_kind": "tourism=museum",
+      "lat_gcj": 39.907233,
+      "lng_gcj": 116.433099,
+      "lat_wgs": 39.905842,
+      "lng_wgs": 116.426874,
+      "website": "",
+      "wikidata": "Q19851717",
+      "tags": [
+        "museum"
+      ]
+    },
+    {
+      "osm_id": "way/635574817",
+      "name": "中国消防博物馆",
+      "name_en": "",
+      "city": "北京",
+      "category": "博物馆",
+      "osm_kind": "tourism=museum",
+      "lat_gcj": 39.871225,
+      "lng_gcj": 116.352297,
+      "lat_wgs": 39.869881,
+      "lng_wgs": 116.346127,
+      "website": "",
+      "wikidata": "",
+      "tags": [
+        "museum"
+      ]
+    },
+    {
+      "osm_id": "way/395220422",
+      "name": "中国现代文学馆",
+      "name_en": "China Modern Literature Institute",
+      "city": "北京",
+      "category": "博物馆",
+      "osm_kind": "tourism=museum",
+      "lat_gcj": 39.984419,
+      "lng_gcj": 116.43016,
+      "lat_wgs": 39.983022,
+      "lng_wgs": 116.423921,
+      "website": "",
+      "wikidata": "",
+      "tags": [
+        "museum"
+      ]
+    },
+    {
+      "osm_id": "way/1125741563",
+      "name": "中国电信博物馆",
+      "name_en": "China Telecom Museum",
+      "city": "北京",
+      "category": "博物馆",
+      "osm_kind": "tourism=museum",
+      "lat_gcj": 39.978557,
+      "lng_gcj": 116.354881,
+      "lat_wgs": 39.977205,
+      "lng_wgs": 116.348692,
+      "website": "",
+      "wikidata": "",
+      "tags": [
+        "museum"
+      ]
+    },
+    {
+      "osm_id": "way/48915008",
+      "name": "中国电影博物馆",
+      "name_en": "China National Film Museum",
+      "city": "北京",
+      "category": "博物馆",
+      "osm_kind": "tourism=museum",
+      "lat_gcj": 39.996106,
+      "lng_gcj": 116.520722,
+      "lat_wgs": 39.994924,
+      "lng_wgs": 116.51476,
+      "website": "https://www.cnfm.org.cn/",
+      "wikidata": "Q5099799",
+      "tags": [
+        "museum"
+      ]
+    },
+    {
+      "osm_id": "way/161298694",
+      "name": "中国科学技术馆",
+      "name_en": "China Science and Technology Museum",
+      "city": "北京",
+      "category": "博物馆",
+      "osm_kind": "tourism=museum",
+      "lat_gcj": 40.005682,
+      "lng_gcj": 116.397953,
+      "lat_wgs": 40.004277,
+      "lng_wgs": 116.391699,
+      "website": "",
+      "wikidata": "Q1074292",
+      "tags": [
+        "museum"
+      ]
+    },
+    {
+      "osm_id": "way/55883845",
+      "name": "中国科学技术馆旧址",
+      "name_en": "China Science and Technology Museum Former Site",
+      "city": "北京",
+      "category": "博物馆",
+      "osm_kind": "tourism=museum",
+      "lat_gcj": 39.969882,
+      "lng_gcj": 116.39331,
+      "lat_wgs": 39.968481,
+      "lng_wgs": 116.387063,
+      "website": "",
+      "wikidata": "",
+      "tags": [
+        "museum"
+      ]
+    },
+    {
+      "osm_id": "way/1303678546",
+      "name": "中国紫檀博物馆",
+      "name_en": "",
+      "city": "北京",
+      "category": "博物馆",
+      "osm_kind": "tourism=museum",
+      "lat_gcj": 39.9108,
+      "lng_gcj": 116.525957,
+      "lat_wgs": 39.909638,
+      "lng_wgs": 116.520025,
+      "website": "",
+      "wikidata": "",
+      "tags": [
+        "museum"
+      ]
+    },
+    {
+      "osm_id": "way/131710744",
+      "name": "中国美术馆",
+      "name_en": "National Art Museum of China",
+      "city": "北京",
+      "category": "博物馆",
+      "osm_kind": "tourism=museum",
+      "lat_gcj": 39.925339,
+      "lng_gcj": 116.408968,
+      "lat_wgs": 39.923934,
+      "lng_wgs": 116.402722,
+      "website": "",
+      "wikidata": "",
+      "tags": [
+        "museum"
+      ]
+    },
+    {
+      "osm_id": "way/610079824",
+      "name": "中国考古博物馆",
+      "name_en": "",
+      "city": "北京",
+      "category": "博物馆",
+      "osm_kind": "tourism=museum",
+      "lat_gcj": 39.99895,
+      "lng_gcj": 116.398661,
+      "lat_wgs": 39.997545,
+      "lng_wgs": 116.392408,
+      "website": "",
+      "wikidata": "",
+      "tags": [
+        "museum"
+      ]
+    },
+    {
+      "osm_id": "node/10188911953",
+      "name": "中国营造学社纪念馆",
+      "name_en": "",
+      "city": "北京",
+      "category": "博物馆",
+      "osm_kind": "tourism=museum",
+      "lat_gcj": 39.999556,
+      "lng_gcj": 116.333522,
+      "lat_wgs": 39.998242,
+      "lng_wgs": 116.327378,
+      "website": "",
+      "wikidata": "",
+      "tags": [
+        "museum"
+      ]
+    },
+    {
+      "osm_id": "way/225760172",
+      "name": "中国蜜蜂博物馆",
+      "name_en": "",
+      "city": "北京",
+      "category": "博物馆",
+      "osm_kind": "tourism=museum",
+      "lat_gcj": 40.006822,
+      "lng_gcj": 116.205477,
+      "lat_wgs": 40.005559,
+      "lng_wgs": 116.199362,
+      "website": "",
+      "wikidata": "",
+      "tags": [
+        "museum"
+      ]
+    },
+    {
+      "osm_id": "way/477732122",
+      "name": "中国钱币博物馆",
+      "name_en": "China Numismatic Museum",
+      "city": "北京",
+      "category": "博物馆",
+      "osm_kind": "tourism=museum",
+      "lat_gcj": 39.902132,
+      "lng_gcj": 116.394902,
+      "lat_wgs": 39.900732,
+      "lng_wgs": 116.388663,
+      "website": "",
+      "wikidata": "",
+      "tags": [
+        "museum"
+      ]
+    },
+    {
+      "osm_id": "way/1115654896",
+      "name": "中国铁道博物馆（东郊展馆）",
+      "name_en": "China Railway Museum(Dongjiao Site)",
+      "city": "北京",
+      "category": "博物馆",
+      "osm_kind": "tourism=museum",
+      "lat_gcj": 39.996995,
+      "lng_gcj": 116.516842,
+      "lat_wgs": 39.995802,
+      "lng_wgs": 116.510866,
+      "website": "",
+      "wikidata": "Q1074280",
+      "tags": [
+        "museum"
+      ]
+    },
+    {
+      "osm_id": "way/25199712",
+      "name": "中国铁道博物馆（东郊展馆）机车车辆展厅",
+      "name_en": "",
+      "city": "北京",
+      "category": "博物馆",
+      "osm_kind": "tourism=museum",
+      "lat_gcj": 39.997185,
+      "lng_gcj": 116.515698,
+      "lat_wgs": 39.99599,
+      "lng_wgs": 116.509717,
+      "website": "",
+      "wikidata": "",
+      "tags": [
+        "museum"
+      ]
+    },
+    {
+      "osm_id": "way/925188503",
+      "name": "中国铁道博物馆（正阳门展馆）",
+      "name_en": "China Railway Mesuem",
+      "city": "北京",
+      "category": "博物馆",
+      "osm_kind": "tourism=museum",
+      "lat_gcj": 39.899904,
+      "lng_gcj": 116.400327,
+      "lat_wgs": 39.898502,
+      "lng_wgs": 116.394085,
+      "website": "",
+      "wikidata": "Q11123621",
+      "tags": [
+        "museum"
+      ]
+    },
+    {
+      "osm_id": "way/1073323825",
+      "name": "中国高速铁路展厅",
+      "name_en": "",
+      "city": "北京",
+      "category": "博物馆",
+      "osm_kind": "tourism=museum",
+      "lat_gcj": 39.998203,
+      "lng_gcj": 116.516775,
+      "lat_wgs": 39.99701,
+      "lng_wgs": 116.510798,
+      "website": "",
+      "wikidata": "",
+      "tags": [
+        "museum"
+      ]
+    },
+    {
+      "osm_id": "way/403383764",
+      "name": "中央电视塔",
+      "name_en": "CCTV Tower",
+      "city": "北京",
+      "category": "景点",
+      "osm_kind": "tourism=attraction",
+      "lat_gcj": 39.91943,
+      "lng_gcj": 116.306409,
+      "lat_wgs": 39.918169,
+      "lng_wgs": 116.300333,
+      "website": "",
+      "wikidata": "Q190377",
+      "tags": [
+        "attraction"
+      ]
+    },
+    {
+      "osm_id": "way/1136212653",
+      "name": "中法大学旧址",
+      "name_en": "",
+      "city": "北京",
+      "category": "博物馆",
+      "osm_kind": "tourism=museum",
+      "lat_gcj": 39.928237,
+      "lng_gcj": 116.406904,
+      "lat_wgs": 39.926832,
+      "lng_wgs": 116.400658,
+      "website": "",
+      "wikidata": "",
+      "tags": [
+        "museum"
+      ]
+    },
+    {
+      "osm_id": "way/943130578",
+      "name": "中间美术馆",
+      "name_en": "Inside-out Art Museum",
+      "city": "北京",
+      "category": "美术馆",
+      "osm_kind": "tourism=gallery",
+      "lat_gcj": 39.95414,
+      "lng_gcj": 116.231027,
+      "lat_wgs": 39.952911,
+      "lng_wgs": 116.224969,
+      "website": "",
+      "wikidata": "",
+      "tags": [
+        "gallery"
+      ]
+    },
+    {
+      "osm_id": "node/2408653848",
+      "name": "乐高小镇",
+      "name_en": "",
+      "city": "北京",
+      "category": "乐园",
+      "osm_kind": "tourism=theme_park",
+      "lat_gcj": 39.937197,
+      "lng_gcj": 116.482508,
+      "lat_wgs": 39.935905,
+      "lng_wgs": 116.47641,
+      "website": "",
+      "wikidata": "",
+      "tags": [
+        "theme_park"
+      ]
+    },
+    {
+      "osm_id": "way/206188838",
+      "name": "书画频道",
+      "name_en": "",
+      "city": "北京",
+      "category": "博物馆",
+      "osm_kind": "tourism=museum",
+      "lat_gcj": 40.017602,
+      "lng_gcj": 116.3994,
+      "lat_wgs": 40.016196,
+      "lng_wgs": 116.393144,
+      "website": "",
+      "wikidata": "",
+      "tags": [
+        "museum"
+      ]
+    },
+    {
+      "osm_id": "node/1678269097",
+      "name": "交大校史博物馆",
+      "name_en": "Jiaotong University History Museum",
+      "city": "北京",
+      "category": "博物馆",
+      "osm_kind": "tourism=museum",
+      "lat_gcj": 39.950647,
+      "lng_gcj": 116.340309,
+      "lat_wgs": 39.949322,
+      "lng_wgs": 116.334156,
+      "website": "",
+      "wikidata": "",
+      "tags": [
+        "museum"
+      ]
+    },
+    {
+      "osm_id": "way/746980747",
+      "name": "京西五里坨民俗陈列馆",
+      "name_en": "",
+      "city": "北京",
+      "category": "博物馆",
+      "osm_kind": "tourism=museum",
+      "lat_gcj": 39.95676,
+      "lng_gcj": 116.12305,
+      "lat_wgs": 39.955368,
+      "lng_wgs": 116.116737,
+      "website": "",
+      "wikidata": "",
+      "tags": [
+        "museum"
+      ]
+    },
+    {
+      "osm_id": "node/5894004587",
+      "name": "今日美术馆",
+      "name_en": "Today Art Museum",
+      "city": "北京",
+      "category": "美术馆",
+      "osm_kind": "tourism=gallery",
+      "lat_gcj": 39.899967,
+      "lng_gcj": 116.467673,
+      "lat_wgs": 39.898639,
+      "lng_wgs": 116.461529,
+      "website": "http://www.todayartmuseum.com/cnindex.aspx",
+      "wikidata": "Q7812188",
+      "tags": [
+        "gallery"
+      ]
+    },
+    {
+      "osm_id": "node/5094444413",
+      "name": "传媒博物馆",
+      "name_en": "Media museum",
+      "city": "北京",
+      "category": "博物馆",
+      "osm_kind": "tourism=museum",
+      "lat_gcj": 39.91445,
+      "lng_gcj": 116.557187,
+      "lat_wgs": 39.913365,
+      "lng_wgs": 116.55135,
+      "website": "",
+      "wikidata": "",
+      "tags": [
+        "museum"
+      ]
+    },
+    {
+      "osm_id": "node/5821294053",
+      "name": "保利艺术博物馆",
+      "name_en": "Poly Art Museum",
+      "city": "北京",
+      "category": "博物馆",
+      "osm_kind": "tourism=museum",
+      "lat_gcj": 39.932901,
+      "lng_gcj": 116.432569,
+      "lat_wgs": 39.931509,
+      "lng_wgs": 116.42634,
+      "website": "",
+      "wikidata": "Q18651572",
+      "tags": [
+        "museum"
+      ]
+    },
+    {
+      "osm_id": "way/1205163216",
+      "name": "儿童动物园",
+      "name_en": "",
+      "city": "北京",
+      "category": "乐园",
+      "osm_kind": "tourism=theme_park",
+      "lat_gcj": 39.942905,
+      "lng_gcj": 116.333285,
+      "lat_wgs": 39.941594,
+      "lng_wgs": 116.327149,
+      "website": "",
+      "wikidata": "",
+      "tags": [
+        "theme_park"
+      ]
+    },
+    {
+      "osm_id": "way/232724487",
+      "name": "元大都城垣遗址公园",
+      "name_en": "",
+      "city": "北京",
+      "category": "公园",
+      "osm_kind": "leisure=park",
+      "lat_gcj": 39.975991,
+      "lng_gcj": 116.397728,
+      "lat_wgs": 39.974587,
+      "lng_wgs": 116.391478,
+      "website": "",
+      "wikidata": "Q15908686",
+      "tags": [
+        "park"
+      ]
+    },
+    {
+      "osm_id": "way/990439598",
+      "name": "元大都城垣遗址公园",
+      "name_en": "",
+      "city": "北京",
+      "category": "公园",
+      "osm_kind": "leisure=park",
+      "lat_gcj": 39.975827,
+      "lng_gcj": 116.384781,
+      "lat_wgs": 39.974432,
+      "lng_wgs": 116.378542,
+      "website": "",
+      "wikidata": "Q15908686",
+      "tags": [
+        "park"
+      ]
+    },
+    {
+      "osm_id": "way/990439600",
+      "name": "元大都城垣遗址公园",
+      "name_en": "Yuan Dadu City Wall Ruins Park",
+      "city": "北京",
+      "category": "公园",
+      "osm_kind": "leisure=park",
+      "lat_gcj": 39.976267,
+      "lng_gcj": 116.404461,
+      "lat_wgs": 39.97486,
+      "lng_wgs": 116.398209,
+      "website": "",
+      "wikidata": "Q15908686",
+      "tags": [
+        "park"
+      ]
+    },
+    {
+      "osm_id": "way/1033422265",
+      "name": "克勤郡王府",
+      "name_en": "",
+      "city": "北京",
+      "category": "景点",
+      "osm_kind": "tourism=attraction",
+      "lat_gcj": 39.904691,
+      "lng_gcj": 116.369161,
+      "lat_wgs": 39.903318,
+      "lng_wgs": 116.362953,
+      "website": "",
+      "wikidata": "Q15909219",
+      "tags": [
+        "attraction"
+      ]
+    },
+    {
+      "osm_id": "way/129187924",
+      "name": "全国农业展览馆",
+      "name_en": "Agricultural Exhibition Center",
+      "city": "北京",
+      "category": "博物馆",
+      "osm_kind": "tourism=museum",
+      "lat_gcj": 39.940206,
+      "lng_gcj": 116.466474,
+      "lat_wgs": 39.938873,
+      "lng_wgs": 116.460322,
+      "website": "",
+      "wikidata": "Q15703418",
+      "tags": [
+        "park",
+        "museum"
+      ]
+    },
+    {
+      "osm_id": "way/1423025966",
+      "name": "八道湾鲁迅纪念馆",
+      "name_en": "",
+      "city": "北京",
+      "category": "博物馆",
+      "osm_kind": "tourism=museum",
+      "lat_gcj": 39.939637,
+      "lng_gcj": 116.369647,
+      "lat_wgs": 39.938262,
+      "lng_wgs": 116.363435,
+      "website": "",
+      "wikidata": "",
+      "tags": [
+        "museum"
+      ]
+    },
+    {
+      "osm_id": "way/976177323",
+      "name": "冬奥展示中心",
+      "name_en": "",
+      "city": "北京",
+      "category": "博物馆",
+      "osm_kind": "tourism=museum",
+      "lat_gcj": 39.922325,
+      "lng_gcj": 116.151403,
+      "lat_wgs": 39.920968,
+      "lng_wgs": 116.145152,
+      "website": "",
+      "wikidata": "",
+      "tags": [
+        "museum"
+      ]
+    },
+    {
+      "osm_id": "node/12402812275",
+      "name": "利玛窦",
+      "name_en": "Matteo Ricci",
+      "city": "北京",
+      "category": "景点",
+      "osm_kind": "tourism=attraction",
+      "lat_gcj": 39.933514,
+      "lng_gcj": 116.353508,
+      "lat_wgs": 39.932165,
+      "lng_wgs": 116.347328,
+      "website": "",
+      "wikidata": "Q233340",
+      "tags": [
+        "attraction"
+      ]
+    },
+    {
+      "osm_id": "node/5150889521",
+      "name": "前门历史大街",
+      "name_en": "Qianmen Historic Street",
+      "city": "北京",
+      "category": "景点",
+      "osm_kind": "tourism=attraction",
+      "lat_gcj": 39.894784,
+      "lng_gcj": 116.398166,
+      "lat_wgs": 39.893383,
+      "lng_wgs": 116.391926,
+      "website": "",
+      "wikidata": "Q10899082",
+      "tags": [
+        "attraction"
+      ]
+    },
+    {
+      "osm_id": "node/11530187646",
+      "name": "勒木画廊",
+      "name_en": "",
+      "city": "北京",
+      "category": "美术馆",
+      "osm_kind": "tourism=gallery",
+      "lat_gcj": 39.985207,
+      "lng_gcj": 116.494411,
+      "lat_wgs": 39.983947,
+      "lng_wgs": 116.488351,
+      "website": "",
+      "wikidata": "",
+      "tags": [
+        "gallery"
+      ]
+    },
+    {
+      "osm_id": "node/9311586228",
+      "name": "北京人艺戏剧博物馆",
+      "name_en": "",
+      "city": "北京",
+      "category": "博物馆",
+      "osm_kind": "tourism=museum",
+      "lat_gcj": 39.92164,
+      "lng_gcj": 116.412659,
+      "lat_wgs": 39.920235,
+      "lng_wgs": 116.406414,
+      "website": "",
+      "wikidata": "",
+      "tags": [
+        "museum"
+      ]
+    },
+    {
+      "osm_id": "way/1536911898",
+      "name": "北京公共安全体验馆",
+      "name_en": "",
+      "city": "北京",
+      "category": "博物馆",
+      "osm_kind": "tourism=museum",
+      "lat_gcj": 40.060606,
+      "lng_gcj": 116.646243,
+      "lat_wgs": 40.059525,
+      "lng_wgs": 116.64038,
+      "website": "",
+      "wikidata": "",
+      "tags": [
+        "museum"
+      ]
+    },
+    {
+      "osm_id": "way/550815353",
+      "name": "北京冬奥公园（永定河河岸公园）",
+      "name_en": "Beijing Winter Olympic Park",
+      "city": "北京",
+      "category": "公园",
+      "osm_kind": "leisure=park",
+      "lat_gcj": 39.909746,
+      "lng_gcj": 116.147465,
+      "lat_wgs": 39.908384,
+      "lng_wgs": 116.141206,
+      "website": "",
+      "wikidata": "Q111022144",
+      "tags": [
+        "park"
+      ]
+    },
+    {
+      "osm_id": "way/29222967",
+      "name": "北京动物园",
+      "name_en": "Beijing Zoo",
+      "city": "北京",
+      "category": "动物园",
+      "osm_kind": "tourism=zoo",
+      "lat_gcj": 39.94245,
+      "lng_gcj": 116.3365,
+      "lat_wgs": 39.941133,
+      "lng_wgs": 116.330357,
+      "website": "http://www.beijingzoo.com/",
+      "wikidata": "Q220083",
+      "tags": [
+        "zoo"
+      ]
+    },
+    {
+      "osm_id": "way/258088745",
+      "name": "北京协和医院院史馆",
+      "name_en": "",
+      "city": "北京",
+      "category": "博物馆",
+      "osm_kind": "tourism=museum",
+      "lat_gcj": 39.912376,
+      "lng_gcj": 116.413419,
+      "lat_wgs": 39.910972,
+      "lng_wgs": 116.407176,
+      "website": "",
+      "wikidata": "",
+      "tags": [
+        "museum"
+      ]
+    },
+    {
+      "osm_id": "way/42676002",
+      "name": "北京古代建筑博物馆",
+      "name_en": "Beijing Ancient Architecture Museum",
+      "city": "北京",
+      "category": "博物馆",
+      "osm_kind": "tourism=museum",
+      "lat_gcj": 39.877351,
+      "lng_gcj": 116.392136,
+      "lat_wgs": 39.875954,
+      "lng_wgs": 116.385903,
+      "website": "",
+      "wikidata": "Q341718",
+      "tags": [
+        "museum"
+      ]
+    },
+    {
+      "osm_id": "way/1571880498",
+      "name": "北京古代钱币博物馆",
+      "name_en": "",
+      "city": "北京",
+      "category": "博物馆",
+      "osm_kind": "tourism=museum",
+      "lat_gcj": 39.949643,
+      "lng_gcj": 116.379666,
+      "lat_wgs": 39.948255,
+      "lng_wgs": 116.373436,
+      "website": "",
+      "wikidata": "",
+      "tags": [
+        "museum"
+      ]
+    },
+    {
+      "osm_id": "node/269693885",
+      "name": "北京古观象台",
+      "name_en": "Beijing Ancient Observatory",
+      "city": "北京",
+      "category": "景点",
+      "osm_kind": "tourism=attraction",
+      "lat_gcj": 39.907569,
+      "lng_gcj": 116.434575,
+      "lat_wgs": 39.90618,
+      "lng_wgs": 116.428353,
+      "website": "",
+      "wikidata": "Q439299",
+      "tags": [
+        "attraction"
+      ]
+    },
+    {
+      "osm_id": "way/575829350",
+      "name": "北京国防教育基地",
+      "name_en": "",
+      "city": "北京",
+      "category": "博物馆",
+      "osm_kind": "tourism=museum",
+      "lat_gcj": 39.952636,
+      "lng_gcj": 116.277701,
+      "lat_wgs": 39.951409,
+      "lng_wgs": 116.271661,
+      "website": "",
+      "wikidata": "",
+      "tags": [
+        "museum"
+      ]
+    },
+    {
+      "osm_id": "way/42416783",
+      "name": "北京国际雕塑公园",
+      "name_en": "Beijing International Sculpture Park",
+      "city": "北京",
+      "category": "公园",
+      "osm_kind": "leisure=park",
+      "lat_gcj": 39.905408,
+      "lng_gcj": 116.243872,
+      "lat_wgs": 39.90419,
+      "lng_wgs": 116.237835,
+      "website": "",
+      "wikidata": "Q10902099",
+      "tags": [
+        "park"
+      ]
+    },
+    {
+      "osm_id": "way/24825443",
+      "name": "北京大观园",
+      "name_en": "Beijing Grand View Garden",
+      "city": "北京",
+      "category": "公园",
+      "osm_kind": "leisure=park",
+      "lat_gcj": 39.871716,
+      "lng_gcj": 116.356292,
+      "lat_wgs": 39.870365,
+      "lng_wgs": 116.350114,
+      "website": "",
+      "wikidata": "Q10902197",
+      "tags": [
+        "park"
+      ]
+    },
+    {
+      "osm_id": "way/1127819777",
+      "name": "北京奥运博物馆",
+      "name_en": "Beijing Olympic Museum",
+      "city": "北京",
+      "category": "博物馆",
+      "osm_kind": "tourism=museum",
+      "lat_gcj": 39.990545,
+      "lng_gcj": 116.396492,
+      "lat_wgs": 39.989141,
+      "lng_wgs": 116.390241,
+      "website": "https://www.bjaybwg.com/",
+      "wikidata": "",
+      "tags": [
+        "museum"
+      ]
+    },
+    {
+      "osm_id": "way/24825402",
+      "name": "北京孔庙",
+      "name_en": "Beijing Temple of Confucius",
+      "city": "北京",
+      "category": "景点",
+      "osm_kind": "tourism=attraction",
+      "lat_gcj": 39.946238,
+      "lng_gcj": 116.414518,
+      "lat_wgs": 39.944833,
+      "lng_wgs": 116.408271,
+      "website": "",
+      "wikidata": "Q1064580",
+      "tags": [
+        "monument",
+        "confucian",
+        "attraction"
+      ]
+    },
+    {
+      "osm_id": "way/1117121479",
+      "name": "北京市档案馆新馆",
+      "name_en": "",
+      "city": "北京",
+      "category": "博物馆",
+      "osm_kind": "tourism=museum",
+      "lat_gcj": 39.885539,
+      "lng_gcj": 116.47068,
+      "lat_wgs": 39.884219,
+      "lng_wgs": 116.464549,
+      "website": "",
+      "wikidata": "",
+      "tags": [
+        "museum"
+      ]
+    },
+    {
+      "osm_id": "node/2473411498",
+      "name": "北京市石景山区科技馆",
+      "name_en": "",
+      "city": "北京",
+      "category": "博物馆",
+      "osm_kind": "tourism=museum",
+      "lat_gcj": 39.913158,
+      "lng_gcj": 116.199479,
+      "lat_wgs": 39.911889,
+      "lng_wgs": 116.193361,
+      "website": "",
+      "wikidata": "",
+      "tags": [
+        "museum"
+      ]
+    },
+    {
+      "osm_id": "way/920931591",
+      "name": "北京市蒙藏学校旧址",
+      "name_en": "",
+      "city": "北京",
+      "category": "博物馆",
+      "osm_kind": "tourism=museum",
+      "lat_gcj": 39.910173,
+      "lng_gcj": 116.374923,
+      "lat_wgs": 39.908792,
+      "lng_wgs": 116.368706,
+      "website": "",
+      "wikidata": "",
+      "tags": [
+        "museum"
+      ]
+    },
+    {
+      "osm_id": "way/194280230",
+      "name": "北京市规划展览馆",
+      "name_en": "Beijing Planning Exhibition Hall",
+      "city": "北京",
+      "category": "博物馆",
+      "osm_kind": "tourism=museum",
+      "lat_gcj": 39.899736,
+      "lng_gcj": 116.401286,
+      "lat_wgs": 39.898333,
+      "lng_wgs": 116.395044,
+      "website": "http://www.bjghzl.com.cn/",
+      "wikidata": "Q1126265",
+      "tags": [
+        "museum"
+      ]
+    },
+    {
+      "osm_id": "node/11524567263",
+      "name": "北京戏曲博物馆",
+      "name_en": "",
+      "city": "北京",
+      "category": "博物馆",
+      "osm_kind": "tourism=museum",
+      "lat_gcj": 39.888967,
+      "lng_gcj": 116.383896,
+      "lat_wgs": 39.887577,
+      "lng_wgs": 116.377669,
+      "website": "",
+      "wikidata": "",
+      "tags": [
+        "museum"
+      ]
+    },
+    {
+      "osm_id": "node/5963885701",
+      "name": "北京明城墙遗址公园",
+      "name_en": "Beijing Ming city wall relics Park",
+      "city": "北京",
+      "category": "博物馆",
+      "osm_kind": "tourism=museum",
+      "lat_gcj": 39.901556,
+      "lng_gcj": 116.43399,
+      "lat_wgs": 39.900167,
+      "lng_wgs": 116.427767,
+      "website": "",
+      "wikidata": "Q17010215",
+      "tags": [
+        "museum"
+      ]
+    },
+    {
+      "osm_id": "node/2817374101",
+      "name": "北京松堂博物馆",
+      "name_en": "Beijing Songtang Museum",
+      "city": "北京",
+      "category": "博物馆",
+      "osm_kind": "tourism=museum",
+      "lat_gcj": 39.945791,
+      "lng_gcj": 116.416277,
+      "lat_wgs": 39.944387,
+      "lng_wgs": 116.410031,
+      "website": "",
+      "wikidata": "",
+      "tags": [
+        "museum"
+      ]
+    },
+    {
+      "osm_id": "way/1590320322",
+      "name": "北京检察博物馆",
+      "name_en": "",
+      "city": "北京",
+      "category": "博物馆",
+      "osm_kind": "tourism=museum",
+      "lat_gcj": 39.902362,
+      "lng_gcj": 116.400265,
+      "lat_wgs": 39.900959,
+      "lng_wgs": 116.394023,
+      "website": "",
+      "wikidata": "",
+      "tags": [
+        "museum"
+      ]
+    },
+    {
+      "osm_id": "way/29171402",
+      "name": "北京欢乐谷",
+      "name_en": "Happy Valley Beijing",
+      "city": "北京",
+      "category": "乐园",
+      "osm_kind": "tourism=theme_park",
+      "lat_gcj": 39.867281,
+      "lng_gcj": 116.493373,
+      "lat_wgs": 39.866024,
+      "lng_wgs": 116.487323,
+      "website": "",
+      "wikidata": "Q3127206",
+      "tags": [
+        "theme_park"
+      ]
+    },
+    {
+      "osm_id": "node/10316470946",
+      "name": "北京民生现代美术馆",
+      "name_en": "",
+      "city": "北京",
+      "category": "美术馆",
+      "osm_kind": "tourism=gallery",
+      "lat_gcj": 39.988526,
+      "lng_gcj": 116.493794,
+      "lat_wgs": 39.987265,
+      "lng_wgs": 116.487731,
+      "website": "",
+      "wikidata": "",
+      "tags": [
+        "gallery"
+      ]
+    },
+    {
+      "osm_id": "way/176441270",
+      "name": "北京汽车博物馆",
+      "name_en": "Beijing Auto Museum",
+      "city": "北京",
+      "category": "博物馆",
+      "osm_kind": "tourism=museum",
+      "lat_gcj": 39.828806,
+      "lng_gcj": 116.302144,
+      "lat_wgs": 39.827556,
+      "lng_wgs": 116.296087,
+      "website": "",
+      "wikidata": "Q16928682",
+      "tags": [
+        "museum"
+      ]
+    },
+    {
+      "osm_id": "way/740165118",
+      "name": "北京环球度假区",
+      "name_en": "Universal Beijing Resort",
+      "city": "北京",
+      "category": "乐园",
+      "osm_kind": "tourism=theme_park",
+      "lat_gcj": 39.854594,
+      "lng_gcj": 116.684576,
+      "lat_wgs": 39.853453,
+      "lng_wgs": 116.678636,
+      "website": "https://www.universalbeijingresort.com/en/",
+      "wikidata": "Q65064627",
+      "tags": [
+        "theme_park"
+      ]
+    },
+    {
+      "osm_id": "node/4893022365",
+      "name": "北京石刻艺术博物馆",
+      "name_en": "Beijing Stone Carving Art Museum",
+      "city": "北京",
+      "category": "博物馆",
+      "osm_kind": "tourism=museum",
+      "lat_gcj": 39.944402,
+      "lng_gcj": 116.330357,
+      "lat_wgs": 39.943096,
+      "lng_wgs": 116.324227,
+      "website": "",
+      "wikidata": "",
+      "tags": [
+        "museum"
+      ]
+    },
+    {
+      "osm_id": "way/58646408",
+      "name": "北京石景山游乐园",
+      "name_en": "Beijing Shijingshan Amusement Park",
+      "city": "北京",
+      "category": "乐园",
+      "osm_kind": "tourism=theme_park",
+      "lat_gcj": 39.91081,
+      "lng_gcj": 116.207971,
+      "lat_wgs": 39.909554,
+      "lng_wgs": 116.201874,
+      "website": "",
+      "wikidata": "Q814725",
+      "tags": [
+        "theme_park"
+      ]
+    },
+    {
+      "osm_id": "way/966214641",
+      "name": "北京税务博物馆",
+      "name_en": "",
+      "city": "北京",
+      "category": "博物馆",
+      "osm_kind": "tourism=museum",
+      "lat_gcj": 39.982587,
+      "lng_gcj": 116.446297,
+      "lat_wgs": 39.981211,
+      "lng_wgs": 116.440087,
+      "website": "",
+      "wikidata": "",
+      "tags": [
+        "museum"
+      ]
+    },
+    {
+      "osm_id": "way/190444425",
+      "name": "北京航空航天博物馆",
+      "name_en": "Beijing Air and Space Museum",
+      "city": "北京",
+      "category": "博物馆",
+      "osm_kind": "tourism=museum",
+      "lat_gcj": 39.982186,
+      "lng_gcj": 116.350633,
+      "lat_wgs": 39.980841,
+      "lng_wgs": 116.344452,
+      "website": "",
+      "wikidata": "",
+      "tags": [
+        "museum"
+      ]
+    },
+    {
+      "osm_id": "node/1248471844",
+      "name": "北京警察博物馆",
+      "name_en": "Beijing Police Museum",
+      "city": "北京",
+      "category": "博物馆",
+      "osm_kind": "tourism=museum",
+      "lat_gcj": 39.902055,
+      "lng_gcj": 116.404855,
+      "lat_wgs": 39.900652,
+      "lng_wgs": 116.398613,
+      "website": "",
+      "wikidata": "Q15912181",
+      "tags": [
+        "museum"
+      ]
+    },
+    {
+      "osm_id": "way/943916979",
+      "name": "北京通州文化旅游区规划展厅",
+      "name_en": "",
+      "city": "北京",
+      "category": "博物馆",
+      "osm_kind": "tourism=museum",
+      "lat_gcj": 39.86093,
+      "lng_gcj": 116.679855,
+      "lat_wgs": 39.859797,
+      "lng_wgs": 116.673928,
+      "website": "",
+      "wikidata": "",
+      "tags": [
+        "museum"
+      ]
+    },
+    {
+      "osm_id": "way/569519023",
+      "name": "北坞公园",
+      "name_en": "",
+      "city": "北京",
+      "category": "公园",
+      "osm_kind": "leisure=park",
+      "lat_gcj": 39.9856,
+      "lng_gcj": 116.258058,
+      "lat_wgs": 39.984381,
+      "lng_wgs": 116.25202,
+      "website": "",
+      "wikidata": "Q48928388",
+      "tags": [
+        "park"
+      ]
+    },
+    {
+      "osm_id": "way/891420295",
+      "name": "北平图书馆旧址",
+      "name_en": "Beiping Library Former Site",
+      "city": "北京",
+      "category": "博物馆",
+      "osm_kind": "tourism=museum",
+      "lat_gcj": 39.91926,
+      "lng_gcj": 116.372946,
+      "lat_wgs": 39.917882,
+      "lng_wgs": 116.366731,
+      "website": "",
+      "wikidata": "Q10902929",
+      "tags": [
+        "ruins",
+        "museum"
+      ]
+    },
+    {
+      "osm_id": "node/8505447127",
+      "name": "北方工业大学校史馆",
+      "name_en": "",
+      "city": "北京",
+      "category": "博物馆",
+      "osm_kind": "tourism=museum",
+      "lat_gcj": 39.928647,
+      "lng_gcj": 116.205538,
+      "lat_wgs": 39.927387,
+      "lng_wgs": 116.199433,
+      "website": "",
+      "wikidata": "",
+      "tags": [
+        "museum"
+      ]
+    },
+    {
+      "osm_id": "way/366464114",
+      "name": "北海公园",
+      "name_en": "Beihai Park",
+      "city": "北京",
+      "category": "景点",
+      "osm_kind": "tourism=attraction",
+      "lat_gcj": 39.926728,
+      "lng_gcj": 116.389769,
+      "lat_wgs": 39.925331,
+      "lng_wgs": 116.383531,
+      "website": "https://www.beihaipark.com.cn/",
+      "wikidata": "Q133650",
+      "tags": [
+        "park",
+        "attraction"
+      ]
+    },
+    {
+      "osm_id": "node/12402877327",
+      "name": "南怀仁",
+      "name_en": "Ferdinand Verbiest",
+      "city": "北京",
+      "category": "景点",
+      "osm_kind": "tourism=attraction",
+      "lat_gcj": 39.933452,
+      "lng_gcj": 116.353506,
+      "lat_wgs": 39.932104,
+      "lng_wgs": 116.347325,
+      "website": "",
+      "wikidata": "Q378277",
+      "tags": [
+        "attraction"
+      ]
+    },
+    {
+      "osm_id": "way/312174169",
+      "name": "南海子公园",
+      "name_en": "Nanhaizi Park",
+      "city": "北京",
+      "category": "公园",
+      "osm_kind": "leisure=park",
+      "lat_gcj": 39.777359,
+      "lng_gcj": 116.467252,
+      "lat_wgs": 39.776038,
+      "lng_wgs": 116.461123,
+      "website": "",
+      "wikidata": "Q10908454",
+      "tags": [
+        "park"
+      ]
+    },
+    {
+      "osm_id": "way/232729255",
+      "name": "南礼士路公园",
+      "name_en": "",
+      "city": "北京",
+      "category": "公园",
+      "osm_kind": "leisure=park",
+      "lat_gcj": 39.910739,
+      "lng_gcj": 116.354937,
+      "lat_wgs": 39.909389,
+      "lng_wgs": 116.348756,
+      "website": "",
+      "wikidata": "Q10908793",
+      "tags": [
+        "park"
+      ]
+    },
+    {
+      "osm_id": "node/2866035601",
+      "name": "南苑乡文化娱乐中心",
+      "name_en": "Nanyuan Township Cultural and Entertainment Center",
+      "city": "北京",
+      "category": "博物馆",
+      "osm_kind": "tourism=museum",
+      "lat_gcj": 39.835114,
+      "lng_gcj": 116.40197,
+      "lat_wgs": 39.833715,
+      "lng_wgs": 116.395736,
+      "website": "",
+      "wikidata": "",
+      "tags": [
+        "museum"
+      ]
+    },
+    {
+      "osm_id": "node/2865892101",
+      "name": "南苑乡规划馆",
+      "name_en": "Nanyuan Township Planning Museum",
+      "city": "北京",
+      "category": "博物馆",
+      "osm_kind": "tourism=museum",
+      "lat_gcj": 39.836485,
+      "lng_gcj": 116.415005,
+      "lat_wgs": 39.835086,
+      "lng_wgs": 116.408772,
+      "website": "",
+      "wikidata": "",
+      "tags": [
+        "museum"
+      ]
+    },
+    {
+      "osm_id": "way/4922662",
+      "name": "南锣鼓巷",
+      "name_en": "South Luogu Alley",
+      "city": "北京",
+      "category": "景点",
+      "osm_kind": "tourism=attraction",
+      "lat_gcj": 39.936533,
+      "lng_gcj": 116.403125,
+      "lat_wgs": 39.935129,
+      "lng_wgs": 116.396878,
+      "website": "",
+      "wikidata": "Q9529545",
+      "tags": [
+        "attraction"
+      ]
+    },
+    {
+      "osm_id": "way/42709185",
+      "name": "南馆公园",
+      "name_en": "Nanguan Park",
+      "city": "北京",
+      "category": "公园",
+      "osm_kind": "leisure=park",
+      "lat_gcj": 39.943679,
+      "lng_gcj": 116.427747,
+      "lat_wgs": 39.942281,
+      "lng_wgs": 116.42151,
+      "website": "",
+      "wikidata": "Q28927757",
+      "tags": [
+        "park"
+      ]
+    },
+    {
+      "osm_id": "way/1066017128",
+      "name": "卢沟桥乡史规划馆",
+      "name_en": "",
+      "city": "北京",
+      "category": "博物馆",
+      "osm_kind": "tourism=museum",
+      "lat_gcj": 39.87186,
+      "lng_gcj": 116.237776,
+      "lat_wgs": 39.87064,
+      "lng_wgs": 116.231738,
+      "website": "",
+      "wikidata": "",
+      "tags": [
+        "museum"
+      ]
+    },
+    {
+      "osm_id": "way/30784058",
+      "name": "双秀公园",
+      "name_en": "Shuangxiugong yuan",
+      "city": "北京",
+      "category": "公园",
+      "osm_kind": "leisure=park",
+      "lat_gcj": 39.966275,
+      "lng_gcj": 116.374586,
+      "lat_wgs": 39.964892,
+      "lng_wgs": 116.368362,
+      "website": "",
+      "wikidata": "Q29635813",
+      "tags": [
+        "park"
+      ]
+    },
+    {
+      "osm_id": "node/3951269871",
+      "name": "史家胡同博物馆",
+      "name_en": "",
+      "city": "北京",
+      "category": "博物馆",
+      "osm_kind": "tourism=museum",
+      "lat_gcj": 39.918006,
+      "lng_gcj": 116.422486,
+      "lat_wgs": 39.916606,
+      "lng_wgs": 116.416248,
+      "website": "",
+      "wikidata": "",
+      "tags": [
+        "museum"
+      ]
+    },
+    {
+      "osm_id": "way/26514859",
+      "name": "后海公园",
+      "name_en": "Houhai Park",
+      "city": "北京",
+      "category": "公园",
+      "osm_kind": "leisure=park",
+      "lat_gcj": 39.942127,
+      "lng_gcj": 116.382298,
+      "lat_wgs": 39.940736,
+      "lng_wgs": 116.376066,
+      "website": "",
+      "wikidata": "Q1136851",
+      "tags": [
+        "park"
+      ]
+    },
+    {
+      "osm_id": "way/108382017",
+      "name": "四得公园",
+      "name_en": "Side Park",
+      "city": "北京",
+      "category": "公园",
+      "osm_kind": "leisure=park",
+      "lat_gcj": 39.972566,
+      "lng_gcj": 116.475277,
+      "lat_wgs": 39.971254,
+      "lng_wgs": 116.469149,
+      "website": "",
+      "wikidata": "Q6543734",
+      "tags": [
+        "park"
+      ]
+    },
+    {
+      "osm_id": "way/30784273",
+      "name": "国子监",
+      "name_en": "Imperial College",
+      "city": "北京",
+      "category": "景点",
+      "osm_kind": "tourism=attraction",
+      "lat_gcj": 39.947028,
+      "lng_gcj": 116.413211,
+      "lat_wgs": 39.945623,
+      "lng_wgs": 116.406963,
+      "website": "",
+      "wikidata": "Q718582",
+      "tags": [
+        "heritage",
+        "attraction"
+      ]
+    },
+    {
+      "osm_id": "way/152301551",
+      "name": "国家体育场",
+      "name_en": "National Stadium",
+      "city": "北京",
+      "category": "景点",
+      "osm_kind": "tourism=attraction",
+      "lat_gcj": 39.992807,
+      "lng_gcj": 116.396511,
+      "lat_wgs": 39.991403,
+      "lng_wgs": 116.39026,
+      "website": "",
+      "wikidata": "Q133525",
+      "tags": [
+        "stadium",
+        "attraction"
+      ]
+    },
+    {
+      "osm_id": "node/9007682644",
+      "name": "国家典籍博物馆",
+      "name_en": "National Museum of Classic Books",
+      "city": "北京",
+      "category": "博物馆",
+      "osm_kind": "tourism=museum",
+      "lat_gcj": 39.943134,
+      "lng_gcj": 116.323847,
+      "lat_wgs": 39.941841,
+      "lng_wgs": 116.317733,
+      "website": "https://www.nlc.cn/nmcb/",
+      "wikidata": "Q18165205",
+      "tags": [
+        "museum"
+      ]
+    },
+    {
+      "osm_id": "way/161296938",
+      "name": "国家动物博物馆",
+      "name_en": "National Zoological Museum of China",
+      "city": "北京",
+      "category": "博物馆",
+      "osm_kind": "tourism=museum",
+      "lat_gcj": 40.002539,
+      "lng_gcj": 116.381341,
+      "lat_wgs": 40.001146,
+      "lng_wgs": 116.375102,
+      "website": "",
+      "wikidata": "Q10926010",
+      "tags": [
+        "museum"
+      ]
+    },
+    {
+      "osm_id": "way/4974233",
+      "name": "国家大剧院",
+      "name_en": "National Centre for the Performing Arts",
+      "city": "北京",
+      "category": "景点",
+      "osm_kind": "tourism=attraction",
+      "lat_gcj": 39.904725,
+      "lng_gcj": 116.389803,
+      "lat_wgs": 39.903329,
+      "lng_wgs": 116.383568,
+      "website": "",
+      "wikidata": "Q860188",
+      "tags": [
+        "attraction"
+      ]
+    },
+    {
+      "osm_id": "way/1318077962",
+      "name": "国家方志馆",
+      "name_en": "",
+      "city": "北京",
+      "category": "博物馆",
+      "osm_kind": "tourism=museum",
+      "lat_gcj": 39.878445,
+      "lng_gcj": 116.452239,
+      "lat_wgs": 39.877085,
+      "lng_wgs": 116.446056,
+      "website": "",
+      "wikidata": "",
+      "tags": [
+        "museum"
+      ]
+    },
+    {
+      "osm_id": "way/661458570",
+      "name": "国家植物园（南园）",
+      "name_en": "National Botanical Garden, Chinese Academy of Sciences",
+      "city": "北京",
+      "category": "园林",
+      "osm_kind": "leisure=garden",
+      "lat_gcj": 39.990619,
+      "lng_gcj": 116.215515,
+      "lat_wgs": 39.989371,
+      "lng_wgs": 116.209424,
+      "website": "https://garden.ibcas.ac.cn/index.htm",
+      "wikidata": "Q10874021",
+      "tags": [
+        "garden"
+      ]
+    },
+    {
+      "osm_id": "way/474337112",
+      "name": "国家自然博物馆",
+      "name_en": "",
+      "city": "北京",
+      "category": "博物馆",
+      "osm_kind": "tourism=museum",
+      "lat_gcj": 39.883304,
+      "lng_gcj": 116.399745,
+      "lat_wgs": 39.881903,
+      "lng_wgs": 116.393506,
+      "website": "https://www.nnhm.org.cn/",
+      "wikidata": "Q846583",
+      "tags": [
+        "museum"
+      ]
+    },
+    {
+      "osm_id": "node/2400277115",
+      "name": "国际金融博物馆",
+      "name_en": "Museum of Global Finance",
+      "city": "北京",
+      "category": "博物馆",
+      "osm_kind": "tourism=museum",
+      "lat_gcj": 39.946116,
+      "lng_gcj": 116.484884,
+      "lat_wgs": 39.944831,
+      "lng_wgs": 116.478794,
+      "website": "",
+      "wikidata": "",
+      "tags": [
+        "museum"
+      ]
+    },
+    {
+      "osm_id": "way/24827108",
+      "name": "圆明园遗址公园",
+      "name_en": "Old Summer Palace Park",
+      "city": "北京",
+      "category": "景点",
+      "osm_kind": "tourism=attraction",
+      "lat_gcj": 40.003496,
+      "lng_gcj": 116.307912,
+      "lat_wgs": 40.002229,
+      "lng_wgs": 116.301823,
+      "website": "https://www.yuanmingyuanpark.cn/",
+      "wikidata": "Q907894",
+      "tags": [
+        "park",
+        "attraction"
+      ]
+    },
+    {
+      "osm_id": "way/24825400",
+      "name": "地坛公园",
+      "name_en": "Temple of Earth Park",
+      "city": "北京",
+      "category": "公园",
+      "osm_kind": "leisure=park",
+      "lat_gcj": 39.955058,
+      "lng_gcj": 116.415088,
+      "lat_wgs": 39.953653,
+      "lng_wgs": 116.40884,
+      "website": "",
+      "wikidata": "Q615178",
+      "tags": [
+        "park"
+      ]
+    },
+    {
+      "osm_id": "node/13586239921",
+      "name": "大慧寺",
+      "name_en": "",
+      "city": "北京",
+      "category": "博物馆",
+      "osm_kind": "tourism=museum",
+      "lat_gcj": 39.952934,
+      "lng_gcj": 116.329483,
+      "lat_wgs": 39.95163,
+      "lng_wgs": 116.323354,
+      "website": "",
+      "wikidata": "",
+      "tags": [
+        "museum"
+      ]
+    },
+    {
+      "osm_id": "node/269720154",
+      "name": "大水法",
+      "name_en": "Great Fountain",
+      "city": "北京",
+      "category": "景点",
+      "osm_kind": "tourism=attraction",
+      "lat_gcj": 40.013391,
+      "lng_gcj": 116.312735,
+      "lat_wgs": 40.012115,
+      "lng_wgs": 116.306635,
+      "website": "",
+      "wikidata": "Q10936157",
+      "tags": [
+        "attraction"
+      ]
+    },
+    {
+      "osm_id": "way/1012672989",
+      "name": "大葆台遗址博物馆",
+      "name_en": "",
+      "city": "北京",
+      "category": "博物馆",
+      "osm_kind": "tourism=museum",
+      "lat_gcj": 39.805685,
+      "lng_gcj": 116.297608,
+      "lat_wgs": 39.804444,
+      "lng_wgs": 116.291561,
+      "website": "",
+      "wikidata": "",
+      "tags": [
+        "museum"
+      ]
+    },
+    {
+      "osm_id": "way/24824550",
+      "name": "天坛公园",
+      "name_en": "Temple of Heaven",
+      "city": "北京",
+      "category": "景点",
+      "osm_kind": "tourism=attraction",
+      "lat_gcj": 39.883159,
+      "lng_gcj": 116.41143,
+      "lat_wgs": 39.881756,
+      "lng_wgs": 116.40519,
+      "website": "https://www.tiantanpark.cn/",
+      "wikidata": "Q125445",
+      "tags": [
+        "heritage",
+        "park",
+        "attraction"
+      ]
+    },
+    {
+      "osm_id": "way/25109939",
+      "name": "太庙",
+      "name_en": "Imperial Ancestral Temple",
+      "city": "北京",
+      "category": "景点",
+      "osm_kind": "tourism=attraction",
+      "lat_gcj": 39.911733,
+      "lng_gcj": 116.399805,
+      "lat_wgs": 39.910331,
+      "lng_wgs": 116.393562,
+      "website": "",
+      "wikidata": "Q1347866",
+      "tags": [
+        "attraction"
+      ]
+    },
+    {
+      "osm_id": "way/33616744",
+      "name": "奥林匹克森林公园",
+      "name_en": "Olympic Forest Park",
+      "city": "北京",
+      "category": "公园",
+      "osm_kind": "leisure=park",
+      "lat_gcj": 40.023892,
+      "lng_gcj": 116.386783,
+      "lat_wgs": 40.022493,
+      "lng_wgs": 116.380535,
+      "website": "",
+      "wikidata": "Q7089073",
+      "tags": [
+        "park"
+      ]
+    },
+    {
+      "osm_id": "way/238533954",
+      "name": "奥运工程建设馆",
+      "name_en": "",
+      "city": "北京",
+      "category": "博物馆",
+      "osm_kind": "tourism=museum",
+      "lat_gcj": 39.999245,
+      "lng_gcj": 116.394448,
+      "lat_wgs": 39.997841,
+      "lng_wgs": 116.388197,
+      "website": "",
+      "wikidata": "",
+      "tags": [
+        "museum"
+      ]
+    },
+    {
+      "osm_id": "way/30835241",
+      "name": "宋庆龄故居",
+      "name_en": "Former Residence of Soong Ching-Ling",
+      "city": "北京",
+      "category": "博物馆",
+      "osm_kind": "tourism=museum",
+      "lat_gcj": 39.945673,
+      "lng_gcj": 116.383026,
+      "lat_wgs": 39.944281,
+      "lng_wgs": 116.376793,
+      "website": "",
+      "wikidata": "Q4165410",
+      "tags": [
+        "museum"
+      ]
+    },
+    {
+      "osm_id": "node/700356064",
+      "name": "宛平城",
+      "name_en": "Wanping City",
+      "city": "北京",
+      "category": "景点",
+      "osm_kind": "tourism=attraction",
+      "lat_gcj": 39.851068,
+      "lng_gcj": 116.226183,
+      "lat_wgs": 39.849839,
+      "lng_wgs": 116.22013,
+      "website": "",
+      "wikidata": "Q1538571",
+      "tags": [
+        "attraction"
+      ]
+    },
+    {
+      "osm_id": "way/1543289347",
+      "name": "尺木神奇世界",
+      "name_en": "",
+      "city": "北京",
+      "category": "乐园",
+      "osm_kind": "tourism=theme_park",
+      "lat_gcj": 40.049823,
+      "lng_gcj": 116.449436,
+      "lat_wgs": 40.048449,
+      "lng_wgs": 116.443224,
+      "website": "",
+      "wikidata": "",
+      "tags": [
+        "theme_park"
+      ]
+    },
+    {
+      "osm_id": "way/1424058879",
+      "name": "崇德堂博物馆",
+      "name_en": "",
+      "city": "北京",
+      "category": "博物馆",
+      "osm_kind": "tourism=museum",
+      "lat_gcj": 39.881878,
+      "lng_gcj": 116.526548,
+      "lat_wgs": 39.880719,
+      "lng_wgs": 116.520622,
+      "website": "",
+      "wikidata": "",
+      "tags": [
+        "museum"
+      ]
+    },
+    {
+      "osm_id": "way/1149769963",
+      "name": "巧夺天工红木文化馆",
+      "name_en": "",
+      "city": "北京",
+      "category": "博物馆",
+      "osm_kind": "tourism=museum",
+      "lat_gcj": 39.93727,
+      "lng_gcj": 116.275306,
+      "lat_wgs": 39.936046,
+      "lng_wgs": 116.269269,
+      "website": "",
+      "wikidata": "",
+      "tags": [
+        "museum"
+      ]
+    },
+    {
+      "osm_id": "node/7321277717",
+      "name": "广告博物馆",
+      "name_en": "",
+      "city": "北京",
+      "category": "博物馆",
+      "osm_kind": "tourism=museum",
+      "lat_gcj": 39.914621,
+      "lng_gcj": 116.559422,
+      "lat_wgs": 39.91354,
+      "lng_wgs": 116.55359,
+      "website": "",
+      "wikidata": "",
+      "tags": [
+        "museum"
+      ]
+    },
+    {
+      "osm_id": "node/12871058706",
+      "name": "康有为故居",
+      "name_en": "",
+      "city": "北京",
+      "category": "博物馆",
+      "osm_kind": "tourism=museum",
+      "lat_gcj": 39.887973,
+      "lng_gcj": 116.375575,
+      "lat_wgs": 39.886592,
+      "lng_wgs": 116.369359,
+      "website": "",
+      "wikidata": "",
+      "tags": [
+        "museum"
+      ]
+    },
+    {
+      "osm_id": "way/235761636",
+      "name": "廉洁奥运主题文化展馆",
+      "name_en": "",
+      "city": "北京",
+      "category": "博物馆",
+      "osm_kind": "tourism=museum",
+      "lat_gcj": 40.020301,
+      "lng_gcj": 116.386751,
+      "lat_wgs": 40.018902,
+      "lng_wgs": 116.380504,
+      "website": "",
+      "wikidata": "",
+      "tags": [
+        "museum"
+      ]
+    },
+    {
+      "osm_id": "way/1494544850",
+      "name": "张家湾博物馆",
+      "name_en": "",
+      "city": "北京",
+      "category": "博物馆",
+      "osm_kind": "tourism=museum",
+      "lat_gcj": 39.854422,
+      "lng_gcj": 116.697866,
+      "lat_wgs": 39.853257,
+      "lng_wgs": 116.691889,
+      "website": "",
+      "wikidata": "",
+      "tags": [
+        "museum"
+      ]
+    },
+    {
+      "osm_id": "way/738094476",
+      "name": "徐悲鸿纪念馆",
+      "name_en": "",
+      "city": "北京",
+      "category": "博物馆",
+      "osm_kind": "tourism=museum",
+      "lat_gcj": 39.945135,
+      "lng_gcj": 116.371459,
+      "lat_wgs": 39.943757,
+      "lng_wgs": 116.365243,
+      "website": "",
+      "wikidata": "",
+      "tags": [
+        "museum"
+      ]
+    },
+    {
+      "osm_id": "way/30802178",
+      "name": "御花园",
+      "name_en": "Imperial Garden",
+      "city": "北京",
+      "category": "景点",
+      "osm_kind": "tourism=attraction",
+      "lat_gcj": 39.92147,
+      "lng_gcj": 116.396716,
+      "lat_wgs": 39.920069,
+      "lng_wgs": 116.390474,
+      "website": "",
+      "wikidata": "Q15897167",
+      "tags": [
+        "garden",
+        "attraction"
+      ]
+    },
+    {
+      "osm_id": "node/2404818594",
+      "name": "快乐猩猩树上穿越主题公园",
+      "name_en": "",
+      "city": "北京",
+      "category": "乐园",
+      "osm_kind": "tourism=theme_park",
+      "lat_gcj": 39.939968,
+      "lng_gcj": 116.485688,
+      "lat_wgs": 39.938685,
+      "lng_wgs": 116.479601,
+      "website": "",
+      "wikidata": "",
+      "tags": [
+        "theme_park"
+      ]
+    },
+    {
+      "osm_id": "node/11521261703",
+      "name": "恒甫视界",
+      "name_en": "",
+      "city": "北京",
+      "category": "美术馆",
+      "osm_kind": "tourism=gallery",
+      "lat_gcj": 39.985979,
+      "lng_gcj": 116.496287,
+      "lat_wgs": 39.984725,
+      "lng_wgs": 116.490234,
+      "website": "",
+      "wikidata": "",
+      "tags": [
+        "gallery"
+      ]
+    },
+    {
+      "osm_id": "way/26514871",
+      "name": "恭王府",
+      "name_en": "Prince Kung's Mansion",
+      "city": "北京",
+      "category": "博物馆",
+      "osm_kind": "tourism=museum",
+      "lat_gcj": 39.936901,
+      "lng_gcj": 116.38624,
+      "lat_wgs": 39.935507,
+      "lng_wgs": 116.380005,
+      "website": "",
+      "wikidata": "Q2666344",
+      "tags": [
+        "museum"
+      ]
+    },
+    {
+      "osm_id": "node/11521261682",
+      "name": "悦·美术馆",
+      "name_en": "",
+      "city": "北京",
+      "category": "美术馆",
+      "osm_kind": "tourism=gallery",
+      "lat_gcj": 39.986419,
+      "lng_gcj": 116.496211,
+      "lat_wgs": 39.985165,
+      "lng_wgs": 116.490158,
+      "website": "",
+      "wikidata": "",
+      "tags": [
+        "gallery"
+      ]
+    },
+    {
+      "osm_id": "way/888093516",
+      "name": "护国万寿寺",
+      "name_en": "Beijing Art Museum",
+      "city": "北京",
+      "category": "博物馆",
+      "osm_kind": "tourism=museum",
+      "lat_gcj": 39.947234,
+      "lng_gcj": 116.311428,
+      "lat_wgs": 39.945963,
+      "lng_wgs": 116.305339,
+      "website": "",
+      "wikidata": "Q2063448",
+      "tags": [
+        "buddhist",
+        "museum"
+      ]
+    },
+    {
+      "osm_id": "way/43977820",
+      "name": "排云殿",
+      "name_en": "Hall of Dispelling Clouds",
+      "city": "北京",
+      "category": "博物馆",
+      "osm_kind": "tourism=museum",
+      "lat_gcj": 39.998426,
+      "lng_gcj": 116.274056,
+      "lat_wgs": 39.9972,
+      "lng_wgs": 116.268013,
+      "website": "",
+      "wikidata": "",
+      "tags": [
+        "museum"
+      ]
+    },
+    {
+      "osm_id": "node/3884441391",
+      "name": "故宫博物院",
+      "name_en": "Palace Museum",
+      "city": "北京",
+      "category": "博物馆",
+      "osm_kind": "tourism=museum",
+      "lat_gcj": 39.918833,
+      "lng_gcj": 116.397024,
+      "lat_wgs": 39.917431,
+      "lng_wgs": 116.390782,
+      "website": "https://www.dpm.org.cn/",
+      "wikidata": "Q5146118",
+      "tags": [
+        "museum"
+      ]
+    },
+    {
+      "osm_id": "way/1521246533",
+      "name": "故宫博物院北院区",
+      "name_en": "",
+      "city": "北京",
+      "category": "博物馆",
+      "osm_kind": "tourism=museum",
+      "lat_gcj": 40.097464,
+      "lng_gcj": 116.225778,
+      "lat_wgs": 40.096223,
+      "lng_wgs": 116.219694,
+      "website": "",
+      "wikidata": "Q19852643",
+      "tags": [
+        "museum"
+      ]
+    },
+    {
+      "osm_id": "way/1245601802",
+      "name": "文天祥祠",
+      "name_en": "",
+      "city": "北京",
+      "category": "博物馆",
+      "osm_kind": "tourism=museum",
+      "lat_gcj": 39.935942,
+      "lng_gcj": 116.410198,
+      "lat_wgs": 39.934537,
+      "lng_wgs": 116.403951,
+      "website": "",
+      "wikidata": "",
+      "tags": [
+        "museum"
+      ]
+    },
+    {
+      "osm_id": "way/1549491012",
+      "name": "文旺阁木作博物馆",
+      "name_en": "",
+      "city": "北京",
+      "category": "博物馆",
+      "osm_kind": "tourism=museum",
+      "lat_gcj": 39.831333,
+      "lng_gcj": 116.679016,
+      "lat_wgs": 39.830204,
+      "lng_wgs": 116.673095,
+      "website": "",
+      "wikidata": "",
+      "tags": [
+        "museum"
+      ]
+    },
+    {
+      "osm_id": "way/1386872530",
+      "name": "新中国军事历史陈列馆",
+      "name_en": "",
+      "city": "北京",
+      "category": "博物馆",
+      "osm_kind": "tourism=museum",
+      "lat_gcj": 39.96613,
+      "lng_gcj": 116.381275,
+      "lat_wgs": 39.964739,
+      "lng_wgs": 116.375042,
+      "website": "",
+      "wikidata": "",
+      "tags": [
+        "museum"
+      ]
+    },
+    {
+      "osm_id": "node/12871059063",
+      "name": "施愚山故居",
+      "name_en": "",
+      "city": "北京",
+      "category": "博物馆",
+      "osm_kind": "tourism=museum",
+      "lat_gcj": 39.892048,
+      "lng_gcj": 116.375237,
+      "lat_wgs": 39.890668,
+      "lng_wgs": 116.369022,
+      "website": "",
+      "wikidata": "",
+      "tags": [
+        "museum"
+      ]
+    },
+    {
+      "osm_id": "way/24476204",
+      "name": "日坛公园",
+      "name_en": "Ritan Park",
+      "city": "北京",
+      "category": "公园",
+      "osm_kind": "leisure=park",
+      "lat_gcj": 39.915601,
+      "lng_gcj": 116.443915,
+      "lat_wgs": 39.914224,
+      "lng_wgs": 116.437708,
+      "website": "",
+      "wikidata": "Q964720",
+      "tags": [
+        "park"
+      ]
+    },
+    {
+      "osm_id": "way/1062137067",
+      "name": "时代美术馆",
+      "name_en": "",
+      "city": "北京",
+      "category": "美术馆",
+      "osm_kind": "tourism=gallery",
+      "lat_gcj": 39.910332,
+      "lng_gcj": 116.278999,
+      "lat_wgs": 39.909106,
+      "lng_wgs": 116.272963,
+      "website": "",
+      "wikidata": "",
+      "tags": [
+        "gallery"
+      ]
+    },
+    {
+      "osm_id": "way/29201967",
+      "name": "景山公园",
+      "name_en": "Jingshan Park",
+      "city": "北京",
+      "category": "公园",
+      "osm_kind": "leisure=park",
+      "lat_gcj": 39.925752,
+      "lng_gcj": 116.396322,
+      "lat_wgs": 39.924351,
+      "lng_wgs": 116.39008,
+      "website": "",
+      "wikidata": "Q734499",
+      "tags": [
+        "park"
+      ]
+    },
+    {
+      "osm_id": "way/233205070",
+      "name": "朝阳公园",
+      "name_en": "Chaoyang Park",
+      "city": "北京",
+      "category": "公园",
+      "osm_kind": "leisure=park",
+      "lat_gcj": 39.943099,
+      "lng_gcj": 116.479906,
+      "lat_wgs": 39.9418,
+      "lng_wgs": 116.473798,
+      "website": "https://sun-park.com/",
+      "wikidata": "Q1062603",
+      "tags": [
+        "park"
+      ]
+    },
+    {
+      "osm_id": "node/2400277114",
+      "name": "朝阳规划艺术馆",
+      "name_en": "Chaoyang Museum of Urban Planning",
+      "city": "北京",
+      "category": "博物馆",
+      "osm_kind": "tourism=museum",
+      "lat_gcj": 39.945746,
+      "lng_gcj": 116.484131,
+      "lat_wgs": 39.944459,
+      "lng_wgs": 116.478037,
+      "website": "",
+      "wikidata": "",
+      "tags": [
+        "museum"
+      ]
+    },
+    {
+      "osm_id": "node/6403980485",
+      "name": "朝鲜万寿台美术馆",
+      "name_en": "Mansudae Art Museum",
+      "city": "北京",
+      "category": "博物馆",
+      "osm_kind": "tourism=museum",
+      "lat_gcj": 39.987034,
+      "lng_gcj": 116.49591,
+      "lat_wgs": 39.985779,
+      "lng_wgs": 116.489855,
+      "website": "",
+      "wikidata": "",
+      "tags": [
+        "museum"
+      ]
+    },
+    {
+      "osm_id": "way/952603557",
+      "name": "李四光纪念馆",
+      "name_en": "",
+      "city": "北京",
+      "category": "博物馆",
+      "osm_kind": "tourism=museum",
+      "lat_gcj": 39.946398,
+      "lng_gcj": 116.316507,
+      "lat_wgs": 39.945118,
+      "lng_wgs": 116.310408,
+      "website": "",
+      "wikidata": "",
+      "tags": [
+        "museum"
+      ]
+    },
+    {
+      "osm_id": "way/1547480785",
+      "name": "松美术馆",
+      "name_en": "",
+      "city": "北京",
+      "category": "美术馆",
+      "osm_kind": "tourism=gallery",
+      "lat_gcj": 40.025599,
+      "lng_gcj": 116.585274,
+      "lat_wgs": 40.024548,
+      "lng_wgs": 116.579469,
+      "website": "",
+      "wikidata": "",
+      "tags": [
+        "gallery"
+      ]
+    },
+    {
+      "osm_id": "node/12871059042",
+      "name": "林白水故居",
+      "name_en": "",
+      "city": "北京",
+      "category": "博物馆",
+      "osm_kind": "tourism=museum",
+      "lat_gcj": 39.890547,
+      "lng_gcj": 116.379609,
+      "lat_wgs": 39.889162,
+      "lng_wgs": 116.373387,
+      "website": "",
+      "wikidata": "",
+      "tags": [
+        "museum"
+      ]
+    },
+    {
+      "osm_id": "way/42360322",
+      "name": "柳荫公园",
+      "name_en": "Liuyin Park",
+      "city": "北京",
+      "category": "公园",
+      "osm_kind": "leisure=park",
+      "lat_gcj": 39.960965,
+      "lng_gcj": 116.402702,
+      "lat_wgs": 39.959559,
+      "lng_wgs": 116.396452,
+      "website": "",
+      "wikidata": "Q29624970",
+      "tags": [
+        "park"
+      ]
+    },
+    {
+      "osm_id": "way/162379494",
+      "name": "梅兰芳纪念馆",
+      "name_en": "",
+      "city": "北京",
+      "category": "博物馆",
+      "osm_kind": "tourism=museum",
+      "lat_gcj": 39.935502,
+      "lng_gcj": 116.379422,
+      "lat_wgs": 39.934115,
+      "lng_wgs": 116.373195,
+      "website": "",
+      "wikidata": "",
+      "tags": [
+        "museum"
+      ]
+    },
+    {
+      "osm_id": "node/8730187010",
+      "name": "植物标本馆",
+      "name_en": "Herbarium",
+      "city": "北京",
+      "category": "博物馆",
+      "osm_kind": "tourism=museum",
+      "lat_gcj": 39.991889,
+      "lng_gcj": 116.216281,
+      "lat_wgs": 39.990642,
+      "lng_wgs": 116.210192,
+      "website": "",
+      "wikidata": "",
+      "tags": [
+        "museum"
+      ]
+    },
+    {
+      "osm_id": "way/402119879",
+      "name": "民航博物馆",
+      "name_en": "",
+      "city": "北京",
+      "category": "博物馆",
+      "osm_kind": "tourism=museum",
+      "lat_gcj": 40.01829,
+      "lng_gcj": 116.537844,
+      "lat_wgs": 40.017155,
+      "lng_wgs": 116.531938,
+      "website": "",
+      "wikidata": "",
+      "tags": [
+        "museum"
+      ]
+    },
+    {
+      "osm_id": "node/2354348604",
+      "name": "水木清华",
+      "name_en": "",
+      "city": "北京",
+      "category": "景点",
+      "osm_kind": "tourism=attraction",
+      "lat_gcj": 40.00322,
+      "lng_gcj": 116.322989,
+      "lat_wgs": 40.001926,
+      "lng_wgs": 116.316868,
+      "website": "",
+      "wikidata": "Q11129980",
+      "tags": [
+        "attraction"
+      ]
+    },
+    {
+      "osm_id": "way/1029201413",
+      "name": "永定河生态文化新区规划展览中心",
+      "name_en": "",
+      "city": "北京",
+      "category": "博物馆",
+      "osm_kind": "tourism=museum",
+      "lat_gcj": 39.85982,
+      "lng_gcj": 116.208882,
+      "lat_wgs": 39.858569,
+      "lng_wgs": 116.202793,
+      "website": "",
+      "wikidata": "",
+      "tags": [
+        "museum"
+      ]
+    },
+    {
+      "osm_id": "way/228041535",
+      "name": "永定门",
+      "name_en": "",
+      "city": "北京",
+      "category": "景点",
+      "osm_kind": "tourism=attraction",
+      "lat_gcj": 39.87246,
+      "lng_gcj": 116.399325,
+      "lat_wgs": 39.871059,
+      "lng_wgs": 116.393087,
+      "website": "",
+      "wikidata": "Q1808040",
+      "tags": [
+        "city_gate",
+        "attraction"
+      ]
+    },
+    {
+      "osm_id": "way/493378159",
+      "name": "汇通祠",
+      "name_en": "",
+      "city": "北京",
+      "category": "博物馆",
+      "osm_kind": "tourism=museum",
+      "lat_gcj": 39.947967,
+      "lng_gcj": 116.374218,
+      "lat_wgs": 39.946586,
+      "lng_wgs": 116.367996,
+      "website": "",
+      "wikidata": "",
+      "tags": [
+        "museum"
+      ]
+    },
+    {
+      "osm_id": "node/12402877187",
+      "name": "汤若望",
+      "name_en": "Johann Adam Schall von Bell",
+      "city": "北京",
+      "category": "景点",
+      "osm_kind": "tourism=attraction",
+      "lat_gcj": 39.933577,
+      "lng_gcj": 116.353503,
+      "lat_wgs": 39.932228,
+      "lng_wgs": 116.347323,
+      "website": "",
+      "wikidata": "Q76732",
+      "tags": [
+        "attraction"
+      ]
+    },
+    {
+      "osm_id": "way/1456261874",
+      "name": "法国使馆旧址",
+      "name_en": "",
+      "city": "北京",
+      "category": "景点",
+      "osm_kind": "tourism=attraction",
+      "lat_gcj": 39.903533,
+      "lng_gcj": 116.41075,
+      "lat_wgs": 39.902129,
+      "lng_wgs": 116.404507,
+      "website": "",
+      "wikidata": "Q101971182",
+      "tags": [
+        "yes",
+        "attraction"
+      ]
+    },
+    {
+      "osm_id": "node/11521228003",
+      "name": "活的3D博物馆",
+      "name_en": "",
+      "city": "北京",
+      "category": "博物馆",
+      "osm_kind": "tourism=museum",
+      "lat_gcj": 39.983985,
+      "lng_gcj": 116.501253,
+      "lat_wgs": 39.982746,
+      "lng_wgs": 116.495219,
+      "website": "",
+      "wikidata": "",
+      "tags": [
+        "museum"
+      ]
+    },
+    {
+      "osm_id": "way/189801200",
+      "name": "海淀公园",
+      "name_en": "Haidian Park",
+      "city": "北京",
+      "category": "公园",
+      "osm_kind": "leisure=park",
+      "lat_gcj": 39.986708,
+      "lng_gcj": 116.295958,
+      "lat_wgs": 39.985459,
+      "lng_wgs": 116.289892,
+      "website": "",
+      "wikidata": "Q19853030",
+      "tags": [
+        "park"
+      ]
+    },
+    {
+      "osm_id": "way/122100032",
+      "name": "清华园车站站房",
+      "name_en": "CHINGHUAYUAN",
+      "city": "北京",
+      "category": "博物馆",
+      "osm_kind": "tourism=museum",
+      "lat_gcj": 39.991542,
+      "lng_gcj": 116.331744,
+      "lat_wgs": 39.990232,
+      "lng_wgs": 116.325605,
+      "website": "",
+      "wikidata": "Q798114",
+      "tags": [
+        "museum"
+      ]
+    },
+    {
+      "osm_id": "node/10198891212",
+      "name": "清华大学科学博物馆（筹）",
+      "name_en": "",
+      "city": "北京",
+      "category": "博物馆",
+      "osm_kind": "tourism=museum",
+      "lat_gcj": 40.003602,
+      "lng_gcj": 116.32824,
+      "lat_wgs": 40.002298,
+      "lng_wgs": 116.322108,
+      "website": "",
+      "wikidata": "",
+      "tags": [
+        "museum"
+      ]
+    },
+    {
+      "osm_id": "way/451335313",
+      "name": "清华大学艺术博物馆",
+      "name_en": "Tsinghua University Art Museum",
+      "city": "北京",
+      "category": "博物馆",
+      "osm_kind": "tourism=museum",
+      "lat_gcj": 40.001944,
+      "lng_gcj": 116.335805,
+      "lat_wgs": 40.000625,
+      "lng_wgs": 116.329656,
+      "website": "",
+      "wikidata": "",
+      "tags": [
+        "museum"
+      ]
+    },
+    {
+      "osm_id": "node/12188136394",
+      "name": "清华附中校史馆",
+      "name_en": "",
+      "city": "北京",
+      "category": "博物馆",
+      "osm_kind": "tourism=museum",
+      "lat_gcj": 40.008941,
+      "lng_gcj": 116.319792,
+      "lat_wgs": 40.007653,
+      "lng_wgs": 116.313677,
+      "website": "",
+      "wikidata": "",
+      "tags": [
+        "museum"
+      ]
+    },
+    {
+      "osm_id": "node/12441654731",
+      "name": "清华附小校史馆",
+      "name_en": "",
+      "city": "北京",
+      "category": "博物馆",
+      "osm_kind": "tourism=museum",
+      "lat_gcj": 39.994953,
+      "lng_gcj": 116.322255,
+      "lat_wgs": 39.993661,
+      "lng_wgs": 116.316137,
+      "website": "",
+      "wikidata": "",
+      "tags": [
+        "museum"
+      ]
+    },
+    {
+      "osm_id": "way/727042890",
+      "name": "清晏舫",
+      "name_en": "Shi Fang (Marble Boat)",
+      "city": "北京",
+      "category": "景点",
+      "osm_kind": "tourism=attraction",
+      "lat_gcj": 39.997987,
+      "lng_gcj": 116.269728,
+      "lat_wgs": 39.996763,
+      "lng_wgs": 116.263687,
+      "website": "",
+      "wikidata": "Q2636083",
+      "tags": [
+        "monument",
+        "attraction"
+      ]
+    },
+    {
+      "osm_id": "way/25053110",
+      "name": "潘家园旧货市场",
+      "name_en": "Panjiayuan Flea Market",
+      "city": "北京",
+      "category": "景点",
+      "osm_kind": "tourism=attraction",
+      "lat_gcj": 39.875404,
+      "lng_gcj": 116.457971,
+      "lat_wgs": 39.874055,
+      "lng_wgs": 116.451803,
+      "website": "",
+      "wikidata": "Q10902349",
+      "tags": [
+        "attraction"
+      ]
+    },
+    {
+      "osm_id": "node/3031420265",
+      "name": "热气球博物馆",
+      "name_en": "Hot air balloon museum",
+      "city": "北京",
+      "category": "博物馆",
+      "osm_kind": "tourism=museum",
+      "lat_gcj": 39.879471,
+      "lng_gcj": 116.204599,
+      "lat_wgs": 39.878212,
+      "lng_wgs": 116.198498,
+      "website": "",
+      "wikidata": "",
+      "tags": [
+        "museum"
+      ]
+    },
+    {
+      "osm_id": "node/4802402725",
+      "name": "牛街历史文化展陈室",
+      "name_en": "",
+      "city": "北京",
+      "category": "博物馆",
+      "osm_kind": "tourism=museum",
+      "lat_gcj": 39.886572,
+      "lng_gcj": 116.365327,
+      "lat_wgs": 39.885206,
+      "lng_wgs": 116.359129,
+      "website": "",
+      "wikidata": "",
+      "tags": [
+        "museum"
+      ]
+    },
+    {
+      "osm_id": "way/1031311387",
+      "name": "狂飙乐园",
+      "name_en": "",
+      "city": "北京",
+      "category": "乐园",
+      "osm_kind": "tourism=theme_park",
+      "lat_gcj": 40.050665,
+      "lng_gcj": 116.14087,
+      "lat_wgs": 40.049288,
+      "lng_wgs": 116.134578,
+      "website": "",
+      "wikidata": "",
+      "tags": [
+        "theme_park"
+      ]
+    },
+    {
+      "osm_id": "way/29222903",
+      "name": "玉渊潭公园",
+      "name_en": "Yuyuantan Park",
+      "city": "北京",
+      "category": "公园",
+      "osm_kind": "leisure=park",
+      "lat_gcj": 39.916312,
+      "lng_gcj": 116.321881,
+      "lat_wgs": 39.915023,
+      "lng_wgs": 116.315773,
+      "website": "",
+      "wikidata": "Q12011122",
+      "tags": [
+        "park"
+      ]
+    },
+    {
+      "osm_id": "node/6039590930",
+      "name": "王府井古人类文化遗址博物馆",
+      "name_en": "Wangfujing Paleolithic Museum",
+      "city": "北京",
+      "category": "博物馆",
+      "osm_kind": "tourism=museum",
+      "lat_gcj": 39.908984,
+      "lng_gcj": 116.412827,
+      "lat_wgs": 39.90758,
+      "lng_wgs": 116.406584,
+      "website": "",
+      "wikidata": "",
+      "tags": [
+        "museum"
+      ]
+    },
+    {
+      "osm_id": "way/33612197",
+      "name": "王府井大街",
+      "name_en": "Wangfujing Street",
+      "city": "北京",
+      "category": "景点",
+      "osm_kind": "tourism=attraction",
+      "lat_gcj": 39.914489,
+      "lng_gcj": 116.411227,
+      "lat_wgs": 39.913085,
+      "lng_wgs": 116.404983,
+      "website": "",
+      "wikidata": "Q1009423",
+      "tags": [
+        "attraction"
+      ]
+    },
+    {
+      "osm_id": "node/11521261704",
+      "name": "现代汽车文化中心",
+      "name_en": "Hyundai Motor Culture Center",
+      "city": "北京",
+      "category": "美术馆",
+      "osm_kind": "tourism=gallery",
+      "lat_gcj": 39.9841,
+      "lng_gcj": 116.493787,
+      "lat_wgs": 39.982839,
+      "lng_wgs": 116.487724,
+      "website": "",
+      "wikidata": "",
+      "tags": [
+        "gallery"
+      ]
+    },
+    {
+      "osm_id": "node/549374047",
+      "name": "珍妃井",
+      "name_en": "Well of Concubine Zhen",
+      "city": "北京",
+      "category": "景点",
+      "osm_kind": "tourism=attraction",
+      "lat_gcj": 39.921931,
+      "lng_gcj": 116.400042,
+      "lat_wgs": 39.920528,
+      "lng_wgs": 116.393798,
+      "website": "",
+      "wikidata": "Q15933651",
+      "tags": [
+        "attraction"
+      ]
+    },
+    {
+      "osm_id": "node/11521261702",
+      "name": "白盒子艺术馆",
+      "name_en": "",
+      "city": "北京",
+      "category": "美术馆",
+      "osm_kind": "tourism=gallery",
+      "lat_gcj": 39.986385,
+      "lng_gcj": 116.496479,
+      "lat_wgs": 39.985132,
+      "lng_wgs": 116.490426,
+      "website": "",
+      "wikidata": "",
+      "tags": [
+        "gallery"
+      ]
+    },
+    {
+      "osm_id": "way/1321484896",
+      "name": "白纸坊街道纸文化博物馆",
+      "name_en": "",
+      "city": "北京",
+      "category": "博物馆",
+      "osm_kind": "tourism=museum",
+      "lat_gcj": 39.880229,
+      "lng_gcj": 116.360462,
+      "lat_wgs": 39.878871,
+      "lng_wgs": 116.354274,
+      "website": "",
+      "wikidata": "",
+      "tags": [
+        "museum"
+      ]
+    },
+    {
+      "osm_id": "node/3809864708",
+      "name": "百工坊",
+      "name_en": "100 Handicraftsman Workshop",
+      "city": "北京",
+      "category": "博物馆",
+      "osm_kind": "tourism=museum",
+      "lat_gcj": 39.883624,
+      "lng_gcj": 116.434464,
+      "lat_wgs": 39.882236,
+      "lng_wgs": 116.428244,
+      "website": "http://jcbgf.com",
+      "wikidata": "",
+      "tags": [
+        "museum"
+      ]
+    },
+    {
+      "osm_id": "node/283642585",
+      "name": "石景山区石刻博物馆",
+      "name_en": "",
+      "city": "北京",
+      "category": "博物馆",
+      "osm_kind": "tourism=museum",
+      "lat_gcj": 39.93492,
+      "lng_gcj": 116.158091,
+      "lat_wgs": 39.933574,
+      "lng_wgs": 116.151855,
+      "website": "",
+      "wikidata": "",
+      "tags": [
+        "museum"
+      ]
+    },
+    {
+      "osm_id": "way/1288212394",
+      "name": "石景山区规划展览馆",
+      "name_en": "Shijingshan District Planning Exhibition Center",
+      "city": "北京",
+      "category": "博物馆",
+      "osm_kind": "tourism=museum",
+      "lat_gcj": 39.942342,
+      "lng_gcj": 116.176583,
+      "lat_wgs": 39.94103,
+      "lng_wgs": 116.170397,
+      "website": "",
+      "wikidata": "",
+      "tags": [
+        "museum"
+      ]
+    },
+    {
+      "osm_id": "way/333934481",
+      "name": "石景山雕塑公园",
+      "name_en": "",
+      "city": "北京",
+      "category": "公园",
+      "osm_kind": "leisure=park",
+      "lat_gcj": 39.912024,
+      "lng_gcj": 116.199768,
+      "lat_wgs": 39.910755,
+      "lng_wgs": 116.19365,
+      "website": "",
+      "wikidata": "Q16868500",
+      "tags": [
+        "park"
+      ]
+    },
+    {
+      "osm_id": "way/1301570118",
+      "name": "石道碑",
+      "name_en": "",
+      "city": "北京",
+      "category": "博物馆",
+      "osm_kind": "tourism=museum",
+      "lat_gcj": 39.916304,
+      "lng_gcj": 116.5644,
+      "lat_wgs": 39.915231,
+      "lng_wgs": 116.558579,
+      "website": "",
+      "wikidata": "",
+      "tags": [
+        "museum"
+      ]
+    },
+    {
+      "osm_id": "way/25109930",
+      "name": "社稷坛",
+      "name_en": "Altar of Earth and Harvests",
+      "city": "北京",
+      "category": "景点",
+      "osm_kind": "tourism=attraction",
+      "lat_gcj": 39.91126,
+      "lng_gcj": 116.394777,
+      "lat_wgs": 39.90986,
+      "lng_wgs": 116.388537,
+      "website": "",
+      "wikidata": "Q6743471",
+      "tags": [
+        "confucian",
+        "attraction"
+      ]
+    },
+    {
+      "osm_id": "way/703612796",
+      "name": "神乐署",
+      "name_en": "",
+      "city": "北京",
+      "category": "景点",
+      "osm_kind": "tourism=attraction",
+      "lat_gcj": 39.878873,
+      "lng_gcj": 116.404551,
+      "lat_wgs": 39.877471,
+      "lng_wgs": 116.398312,
+      "website": "",
+      "wikidata": "Q15905358",
+      "tags": [
+        "attraction"
+      ]
+    },
+    {
+      "osm_id": "node/1743112515",
+      "name": "神玉艺术馆",
+      "name_en": "Shenyu Art Museum",
+      "city": "北京",
+      "category": "博物馆",
+      "osm_kind": "tourism=museum",
+      "lat_gcj": 39.969061,
+      "lng_gcj": 116.390737,
+      "lat_wgs": 39.967662,
+      "lng_wgs": 116.384492,
+      "website": "",
+      "wikidata": "",
+      "tags": [
+        "museum"
+      ]
+    },
+    {
+      "osm_id": "way/976177309",
+      "name": "秀池水下展厅",
+      "name_en": "",
+      "city": "北京",
+      "category": "博物馆",
+      "osm_kind": "tourism=museum",
+      "lat_gcj": 39.920538,
+      "lng_gcj": 116.154055,
+      "lat_wgs": 39.919186,
+      "lng_wgs": 116.147811,
+      "website": "",
+      "wikidata": "",
+      "tags": [
+        "museum"
+      ]
+    },
+    {
+      "osm_id": "node/8731169491",
+      "name": "筑中美术馆",
+      "name_en": "Zhuzhong Art Museum",
+      "city": "北京",
+      "category": "美术馆",
+      "osm_kind": "tourism=gallery",
+      "lat_gcj": 39.947476,
+      "lng_gcj": 116.225338,
+      "lat_wgs": 39.946242,
+      "lng_wgs": 116.219272,
+      "website": "http://www.zzart.com.cn/",
+      "wikidata": "",
+      "tags": [
+        "gallery"
+      ]
+    },
+    {
+      "osm_id": "node/7285478859",
+      "name": "紫檀宫博物馆",
+      "name_en": "",
+      "city": "北京",
+      "category": "博物馆",
+      "osm_kind": "tourism=museum",
+      "lat_gcj": 39.910388,
+      "lng_gcj": 116.526139,
+      "lat_wgs": 39.909226,
+      "lng_wgs": 116.520207,
+      "website": "",
+      "wikidata": "",
+      "tags": [
+        "museum"
+      ]
+    },
+    {
+      "osm_id": "way/30725406",
+      "name": "紫竹院公园",
+      "name_en": "Zizhuyuan Park",
+      "city": "北京",
+      "category": "公园",
+      "osm_kind": "leisure=park",
+      "lat_gcj": 39.942443,
+      "lng_gcj": 116.318957,
+      "lat_wgs": 39.941159,
+      "lng_wgs": 116.312853,
+      "website": "",
+      "wikidata": "Q7261399",
+      "tags": [
+        "park"
+      ]
+    },
+    {
+      "osm_id": "way/410678516",
+      "name": "红砖美术馆",
+      "name_en": "Red brick art museum",
+      "city": "北京",
+      "category": "美术馆",
+      "osm_kind": "tourism=gallery",
+      "lat_gcj": 40.042408,
+      "lng_gcj": 116.499893,
+      "lat_wgs": 40.041162,
+      "lng_wgs": 116.493846,
+      "website": "",
+      "wikidata": "",
+      "tags": [
+        "gallery"
+      ]
+    },
+    {
+      "osm_id": "way/1050562283",
+      "name": "绿洲水乡儿童乐园",
+      "name_en": "",
+      "city": "北京",
+      "category": "乐园",
+      "osm_kind": "tourism=theme_park",
+      "lat_gcj": 40.112499,
+      "lng_gcj": 116.349678,
+      "lat_wgs": 40.111148,
+      "lng_wgs": 116.343483,
+      "website": "",
+      "wikidata": "",
+      "tags": [
+        "theme_park"
+      ]
+    },
+    {
+      "osm_id": "way/683573580",
+      "name": "翠湖国家城市湿地公园",
+      "name_en": "Cuihu National Urban Wetland Park",
+      "city": "北京",
+      "category": "公园",
+      "osm_kind": "leisure=park",
+      "lat_gcj": 40.101816,
+      "lng_gcj": 116.185595,
+      "lat_wgs": 40.100513,
+      "lng_wgs": 116.179415,
+      "website": "",
+      "wikidata": "Q98110034",
+      "tags": [
+        "park"
+      ]
+    },
+    {
+      "osm_id": "node/6990090484",
+      "name": "老窑瓷博物馆",
+      "name_en": "",
+      "city": "北京",
+      "category": "博物馆",
+      "osm_kind": "tourism=museum",
+      "lat_gcj": 39.891663,
+      "lng_gcj": 116.38584,
+      "lat_wgs": 39.890271,
+      "lng_wgs": 116.379611,
+      "website": "",
+      "wikidata": "",
+      "tags": [
+        "museum"
+      ]
+    },
+    {
+      "osm_id": "node/384065070",
+      "name": "老舍纪念馆",
+      "name_en": "Residence of Laoshe",
+      "city": "北京",
+      "category": "博物馆",
+      "osm_kind": "tourism=museum",
+      "lat_gcj": 39.91865,
+      "lng_gcj": 116.408355,
+      "lat_wgs": 39.917245,
+      "lng_wgs": 116.40211,
+      "website": "",
+      "wikidata": "",
+      "tags": [
+        "museum"
+      ]
+    },
+    {
+      "osm_id": "way/478457821",
+      "name": "老鹰馆",
+      "name_en": "Eagle",
+      "city": "北京",
+      "category": "动物园",
+      "osm_kind": "tourism=zoo",
+      "lat_gcj": 39.943784,
+      "lng_gcj": 116.335865,
+      "lat_wgs": 39.942468,
+      "lng_wgs": 116.329722,
+      "website": "",
+      "wikidata": "",
+      "tags": [
+        "zoo"
+      ]
+    },
+    {
+      "osm_id": "node/13036627101",
+      "name": "英杰硬石博物馆",
+      "name_en": "",
+      "city": "北京",
+      "category": "博物馆",
+      "osm_kind": "tourism=museum",
+      "lat_gcj": 39.940645,
+      "lng_gcj": 116.448082,
+      "lat_wgs": 39.939274,
+      "lng_wgs": 116.441881,
+      "website": "",
+      "wikidata": "",
+      "tags": [
+        "museum"
+      ]
+    },
+    {
+      "osm_id": "way/33658131",
+      "name": "莲花池公园",
+      "name_en": "Lianhuachi Park",
+      "city": "北京",
+      "category": "公园",
+      "osm_kind": "leisure=park",
+      "lat_gcj": 39.892279,
+      "lng_gcj": 116.315276,
+      "lat_wgs": 39.891003,
+      "lng_wgs": 116.309186,
+      "website": "",
+      "wikidata": "Q15939948",
+      "tags": [
+        "park"
+      ]
+    },
+    {
+      "osm_id": "way/200571719",
+      "name": "袁崇焕墓和祠",
+      "name_en": "",
+      "city": "北京",
+      "category": "公园",
+      "osm_kind": "leisure=park",
+      "lat_gcj": 39.895219,
+      "lng_gcj": 116.437652,
+      "lat_wgs": 39.893834,
+      "lng_wgs": 116.431436,
+      "website": "",
+      "wikidata": "Q15916904",
+      "tags": [
+        "park"
+      ]
+    },
+    {
+      "osm_id": "node/10957722238",
+      "name": "西山匠人营",
+      "name_en": "",
+      "city": "北京",
+      "category": "乐园",
+      "osm_kind": "tourism=theme_park",
+      "lat_gcj": 39.971299,
+      "lng_gcj": 116.197014,
+      "lat_wgs": 39.970024,
+      "lng_wgs": 116.190882,
+      "website": "",
+      "wikidata": "",
+      "tags": [
+        "theme_park"
+      ]
+    },
+    {
+      "osm_id": "way/691433333",
+      "name": "西海子公园",
+      "name_en": "",
+      "city": "北京",
+      "category": "公园",
+      "osm_kind": "leisure=park",
+      "lat_gcj": 39.913205,
+      "lng_gcj": 116.663249,
+      "lat_wgs": 39.912101,
+      "lng_wgs": 116.657361,
+      "website": "",
+      "wikidata": "Q15896765",
+      "tags": [
+        "park"
+      ]
+    },
+    {
+      "osm_id": "way/554057379",
+      "name": "西游记主题公园",
+      "name_en": "Journey to the West Theme Park",
+      "city": "北京",
+      "category": "乐园",
+      "osm_kind": "tourism=theme_park",
+      "lat_gcj": 40.127781,
+      "lng_gcj": 116.392422,
+      "lat_wgs": 40.126371,
+      "lng_wgs": 116.386156,
+      "website": "",
+      "wikidata": "",
+      "tags": [
+        "theme_park"
+      ]
+    },
+    {
+      "osm_id": "way/945480784",
+      "name": "观复博物馆",
+      "name_en": "",
+      "city": "北京",
+      "category": "博物馆",
+      "osm_kind": "tourism=museum",
+      "lat_gcj": 40.006915,
+      "lng_gcj": 116.533977,
+      "lat_wgs": 40.005771,
+      "lng_wgs": 116.528061,
+      "website": "",
+      "wikidata": "",
+      "tags": [
+        "museum"
+      ]
+    },
+    {
+      "osm_id": "way/1530946781",
+      "name": "调色板花园",
+      "name_en": "",
+      "city": "北京",
+      "category": "乐园",
+      "osm_kind": "tourism=theme_park",
+      "lat_gcj": 39.8978,
+      "lng_gcj": 116.246088,
+      "lat_wgs": 39.896583,
+      "lng_wgs": 116.240054,
+      "website": "",
+      "wikidata": "",
+      "tags": [
+        "theme_park"
+      ]
+    },
+    {
+      "osm_id": "way/856189717",
+      "name": "辛亥滦州起义纪念园",
+      "name_en": "",
+      "city": "北京",
+      "category": "景点",
+      "osm_kind": "tourism=attraction",
+      "lat_gcj": 40.050785,
+      "lng_gcj": 116.165136,
+      "lat_wgs": 40.049447,
+      "lng_wgs": 116.158904,
+      "website": "",
+      "wikidata": "Q15955556",
+      "tags": [
+        "attraction"
+      ]
+    },
+    {
+      "osm_id": "way/84336744",
+      "name": "近春园遗址",
+      "name_en": "",
+      "city": "北京",
+      "category": "公园",
+      "osm_kind": "leisure=park",
+      "lat_gcj": 40.001497,
+      "lng_gcj": 116.320092,
+      "lat_wgs": 40.000209,
+      "lng_wgs": 116.313979,
+      "website": "",
+      "wikidata": "Q15914601",
+      "tags": [
+        "park"
+      ]
+    },
+    {
+      "osm_id": "way/691433338",
+      "name": "通州区博物馆",
+      "name_en": "",
+      "city": "北京",
+      "category": "博物馆",
+      "osm_kind": "tourism=museum",
+      "lat_gcj": 39.908043,
+      "lng_gcj": 116.667362,
+      "lat_wgs": 39.906931,
+      "lng_wgs": 116.661464,
+      "website": "",
+      "wikidata": "",
+      "tags": [
+        "museum"
+      ]
+    },
+    {
+      "osm_id": "node/12229039965",
+      "name": "通州档案馆",
+      "name_en": "",
+      "city": "北京",
+      "category": "博物馆",
+      "osm_kind": "tourism=museum",
+      "lat_gcj": 39.887801,
+      "lng_gcj": 116.680187,
+      "lat_wgs": 39.886666,
+      "lng_wgs": 116.674255,
+      "website": "",
+      "wikidata": "",
+      "tags": [
+        "museum"
+      ]
+    },
+    {
+      "osm_id": "way/1131425458",
+      "name": "遇见博物馆",
+      "name_en": "",
+      "city": "北京",
+      "category": "博物馆",
+      "osm_kind": "tourism=museum",
+      "lat_gcj": 39.984103,
+      "lng_gcj": 116.494324,
+      "lat_wgs": 39.982844,
+      "lng_wgs": 116.488263,
+      "website": "https://meetyouart.com/北京798馆",
+      "wikidata": "",
+      "tags": [
+        "museum"
+      ]
+    },
+    {
+      "osm_id": "node/13204690291",
+      "name": "郭沫若故居",
+      "name_en": "",
+      "city": "北京",
+      "category": "博物馆",
+      "osm_kind": "tourism=museum",
+      "lat_gcj": 39.934562,
+      "lng_gcj": 116.388153,
+      "lat_wgs": 39.933166,
+      "lng_wgs": 116.381916,
+      "website": "",
+      "wikidata": "",
+      "tags": [
+        "museum"
+      ]
+    },
+    {
+      "osm_id": "way/30835211",
+      "name": "醇亲王府",
+      "name_en": "Prince Chun Mansion",
+      "city": "北京",
+      "category": "博物馆",
+      "osm_kind": "tourism=museum",
+      "lat_gcj": 39.944613,
+      "lng_gcj": 116.384283,
+      "lat_wgs": 39.94322,
+      "lng_wgs": 116.378049,
+      "website": "",
+      "wikidata": "",
+      "tags": [
+        "monument",
+        "museum"
+      ]
+    },
+    {
+      "osm_id": "way/43525086",
+      "name": "钟表馆",
+      "name_en": "Clock and Watch Museum",
+      "city": "北京",
+      "category": "博物馆",
+      "osm_kind": "tourism=museum",
+      "lat_gcj": 39.919871,
+      "lng_gcj": 116.399035,
+      "lat_wgs": 39.918469,
+      "lng_wgs": 116.392792,
+      "website": "",
+      "wikidata": "",
+      "tags": [
+        "yes",
+        "museum"
+      ]
+    },
+    {
+      "osm_id": "node/11530187639",
+      "name": "铁匠营艺术馆",
+      "name_en": "",
+      "city": "北京",
+      "category": "美术馆",
+      "osm_kind": "tourism=gallery",
+      "lat_gcj": 39.986791,
+      "lng_gcj": 116.496443,
+      "lat_wgs": 39.985538,
+      "lng_wgs": 116.49039,
+      "website": "",
+      "wikidata": "",
+      "tags": [
+        "gallery"
+      ]
+    },
+    {
+      "osm_id": "way/231663923",
+      "name": "阿派朗创造力星球",
+      "name_en": "",
+      "city": "北京",
+      "category": "乐园",
+      "osm_kind": "tourism=theme_park",
+      "lat_gcj": 39.947406,
+      "lng_gcj": 116.48409,
+      "lat_wgs": 39.946118,
+      "lng_wgs": 116.477996,
+      "website": "",
+      "wikidata": "",
+      "tags": [
+        "theme_park"
+      ]
+    },
+    {
+      "osm_id": "way/928123710",
+      "name": "陈独秀故居",
+      "name_en": "",
+      "city": "北京",
+      "category": "博物馆",
+      "osm_kind": "tourism=museum",
+      "lat_gcj": 39.917369,
+      "lng_gcj": 116.404108,
+      "lat_wgs": 39.915965,
+      "lng_wgs": 116.397863,
+      "website": "",
+      "wikidata": "",
+      "tags": [
+        "museum"
+      ]
+    },
+    {
+      "osm_id": "way/30784976",
+      "name": "陶然亭公园",
+      "name_en": "Taoranting Park",
+      "city": "北京",
+      "category": "公园",
+      "osm_kind": "leisure=park",
+      "lat_gcj": 39.875077,
+      "lng_gcj": 116.381403,
+      "lat_wgs": 39.87369,
+      "lng_wgs": 116.375181,
+      "website": "",
+      "wikidata": "Q835886",
+      "tags": [
+        "park"
+      ]
+    },
+    {
+      "osm_id": "node/7589763135",
+      "name": "隆福美术馆",
+      "name_en": "",
+      "city": "北京",
+      "category": "美术馆",
+      "osm_kind": "tourism=gallery",
+      "lat_gcj": 39.926862,
+      "lng_gcj": 116.41358,
+      "lat_wgs": 39.925458,
+      "lng_wgs": 116.407336,
+      "website": "",
+      "wikidata": "",
+      "tags": [
+        "gallery"
+      ]
+    },
+    {
+      "osm_id": "way/24825312",
+      "name": "雍和宫",
+      "name_en": "Lama Temple",
+      "city": "北京",
+      "category": "景点",
+      "osm_kind": "tourism=attraction",
+      "lat_gcj": 39.947269,
+      "lng_gcj": 116.417207,
+      "lat_wgs": 39.945865,
+      "lng_wgs": 116.410961,
+      "website": "http://www.yonghegong.cn/",
+      "wikidata": "Q692723",
+      "tags": [
+        "buddhist",
+        "attraction"
+      ]
+    },
+    {
+      "osm_id": "way/42361478",
+      "name": "青年湖公园",
+      "name_en": "Qingnianhu Park",
+      "city": "北京",
+      "category": "公园",
+      "osm_kind": "leisure=park",
+      "lat_gcj": 39.955616,
+      "lng_gcj": 116.40259,
+      "lat_wgs": 39.954211,
+      "lng_wgs": 116.396341,
+      "website": "",
+      "wikidata": "Q16929043",
+      "tags": [
+        "park"
+      ]
+    },
+    {
+      "osm_id": "way/1090233288",
+      "name": "顺义博物馆",
+      "name_en": "",
+      "city": "北京",
+      "category": "博物馆",
+      "osm_kind": "tourism=museum",
+      "lat_gcj": 40.110233,
+      "lng_gcj": 116.670571,
+      "lat_wgs": 40.109105,
+      "lng_wgs": 116.664639,
+      "website": "",
+      "wikidata": "",
+      "tags": [
+        "museum"
+      ]
+    },
+    {
+      "osm_id": "way/29228773",
+      "name": "颐和园",
+      "name_en": "Summer Palace",
+      "city": "北京",
+      "category": "景点",
+      "osm_kind": "tourism=attraction",
+      "lat_gcj": 39.990822,
+      "lng_gcj": 116.273277,
+      "lat_wgs": 39.989597,
+      "lng_wgs": 116.267235,
+      "website": "https://www.summerpalace-china.com/English/index.htm",
+      "wikidata": "Q4132",
+      "tags": [
+        "heritage",
+        "park",
+        "attraction"
+      ]
+    },
+    {
+      "osm_id": "way/136998797",
+      "name": "首都博物馆",
+      "name_en": "Capital Museum",
+      "city": "北京",
+      "category": "博物馆",
+      "osm_kind": "tourism=museum",
+      "lat_gcj": 39.906427,
+      "lng_gcj": 116.341828,
+      "lat_wgs": 39.905101,
+      "lng_wgs": 116.335677,
+      "website": "",
+      "wikidata": "Q1189666",
+      "tags": [
+        "museum"
+      ]
+    },
+    {
+      "osm_id": "node/10308220677",
+      "name": "首都粮食博物馆",
+      "name_en": "",
+      "city": "北京",
+      "category": "博物馆",
+      "osm_kind": "tourism=museum",
+      "lat_gcj": 39.869581,
+      "lng_gcj": 116.39794,
+      "lat_wgs": 39.868181,
+      "lng_wgs": 116.391703,
+      "website": "",
+      "wikidata": "",
+      "tags": [
+        "museum"
+      ]
+    },
+    {
+      "osm_id": "way/724834333",
+      "name": "香山革命纪念馆",
+      "name_en": "",
+      "city": "北京",
+      "category": "博物馆",
+      "osm_kind": "tourism=museum",
+      "lat_gcj": 39.992808,
+      "lng_gcj": 116.204567,
+      "lat_wgs": 39.991544,
+      "lng_wgs": 116.198451,
+      "website": "",
+      "wikidata": "",
+      "tags": [
+        "museum"
+      ]
+    },
+    {
+      "osm_id": "way/447939893",
+      "name": "鲁迅博物馆",
+      "name_en": "Lu Xun Museum",
+      "city": "北京",
+      "category": "博物馆",
+      "osm_kind": "tourism=museum",
+      "lat_gcj": 39.925671,
+      "lng_gcj": 116.358564,
+      "lat_wgs": 39.924314,
+      "lng_wgs": 116.352374,
+      "website": "",
+      "wikidata": "Q4881160",
+      "tags": [
+        "museum"
+      ]
+    },
+    {
+      "osm_id": "node/6313986642",
+      "name": "齐白石故居",
+      "name_en": "Qi Baishi’s Former Residence",
+      "city": "北京",
+      "category": "景点",
+      "osm_kind": "tourism=attraction",
+      "lat_gcj": 39.935725,
+      "lng_gcj": 116.40151,
+      "lat_wgs": 39.934321,
+      "lng_wgs": 116.395264,
+      "website": "http://r.visitbeijing.com.cn/html/2018/Attractions_1101/519.html",
+      "wikidata": "",
+      "tags": [
+        "attraction"
+      ]
+    },
+    {
+      "osm_id": "way/679644063",
+      "name": "龙徽葡萄酒博物馆",
+      "name_en": "",
+      "city": "北京",
+      "category": "博物馆",
+      "osm_kind": "tourism=museum",
+      "lat_gcj": 39.926425,
+      "lng_gcj": 116.253708,
+      "lat_wgs": 39.925209,
+      "lng_wgs": 116.247675,
+      "website": "",
+      "wikidata": "",
+      "tags": [
+        "museum"
+      ]
+    },
+    {
+      "osm_id": "way/33607759",
+      "name": "龙潭公园",
+      "name_en": "Longtan Park",
+      "city": "北京",
+      "category": "公园",
+      "osm_kind": "leisure=park",
+      "lat_gcj": 39.878722,
+      "lng_gcj": 116.441049,
+      "lat_wgs": 39.877343,
+      "lng_wgs": 116.434841,
+      "website": "",
+      "wikidata": "Q130899",
+      "tags": [
+        "park"
+      ]
+    }
+  ]
+}

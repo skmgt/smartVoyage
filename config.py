@@ -36,8 +36,15 @@ def _env(*names, default=""):
 
 # 定义配置文件
 class Config:
+    """集中读取运行期配置。
+
+    所有字段都在实例化时一次性读入，修改 `.env` 后必须重启进程才会生效。
+    这样做的原因是 A2A / MCP 服务都是长驻进程，避免运行中配置漂移。
+    """
+
     def __init__(self):
-        # 大模型配置
+        """按“环境变量 > .env > 默认值”的优先级加载全部配置。"""
+        # 大模型配置：兼容 DashScope、OpenAI 以及 Ollama 等 OpenAI 兼容端点
         self.base_url = _env(
             "LLM_BASE_URL",
             "DASHSCOPE_BASE_URL",
@@ -51,7 +58,7 @@ class Config:
         )
         self.model_name = _env("LLM_MODEL", "DASHSCOPE_MODEL", default="qwen-plus")
 
-        # 数据库配置
+        # 数据库配置：新版天气/票务链路已改为实时接口，这里仅保留给旧脚本和兼容代码使用
         self.host = _env("MYSQL_HOST", default="localhost")
         self.user = _env("MYSQL_USER", default="root")
         self.password = _env("MYSQL_PASSWORD", default="root")
@@ -65,7 +72,7 @@ class Config:
             default="https://ai.variflight.com/servers/aviation/mcp",
         )
 
-        # 日志配置
+        # 日志配置：project_root 指向项目上一级，再拼回 SmartVoyage/logs，保持旧目录结构
         self.log_file = os.path.join(project_root, "SmartVoyage", "logs/app.log")
 
     @property

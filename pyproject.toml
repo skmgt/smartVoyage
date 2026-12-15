@@ -1,22 +1,36 @@
+# SmartVoyage 项目配置（uv / PEP 621）
+# 依赖安装：uv sync；锁文件升级：uv lock --upgrade
+
 [project]
+# 包元信息：仅本地运行，不发布到 PyPI
 name = "smartvoyage"
 version = "0.1.0"
 description = "Add your description here"
+# 运行环境下限：代码使用了 3.10+ 的联合类型语法与 3.14 的解释器特性
 requires-python = ">=3.14"
 dependencies = [
+    # Web 服务：FastAPI 提供 HTTP 接口，uvicorn 作为 ASGI 服务器
     "fastapi>=0.168.0",
-    "langchain-openai>=1.8.9",
-    "mcp>=2.3.0",
-    "mysql-connector-python>=26.10.0",
-    "pydantic>=2.14.4",
-    "python-a2a>=0.5.10",
-    "python-dotenv>=1.2.4",
-    "pytz>=2026.6",
-    "requests>=2.34.2",
-    "schedule>=1.2.2",
     "uvicorn>=0.56.0",
+    # LLM 调用：OpenAI 兼容协议，可对接 DashScope / OpenAI / Ollama
+    "langchain-openai>=1.8.9",
+    # A2A 与 MCP 协议实现
+    "mcp>=2.3.0",
+    "python-a2a>=0.5.10",
+    # 数据校验与配置
+    "pydantic>=2.14.4",
+    "python-dotenv>=1.2.4",
+    # 外部接口与工具库：12306/飞常准/天气均为 HTTP 调用，requests 承载同步请求
+    "requests>=2.34.2",
+    "pytz>=2026.6",
+    "schedule>=1.2.2",
+    # 兼容旧版本地库脚本；当前主链路已改为实时接口，不再强依赖 MySQL
+    "mysql-connector-python>=26.10.0",
+    "python-docx>=1.2.0",
+    "reportlab>=5.1.3",
 ]
 
+# 包源：使用阿里云 PyPI 镜像加速国内安装
 [[tool.uv.index]]
 url = "https://mirrors.aliyun.com/pypi/simple"
 default = true

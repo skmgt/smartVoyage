@@ -8,3 +8,4 @@ logs/
 
 # 运行时产物
 *.log
+data/exports/

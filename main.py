@@ -3,6 +3,10 @@
 @filename:main.py
 @author:skmgt
 @time:2026-12-13
+
+命令行对话入口，同时被 app.py 作为“对话引擎”复用。
+主链路：用户输入 → LLM 意图识别 → 路由到 A2A Agent → MCP 查询 → LLM 总结 → 回复。
+规划相关能力不在这里，而是由 planner/ 独立提供（/api/plan）。
 """
 import asyncio
 import json
@@ -172,6 +176,20 @@ def initialize_system():
     conversation_history = ""
 # 意图识别agent
 def intent_agent(user_input):
+    """调用 LLM 识别意图并改写查询。
+
+    Args:
+        user_input: 用户本轮原始输入。
+
+    Returns:
+        (intents, user_queries, follow_up_message) 三元组：
+        - intents: 意图列表，如 ["weather", "train"]；
+        - user_queries: 意图 → 结合上下文改写后的查询；
+        - follow_up_message: 需要追问或直接回复的文本，空串表示无需追问。
+
+    Raises:
+        json.JSONDecodeError: 模型没有按约定输出 JSON 时由上层兜底。
+    """
     global conversation_history, llm
 
     # 创建意图识别链：提示模板 + LLM

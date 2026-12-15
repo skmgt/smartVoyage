@@ -3,16 +3,20 @@
    深墨蓝底色 + 琥珀色航线 + 青绿色数据流
    ============================================================ */
 
+/* 设计令牌：颜色、字体、圆角、阴影统一在这里定义，组件只引用变量 */
 :root {
+  /* 背景与面板：从深到浅的三层，保证玻璃拟态有层次 */
   --bg: #16283f;
   --bg-deep: #0e1c2e;
   --panel-top: rgba(41, 62, 89, 0.92);
   --panel-bottom: rgba(21, 36, 56, 0.88);
   --line: rgba(160, 190, 222, 0.16);
   --line-soft: rgba(160, 190, 222, 0.08);
+  /* 文本三级：主文本、次要说明、弱提示 */
   --text: #f1f6fc;
   --muted: #a9bdd2;
   --faint: #71879e;
+  /* 强调色：琥珀=航线/用户，青绿=数据/在线，紫=规划中 */
   --amber: #ffb454;
   --amber-soft: #ffd08a;
   --amber-deep: #f0913c;
@@ -20,19 +24,23 @@
   --violet: #a78bfa;
   --danger: #ff7d7d;
 
+  /* 字体：标题用宋体增强“航行日志”感，正文与代码分别用无衬线/等宽 */
   --font-display: "Songti SC", "STSong", "SimSun", "Noto Serif SC", serif;
   --font-body: "PingFang SC", "Microsoft YaHei", "Noto Sans SC", sans-serif;
   --font-mono: "Cascadia Code", "JetBrains Mono", "SFMono-Regular", Consolas, monospace;
 
+  /* 面板圆角与阴影：大圆角 + 外阴影 + 内高光，形成悬浮卡片 */
   --radius-panel: 20px;
   --shadow-panel: 0 30px 70px -36px rgba(0, 0, 0, 0.72),
     inset 0 1px 0 rgba(255, 255, 255, 0.055);
 }
 
+/* 全局盒模型：所有元素宽度包含 padding/border，布局更好算 */
 * {
   box-sizing: border-box;
 }
 
+/* 仅供屏幕阅读器读取的隐藏文本（无障碍标签） */
 .sr-only {
   position: absolute;
   width: 1px;
@@ -64,7 +72,7 @@ body {
 }
 
 /* ---------- 背景氛围 ---------- */
-
+/* 固定装饰层：琥珀/青绿光晕 + 网格 + 噪点，营造“夜航塔台”氛围，不参与交互 */
 .ambient {
   position: fixed;
   inset: 0;
@@ -120,7 +128,7 @@ body {
 }
 
 /* ---------- 顶栏 ---------- */
-
+/* 品牌标识、上海时区时钟、后端连接状态；右侧状态点由 app.js 切换 data-state */
 .topbar {
   position: relative;
   z-index: 2;
@@ -267,7 +275,7 @@ body {
 }
 
 /* ---------- 主布局 ---------- */
-
+/* 桌面端左右两栏：对话区优先，智能体网络固定最小宽度；窄屏在响应式里改为单列 */
 .layout {
   position: relative;
   z-index: 2;
@@ -330,7 +338,7 @@ body {
 }
 
 /* ---------- 面板标题 ---------- */
-
+/* 标题、编号、清空按钮与智能体计数；kicker 用等宽字体做“控制台”标签 */
 .panel-head {
   display: flex;
   align-items: flex-start;
@@ -404,7 +412,7 @@ body {
 }
 
 /* ---------- 提示条 ---------- */
-
+/* 后端未就绪/LLM 未配置时的顶部提示，琥珀色左边框强调；hidden 时彻底不占位 */
 .notice {
   margin: 0 0 14px;
   padding: 11px 14px;
@@ -440,7 +448,7 @@ body {
 }
 
 /* ---------- 消息区 ---------- */
-
+/* 消息列表独立滚动；用户消息右对齐、助手消息左对齐，错误气泡用红色系 */
 .messages {
   flex: 1;
   min-height: 0;
@@ -642,7 +650,7 @@ body {
 }
 
 /* ---------- 空状态 ---------- */
-
+/* 首次进入时的雷达动画、引导文案和示例问题；点击 chip 直接发起查询 */
 .empty {
   height: 100%;
   min-height: 0;
@@ -760,7 +768,7 @@ body {
 }
 
 /* ---------- 追问弹框（选项 + 其他） ---------- */
-
+/* 票务偏好追问：遮罩 + 居中卡片 + 选项列表 + “其他”自定义输入 */
 .ask-overlay {
   position: fixed;
   inset: 0;
@@ -910,8 +918,789 @@ body {
   background: rgba(255, 180, 84, 0.24);
 }
 
-/* ---------- 输入区 ---------- */
+/* ---------- 多轮行程向导 ---------- */
+/* 9 步问满：顶部进度条 + 大标题 + 编号选项 + 已选摘要 + 自由输入 */
+.wiz-overlay {
+  position: fixed;
+  inset: 0;
+  z-index: 95;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 20px;
+  background: rgba(8, 16, 26, 0.66);
+  backdrop-filter: blur(7px);
+  animation: ask-fade 0.18s ease;
+}
 
+.wiz-card {
+  position: relative;
+  width: min(600px, 100%);
+  max-height: min(88vh, 780px);
+  overflow-y: auto;
+  padding: 30px 30px 24px;
+  border: 1px solid rgba(255, 180, 84, 0.3);
+  border-radius: 24px;
+  background: linear-gradient(160deg, rgba(38, 57, 82, 0.99), rgba(15, 27, 43, 0.99));
+  box-shadow: 0 46px 100px -34px rgba(0, 0, 0, 0.9),
+    inset 0 1px 0 rgba(255, 255, 255, 0.07);
+  animation: ask-rise 0.24s cubic-bezier(0.2, 0.9, 0.3, 1);
+  scrollbar-width: thin;
+}
+
+.wiz-card.is-busy {
+  cursor: progress;
+}
+
+/* 进度条：宽度由 step/total 计算，切换问题时平滑过渡 */
+.wiz-progress {
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  height: 3px;
+  border-radius: 24px 24px 0 0;
+  background: rgba(255, 255, 255, 0.06);
+  overflow: hidden;
+}
+
+.wiz-progress span {
+  display: block;
+  height: 100%;
+  background: linear-gradient(90deg, var(--amber-deep), var(--amber));
+  transition: width 0.3s ease;
+}
+
+.wiz-close {
+  position: absolute;
+  top: 14px;
+  right: 16px;
+  width: 28px;
+  height: 28px;
+  border: 0;
+  border-radius: 50%;
+  background: transparent;
+  color: var(--faint);
+  font-size: 20px;
+  line-height: 1;
+  cursor: pointer;
+  transition: color 0.18s ease, background 0.18s ease;
+}
+
+.wiz-close:hover {
+  color: var(--text);
+  background: rgba(255, 255, 255, 0.06);
+}
+
+.wiz-kicker {
+  font-family: var(--font-mono);
+  font-size: 10.5px;
+  letter-spacing: 0.18em;
+  text-transform: uppercase;
+  color: var(--amber);
+}
+
+.wiz-title {
+  margin: 12px 0 0;
+  font-family: var(--font-display);
+  font-size: 26px;
+  font-weight: 600;
+  line-height: 1.25;
+}
+
+.wiz-hint {
+  margin: 10px 0 0;
+  font-size: 13px;
+  line-height: 1.65;
+  color: var(--faint);
+}
+
+/* 已选摘要：用胶囊标签回显前面几步的答案 */
+.wiz-chosen {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 7px;
+  margin-top: 16px;
+}
+
+.wiz-chip {
+  display: inline-flex;
+  align-items: baseline;
+  gap: 6px;
+  padding: 5px 10px;
+  border: 1px solid var(--line-soft);
+  border-radius: 999px;
+  background: rgba(255, 255, 255, 0.03);
+  font-size: 11.5px;
+  color: var(--muted);
+}
+
+.wiz-chip b {
+  font-family: var(--font-mono);
+  font-size: 9.5px;
+  font-weight: 500;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--faint);
+}
+
+.wiz-options {
+  display: grid;
+  gap: 9px;
+  margin-top: 20px;
+}
+
+/* 选项行：左编号 / 中标题+描述 / 右选择标记 */
+.wiz-opt {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  padding: 14px 16px;
+  border: 1px solid var(--line);
+  border-radius: 14px;
+  background: rgba(255, 255, 255, 0.022);
+  color: var(--text);
+  font-family: var(--font-body);
+  text-align: left;
+  cursor: pointer;
+  transition: border-color 0.18s ease, background 0.18s ease, transform 0.18s ease;
+}
+
+.wiz-opt:hover {
+  border-color: rgba(255, 180, 84, 0.45);
+  background: rgba(255, 180, 84, 0.07);
+  transform: translateX(2px);
+}
+
+.wiz-opt.is-on {
+  border-color: rgba(255, 180, 84, 0.7);
+  background: rgba(255, 180, 84, 0.13);
+}
+
+.wiz-opt:disabled {
+  opacity: 0.55;
+  cursor: default;
+  transform: none;
+}
+
+.wiz-opt-index {
+  flex: none;
+  width: 26px;
+  font-family: var(--font-mono);
+  font-size: 11px;
+  color: var(--faint);
+}
+
+.wiz-opt-copy {
+  flex: 1;
+  display: grid;
+  gap: 3px;
+  min-width: 0;
+}
+
+.wiz-opt-copy strong {
+  font-size: 14.5px;
+  font-weight: 500;
+}
+
+.wiz-opt-copy small {
+  font-size: 12px;
+  line-height: 1.5;
+  color: var(--faint);
+}
+
+/* 选择标记：未选为空心圈，选中填充琥珀并画出对勾 */
+.wiz-opt-mark {
+  position: relative;
+  flex: none;
+  width: 18px;
+  height: 18px;
+  border: 1.5px solid rgba(160, 190, 222, 0.35);
+  border-radius: 50%;
+  transition: border-color 0.18s ease, background 0.18s ease;
+}
+
+.wiz-opt.is-on .wiz-opt-mark {
+  border-color: var(--amber);
+  background: var(--amber);
+}
+
+.wiz-opt.is-on .wiz-opt-mark::after {
+  content: "";
+  position: absolute;
+  left: 5px;
+  top: 2px;
+  width: 5px;
+  height: 9px;
+  border: solid #20160a;
+  border-width: 0 2px 2px 0;
+  transform: rotate(42deg);
+}
+
+.wiz-foot {
+  display: flex;
+  gap: 10px;
+  margin-top: 16px;
+}
+
+.wiz-input {
+  flex: 1;
+  min-width: 0;
+  padding: 12px 14px;
+  border: 1px solid var(--line);
+  border-radius: 13px;
+  background: rgba(9, 18, 30, 0.7);
+  color: var(--text);
+  font-family: var(--font-body);
+  font-size: 14px;
+}
+
+.wiz-input:focus {
+  outline: none;
+  border-color: rgba(255, 180, 84, 0.5);
+  box-shadow: 0 0 0 3px rgba(255, 180, 84, 0.08);
+}
+
+.wiz-input:disabled {
+  opacity: 0.6;
+}
+
+.wiz-next {
+  flex: none;
+  padding: 0 22px;
+  border: 1px solid rgba(255, 180, 84, 0.55);
+  border-radius: 13px;
+  background: linear-gradient(135deg, rgba(255, 201, 122, 0.9), rgba(240, 145, 60, 0.9));
+  color: #241505;
+  font-family: var(--font-body);
+  font-size: 14px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: filter 0.18s ease;
+}
+
+.wiz-next:hover {
+  filter: brightness(1.08);
+}
+
+.wiz-next:disabled {
+  opacity: 0.6;
+  cursor: progress;
+}
+
+.wiz-error {
+  min-height: 18px;
+  margin: 10px 0 0;
+  font-size: 12px;
+  color: var(--danger);
+}
+
+.wiz-steps {
+  margin-top: 6px;
+  font-family: var(--font-mono);
+  font-size: 10px;
+  letter-spacing: 0.16em;
+  color: var(--faint);
+  text-align: right;
+}
+
+/* 消息气泡内的下载按钮：扩展名徽标 + 标题/说明 */
+.downloads {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 9px;
+  margin-top: 12px;
+}
+
+.dl-btn {
+  display: flex;
+  align-items: center;
+  gap: 11px;
+  padding: 10px 14px;
+  border: 1px solid rgba(255, 180, 84, 0.34);
+  border-radius: 12px;
+  background: rgba(255, 180, 84, 0.07);
+  color: var(--text);
+  text-decoration: none;
+  transition: border-color 0.18s ease, background 0.18s ease, transform 0.18s ease;
+}
+
+.dl-btn:hover {
+  border-color: rgba(255, 180, 84, 0.65);
+  background: rgba(255, 180, 84, 0.14);
+  transform: translateY(-1px);
+}
+
+.dl-ext {
+  flex: none;
+  padding: 3px 7px;
+  border-radius: 6px;
+  background: rgba(255, 180, 84, 0.18);
+  color: var(--amber-soft);
+  font-family: var(--font-mono);
+  font-size: 9.5px;
+  letter-spacing: 0.08em;
+}
+
+.dl-copy {
+  display: grid;
+  gap: 2px;
+}
+
+.dl-copy strong {
+  font-size: 13px;
+  font-weight: 500;
+}
+
+.dl-copy small {
+  font-size: 11px;
+  color: var(--faint);
+}
+
+/* ---------- 行程方案预览卡片 ---------- */
+/* 方案卡片比普通气泡宽：先让用户看完整安排，下载只是附带选项 */
+.msg.has-plan {
+  align-items: stretch;
+}
+
+.msg.has-plan .msg-body {
+  flex: 1 1 auto;
+  max-width: min(780px, 100%);
+}
+
+.msg.has-plan .bubble {
+  align-self: flex-start;
+  max-width: 640px;
+}
+
+.plan-card {
+  margin-top: 2px;
+  padding: 20px 20px 16px;
+  border: 1px solid rgba(255, 180, 84, 0.26);
+  border-radius: 18px;
+  background: radial-gradient(120% 90% at 100% 0, rgba(255, 180, 84, 0.1), transparent 56%),
+    linear-gradient(160deg, rgba(31, 48, 71, 0.96), rgba(15, 27, 43, 0.97));
+  box-shadow: 0 30px 70px -40px rgba(0, 0, 0, 0.95),
+    inset 0 1px 0 rgba(255, 255, 255, 0.05);
+  animation: rise 0.4s cubic-bezier(0.22, 0.8, 0.36, 1) both;
+}
+
+.plan-head {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 14px;
+}
+
+.plan-kicker {
+  margin: 0;
+  font-family: var(--font-mono);
+  font-size: 9.5px;
+  letter-spacing: 0.18em;
+  color: var(--amber);
+}
+
+.plan-title {
+  margin: 7px 0 0;
+  font-family: var(--font-display);
+  font-size: 22px;
+  font-weight: 600;
+  line-height: 1.2;
+}
+
+.plan-sub {
+  margin: 7px 0 0;
+  font-size: 12px;
+  line-height: 1.6;
+  color: var(--faint);
+}
+
+/* 右上角评分：用整数百分比，比 0.90 这类小数更好读 */
+.plan-score {
+  flex: none;
+  display: grid;
+  justify-items: center;
+  gap: 2px;
+  min-width: 56px;
+  padding: 8px 10px;
+  border: 1px solid rgba(94, 234, 212, 0.3);
+  border-radius: 14px;
+  background: rgba(94, 234, 212, 0.07);
+}
+
+.plan-score b {
+  font-family: var(--font-mono);
+  font-size: 17px;
+  font-weight: 500;
+  color: var(--teal);
+}
+
+.plan-score small {
+  font-size: 9.5px;
+  letter-spacing: 0.12em;
+  color: var(--faint);
+}
+
+/* 四格概览：用 1px 间隙 + 底色当分隔线，省去逐格描边 */
+.plan-stats {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 1px;
+  margin-top: 16px;
+  border: 1px solid var(--line-soft);
+  border-radius: 12px;
+  background: var(--line-soft);
+  overflow: hidden;
+}
+
+.plan-stat {
+  display: grid;
+  gap: 3px;
+  padding: 10px 12px;
+  background: rgba(12, 23, 37, 0.72);
+}
+
+.plan-stat span {
+  font-size: 10.5px;
+  letter-spacing: 0.06em;
+  color: var(--faint);
+}
+
+.plan-stat strong {
+  font-family: var(--font-mono);
+  font-size: 14px;
+  font-weight: 500;
+  color: var(--amber-soft);
+}
+
+/* 逐日时间轴 */
+.plan-days {
+  margin-top: 18px;
+}
+
+.plan-day + .plan-day {
+  margin-top: 16px;
+  padding-top: 16px;
+  border-top: 1px dashed var(--line-soft);
+}
+
+.plan-day-head {
+  display: flex;
+  align-items: baseline;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+
+.plan-day-no {
+  font-family: var(--font-mono);
+  font-size: 10px;
+  letter-spacing: 0.14em;
+  color: var(--amber);
+}
+
+.plan-day-date {
+  font-family: var(--font-display);
+  font-size: 16px;
+}
+
+.plan-weather {
+  padding: 1px 7px;
+  border: 1px solid var(--line-soft);
+  border-radius: 999px;
+  font-size: 10.5px;
+  color: var(--muted);
+}
+
+.plan-weather.is-rain {
+  border-color: rgba(125, 170, 255, 0.4);
+  color: #a9c8ff;
+}
+
+.plan-window {
+  margin-left: auto;
+  font-family: var(--font-mono);
+  font-size: 10px;
+  color: var(--faint);
+}
+
+.plan-items {
+  position: relative;
+  margin: 10px 0 0;
+  padding: 0;
+  list-style: none;
+}
+
+/* 竖线把当天所有条目串成时间轴 */
+.plan-items::before {
+  content: "";
+  position: absolute;
+  left: 62px;
+  top: 8px;
+  bottom: 8px;
+  width: 1px;
+  background: linear-gradient(var(--line), transparent);
+}
+
+.plan-item {
+  display: grid;
+  grid-template-columns: 44px 12px minmax(0, 1fr);
+  align-items: start;
+  gap: 8px;
+  padding: 6px 0;
+}
+
+.plan-time {
+  padding-top: 2px;
+  font-family: var(--font-mono);
+  font-size: 11px;
+  text-align: right;
+  color: var(--muted);
+}
+
+.plan-dot {
+  position: relative;
+  width: 9px;
+  height: 9px;
+  margin: 4px 0 0 1px;
+  border-radius: 50%;
+  background: var(--amber);
+  box-shadow: 0 0 0 3px rgba(255, 180, 84, 0.14);
+}
+
+.plan-item[data-kind="meal"] .plan-dot {
+  background: var(--teal);
+  box-shadow: 0 0 0 3px rgba(94, 234, 212, 0.14);
+}
+
+.plan-item[data-kind="transfer"] .plan-dot,
+.plan-item[data-kind="rest"] .plan-dot {
+  background: var(--faint);
+  box-shadow: none;
+}
+
+.plan-item-main {
+  display: grid;
+  gap: 2px;
+  min-width: 0;
+}
+
+.plan-item-title {
+  display: flex;
+  align-items: baseline;
+  flex-wrap: wrap;
+  gap: 7px;
+  font-size: 13.5px;
+}
+
+.plan-item-title em {
+  flex: none;
+  padding: 1px 6px;
+  border: 1px solid var(--line-soft);
+  border-radius: 5px;
+  font-size: 9.5px;
+  font-style: normal;
+  letter-spacing: 0.06em;
+  color: var(--faint);
+}
+
+.plan-name {
+  min-width: 0;
+  word-break: break-word;
+}
+
+.plan-price {
+  margin-left: auto;
+  font-family: var(--font-mono);
+  font-size: 11px;
+  color: var(--amber-soft);
+}
+
+.plan-travel {
+  font-size: 11px;
+  color: var(--faint);
+}
+
+.plan-day-note {
+  margin: 8px 0 0;
+  font-size: 11.5px;
+  line-height: 1.6;
+  color: var(--amber-soft);
+}
+
+.plan-empty {
+  margin: 10px 0 0;
+  font-size: 12px;
+  color: var(--faint);
+}
+
+/* 预算 + 校验并排；宽度不够时自动落成上下两栏 */
+.plan-panels {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 14px;
+  margin-top: 18px;
+}
+
+.plan-panel {
+  padding: 13px 14px;
+  border: 1px solid var(--line-soft);
+  border-radius: 13px;
+  background: rgba(11, 22, 35, 0.5);
+}
+
+.plan-panel-title {
+  margin: 0 0 9px;
+  font-family: var(--font-mono);
+  font-size: 10px;
+  letter-spacing: 0.14em;
+  color: var(--faint);
+}
+
+.plan-row {
+  display: flex;
+  align-items: baseline;
+  gap: 10px;
+  padding: 3px 0;
+  font-size: 12px;
+  color: var(--muted);
+}
+
+.plan-row b {
+  margin-left: auto;
+  font-family: var(--font-mono);
+  font-size: 12px;
+  font-weight: 500;
+  color: var(--text);
+}
+
+.plan-row-total {
+  margin-top: 4px;
+  padding-top: 6px;
+  border-top: 1px dashed var(--line-soft);
+  color: var(--text);
+}
+
+.plan-row-total b {
+  color: var(--amber-soft);
+}
+
+.plan-checks {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+}
+
+.plan-check {
+  display: inline-flex;
+  align-items: baseline;
+  gap: 6px;
+  padding: 4px 9px;
+  border: 1px solid var(--line-soft);
+  border-radius: 999px;
+  font-size: 11px;
+  color: var(--text);
+}
+
+.plan-check span {
+  font-size: 9.5px;
+  letter-spacing: 0.06em;
+  color: var(--faint);
+}
+
+.plan-panel-note {
+  margin: 9px 0 0;
+  font-size: 11px;
+  color: var(--faint);
+}
+
+.plan-warn {
+  margin-top: 14px;
+  padding: 11px 13px;
+  border: 1px solid rgba(255, 180, 84, 0.24);
+  border-radius: 12px;
+  background: rgba(255, 180, 84, 0.06);
+  font-size: 11.5px;
+  line-height: 1.65;
+  color: var(--amber-soft);
+}
+
+.plan-warn b {
+  display: block;
+  margin-bottom: 4px;
+  font-size: 10px;
+  letter-spacing: 0.12em;
+  color: var(--amber);
+}
+
+.plan-warn ul {
+  margin: 0;
+  padding-left: 16px;
+}
+
+.plan-foot {
+  margin-top: 14px;
+  padding-top: 12px;
+  border-top: 1px solid var(--line-soft);
+}
+
+.plan-note {
+  margin: 0;
+  font-size: 10.5px;
+  line-height: 1.6;
+  color: var(--faint);
+}
+
+.plan-foot .downloads {
+  margin-top: 10px;
+}
+
+@media (max-width: 640px) {
+  .msg.has-plan .msg-body {
+    max-width: 100%;
+  }
+
+  .plan-card {
+    padding: 16px 14px 13px;
+  }
+
+  .plan-title {
+    font-size: 19px;
+  }
+
+  .plan-stats {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .plan-items::before {
+    left: 55px;
+  }
+}
+
+@media (max-width: 560px) {
+  .wiz-card {
+    padding: 24px 18px 18px;
+  }
+
+  .wiz-title {
+    font-size: 21px;
+  }
+
+  .wiz-opt {
+    padding: 12px 13px;
+    gap: 10px;
+  }
+
+  .wiz-foot {
+    flex-direction: column;
+  }
+
+  .wiz-next {
+    padding: 11px 16px;
+  }
+}
+
+/* ---------- 输入区 ---------- */
+/* 自适应高度的 textarea + 发送按钮；focus-within 给整个输入容器加高亮 */
 .composer {
   display: flex;
   align-items: flex-end;
@@ -999,7 +1788,7 @@ body {
 }
 
 /* ---------- 智能体卡片 ---------- */
-
+/* 每张卡片用 --tone 区分天气/票务/预订；planned 用虚线边框与“开发中”状态 */
 .agent-list {
   display: flex;
   flex: 1;
@@ -1191,7 +1980,7 @@ body {
 }
 
 /* ---------- 路由管线 ---------- */
-
+/* 侧栏底部的静态链路示意：用户输入 → LLM 意图 → A2A → MCP → 结构化结果 */
 .network {
   margin-top: auto;
   padding-top: 15px;
@@ -1254,7 +2043,7 @@ body {
 }
 
 /* ---------- 页脚 ---------- */
-
+/* 底部版本/版权行，使用小圆点分隔；仅装饰，不承载交互 */
 .footer {
   position: relative;
   z-index: 2;
@@ -1277,7 +2066,7 @@ body {
 }
 
 /* ---------- 动画 ---------- */
-
+/* 只使用 transform/opacity，避免触发布局重排；prefers-reduced-motion 下统一关闭 */
 @keyframes panel-in {
   from {
     opacity: 0;
@@ -1338,7 +2127,7 @@ body {
 }
 
 /* ---------- 响应式 ---------- */
-
+/* 1040px 收窄右栏；860px 改单列并让消息区限高；560px 进一步压缩间距与字号 */
 @media (max-width: 1040px) {
   .layout {
     grid-template-columns: minmax(0, 1.45fr) minmax(300px, 0.92fr);

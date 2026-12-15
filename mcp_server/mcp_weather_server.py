@@ -3,89 +3,94 @@
 @filename:mcp_weather_server.py
 @author:skmgt
 @time:2026-12-13
+@description: 天气 MCP 服务（实时查询，无数据库依赖）
+
+历史版本通过 LLM 生成 SQL 再查 MySQL 的 weather_data 表。现在改为
+直接调用 UApiPro 实时天气接口，工具参数也从 SQL 换成了结构化的
+city / start_date / days，避免把 SQL 注入面暴露给模型。
+
+启动方式：
+    python mcp_server/mcp_weather_server.py
+    以 streamable-http 传输监听 http://127.0.0.1:8002/mcp （端口 8002）。
+
+对外提供的 MCP 工具：
+    query_weather(city, start_date, days) -> JSON 字符串
+
+外部依赖与上下游：
+    下游接口：UApiPro 天气 API，封装在 utils/weather_client.query_weather()，
+              该封装抛出的 WeatherError 在这里翻译成 {"status":"error"} 返回；
+    上游调用：SmartVoyage 主对话流程 / LLM 通过 MCP 客户端调用本服务，
+              拿到的 JSON 直接进上下文，故异常也必须转成 JSON 而不是抛出；
+    本服务不依赖数据库、不读写本地数据文件。
 """
 import json
 import sys
-from datetime import date, datetime, timedelta
-from decimal import Decimal
 from pathlib import Path
 
-import mysql.connector
 from mcp.server.mcpserver import MCPServer
 
-# 直接运行本文件时，把项目根目录加入模块搜索路径，保证能导入 config / create_logger / utils
+# 直接运行本文件时，把项目根目录加入模块搜索路径，保证能导入 utils
 sys.path.insert(0, str(Path(__file__).resolve().parent.parent))
 
-from config import Config
 from create_logger import logger
-from utils.format import DateEncoder, default_encoder
-
-conf = Config()
+from utils.weather_client import WeatherError, query_weather as query_realtime_weather
 
 
-def ensure_read_only(sql: str) -> None:
-    """只允许只读查询，避免通过工具执行写操作或破坏性语句。"""
-    statement = sql.strip().lstrip("(").strip()
-    if not statement.upper().startswith(("SELECT", "WITH")):
-        raise ValueError("仅允许执行 SELECT / WITH 查询语句。")
-    if ";" in statement.rstrip(";"):
-        raise ValueError("一次只能执行一条 SQL 语句。")
-
-
-# 天气服务类
-class WeatherService:  # 定义天气服务类，封装数据库操作逻辑
-    def __init__(self):
-        # 连接数据库
-        # autocommit 避免长连接停留在 REPEATABLE READ 旧快照里，看不到新写入的数据
-        self.conn = mysql.connector.connect(
-            host=conf.host,
-            user=conf.user,
-            password=conf.password,
-            database=conf.database,
-            charset="utf8mb4",
-            autocommit=True,
-        )
-
-    # 定义执行SQL查询方法，输入SQL字符串，返回JSON字符串
-    def execute_query(self, sql: str) -> str:
-        try:
-            ensure_read_only(sql)  # 拒绝 UPDATE/DELETE/DROP 等写操作
-            self.conn.ping(reconnect=True, attempts=3, delay=2)  # 空闲断连后自动重连
-            cursor = self.conn.cursor(dictionary=True)
-            cursor.execute(sql)
-            results = cursor.fetchall()
-            cursor.close()
-            # 格式化结果
-            for result in results:  # 遍历每个结果字典
-                for key, value in result.items():
-                    if isinstance(value, (date, datetime, timedelta, Decimal)):  # 检查值是否为特殊类型
-                        result[key] = default_encoder(value)  # 使用自定义编码器格式化该值
-            # 序列化为JSON，如果有结果返回success，否则no_data；使用DateEncoder，非ASCII不转义
-            return json.dumps({"status": "success", "data": results} if results else {"status": "no_data", "message": "未找到天气数据，请确认城市和日期。"}, cls=DateEncoder, ensure_ascii=False)
-        except Exception as e:
-            logger.error(f"天气查询错误: {str(e)}")
-            # 返回错误JSON响应
-            return json.dumps({"status": "error", "message": str(e)}, ensure_ascii=False)
-
-# 创建天气MCP服务器
 def create_weather_mcp_server():
+    """创建并启动天气 MCP 服务器（streamable HTTP，端口 8002）
+
+    内部完成三件事：实例化 MCPServer、注册 query_weather 工具、
+    用 run() 阻塞式启动监听（本函数不返回，除非启动失败被 except 捕获）。
+
+    副作用：写日志、向 stdout 打印访问地址、占用 127.0.0.1:8002。
+    """
     # 创建 MCPServer 实例（mcp 2.x 中 FastMCP 已更名为 MCPServer）
+    # log_level="ERROR"：只保留错误日志，避免 MCP 框架的调试输出污染工具返回
     weather_mcp = MCPServer(
         name="WeatherTools",
-        instructions="天气查询工具，基于 weather_data 表。",
+        instructions=(
+            "实时天气查询工具，直连 UApiPro，无需数据库。"
+            "支持查询当前实况与未来 7 天逐日预报。"
+        ),
         log_level="ERROR",
     )
 
-    # 实例化天气服务对象
-    service = WeatherService()
-
     @weather_mcp.tool(
         name="query_weather",
-        description="查询天气数据，输入 SQL，如 'SELECT * FROM weather_data WHERE city = \"北京\" AND fx_date = \"2025-07-30\"'"
+        description=(
+            "实时查询城市天气，返回当前实况和逐日预报 JSON。"
+            "city 为城市名（如 北京）；start_date 为 YYYY-MM-DD，留空表示今天；"
+            "days 为查询天数，1-7，默认 1。"
+        ),
     )
-    def query_weather(sql: str) -> str:
-        logger.info(f"执行天气查询: {sql}")
-        return service.execute_query(sql)
+    def query_weather(city: str, start_date: str = "", days: int = 1) -> str:
+        """实时天气查询工具的实现体
+
+        参数：
+            city       ：城市中文名，如 "北京"（直接透传给 UApiPro）
+            start_date ：YYYY-MM-DD，空串表示从今天开始
+            days       ：查询天数，1-7，越界由 utils 侧裁剪
+        返回：JSON 字符串。成功时是 utils.weather_client 的原始结构
+             （当前实况 + 逐日预报）；失败时是 {"status":"error","message":...}。
+        副作用：写 info/error 日志，并发起一次外部 HTTP 请求。
+
+        这里不抛异常：MCP 工具抛出会让客户端收到协议级错误、打断会话，
+        因此统一降级为 JSON 错误体，让模型自己向用户解释。
+        """
+        logger.info(f"实时天气查询: city={city} start_date={start_date or 'today'} days={days}")
+        try:
+            result = query_realtime_weather(city, target_date=start_date or None, days=days)
+        except WeatherError as exc:
+            # 业务层异常（Key 失效 / 城市无法识别 / 接口限流），信息本身就是给用户看的
+            logger.error(f"天气查询失败: {exc}")
+            return json.dumps({"status": "error", "message": str(exc)}, ensure_ascii=False)
+        except Exception as exc:  # 工具层兜底，避免异常把 MCP 会话打断
+            logger.error(f"天气查询异常: {type(exc).__name__}: {exc}")
+            return json.dumps(
+                {"status": "error", "message": f"天气查询异常：{exc}"},
+                ensure_ascii=False,
+            )
+        return json.dumps(result, ensure_ascii=False)
 
     # 打印服务器信息
     logger.info("=== 天气MCP服务器信息 ===")

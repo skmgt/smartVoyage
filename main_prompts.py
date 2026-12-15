@@ -3,15 +3,28 @@
 @filename:main_prompts.py
 @author:skmgt
 @time:2026-12-13
+
+集中管理对话链路的提示词模板。模板只负责“约束输出格式与角色”，
+业务事实由 MCP / 规划引擎提供，避免提示词里硬编码会过期的数据。
 """
 from langchain_core.prompts import ChatPromptTemplate
 
 
 class SmartVoyagePrompts:
+    """SmartVoyage 使用的全部 ChatPromptTemplate 工厂。
+
+    以静态方法返回模板而不是模块级常量，便于调用方按需构造，
+    也方便测试时单独替换某一条提示词。
+    """
 
     # 定义意图识别提示模板
     @staticmethod
     def intent_prompt():
+        """意图识别与查询改写模板。
+
+        输出必须是 JSON，包含 intents / user_queries / follow_up_message；
+        main.py 会直接 json.loads 该结果，因此模板中的格式约束不能随意改动。
+        """
         return ChatPromptTemplate.from_template(
 """
 系统提示：您是一个专业的旅行意图识别专家，基于用户查询和对话历史，识别其意图，用于调用专门的agent server来执行；为方便后续的agent server处理，可以基于对话历史对用户查询进行改写，使问题更明确。严格遵守规则：
@@ -37,6 +50,7 @@ class SmartVoyagePrompts:
     # 定义天气结果总结提示模板，用于LLM总结天气查询的原始响应
     @staticmethod
     def summarize_weather_prompt():
+        """把天气 MCP 返回的结构化/半结构化结果润色成 100–150 字中文播报。"""
         return ChatPromptTemplate.from_template(
 """
 系统提示：您是一位专业的天气预报员，以生动、准确的风格总结天气信息。基于查询和结果：
@@ -53,6 +67,7 @@ class SmartVoyagePrompts:
     # 定义票务结果总结提示模板，用于LLM总结票务查询的原始响应
     @staticmethod
     def summarize_ticket_prompt():
+        """把票务 A2A 返回的车次/航班结果压缩成顾问式中文摘要。"""
         return ChatPromptTemplate.from_template(
 """
 系统提示：您是一位专业的旅行顾问，以热情、精确的风格总结票务信息。基于查询和结果：
@@ -70,6 +85,11 @@ class SmartVoyagePrompts:
     # 定义景点推荐提示模板，用于LLM直接生成景点推荐内容
     @staticmethod
     def attraction_prompt():
+        """景点推荐模板。
+
+        注意：这条链路是 LLM 直接生成，不经过 planner 校验；
+        需要可执行、可校验的行程时应走 /api/plan 而不是这里。
+        """
         return ChatPromptTemplate.from_template(
 """
 系统提示：您是一位旅行专家，基于用户查询生成景点推荐。规则：
